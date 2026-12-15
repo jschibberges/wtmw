@@ -25970,5 +25970,1392 @@
         "station": "ZDF",
         "title": "Krieg in Nahost",
         "description": "Gäste: Norbert Röttgen (CDU Fraktionsvize Union, Außenpolitiker), Ben Hodges (US-General a.D.), Bente Scheller (Nahostexpertin, HBS), Mariam Lau („Die Zeit“-Journalistin, Autorin)"
+    },
+    {
+        "uid": "T-c2fzt0",
+        "link": "https://www.fernsehserien.de/maybrit-illner/folgen/1053-selenskyj-bei-maybrit-illner-verspricht-merz-der-ukraine-zu-viel-1870693",
+        "guests": [
+            {
+                "name": "Wolodymyr Selenskyj",
+                "party": null,
+                "role": "Präsident der Ukraine",
+                "description": "Präsident der Ukraine",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Wolfgang Ischinger",
+                "party": null,
+                "role": "Vorsitzender der Münchner Sicherheitskonferenz (MSC)",
+                "description": "Vorsitzender der Münchner Sicherheitskonferenz (MSC)",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Marina Weisband",
+                "party": null,
+                "role": "Publizistin und Grünen-Politikerin",
+                "description": "Publizistin und Grünen-Politikerin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Frank Sauer",
+                "party": null,
+                "role": "Experte für Sicherheitspolitik an der Universität der Bundeswehr in München",
+                "description": "Experte für Sicherheitspolitik an der Universität der Bundeswehr in München",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "16.04.2026",
+        "show": "Maybrit Illner",
+        "station": "ZDF",
+        "title": "Selenskyj bei Maybrit Illner: Verspricht Merz der Ukraine zu viel?",
+        "description": "Gäste: Wolodymyr Selenskyj (Präsident der Ukraine), Wolfgang Ischinger (Vorsitzender der Münchner Sicherheitskonferenz (MSC)), Marina Weisband (Publizistin und Grünen-Politikerin), Frank Sauer (Experte für Sicherheitspolitik an der Universität der Bundeswehr in München) Die ersten deutsch-ukrainischen Regierungskonsultationen seit 20 Jahren. Friedrich Merz trifft Wolodymyr Selenskyj. Es ging um Geld, Drohnen und viel Verantwortung. Im Anschluss konnte Maybrit Illner mit dem ukrainischen Präsidenten sprechen. Auf ihre Frage, ob Deutschland der wichtigste strategische Partner der Ukraine sei, sagte er: „Der größte strategischer Partner in Europa ist ganz sicher Deutschland.“ Auf Maybrit Illners Nachfrage „Wichtiger als die USA?“ fügte er hinzu: „Um ehrlich zu sein, macht Deutschland tatsächlich mehr als alle anderen. Die Amerikaner finanzieren unseren Kampf nicht. Ich möchte USA und Deutschland nicht vergleichen, aber Deutschland hilft mehr heute.“ Ist Deutschland wirklich so stark, dass es die USA ersetzen kann? Oder nur Selenskyjs letzter Strohhalm, da Trump nun mit dem Iran-Krieg alle Hände voll zu tun hat? Übernimmt Merz damit auch Verantwortung für Krieg oder Frieden? Lehnt er sich zu weit aus dem Fenster? Und was kann und will die Ukraine zu dieser Partnerschaft beitragen?"
+    },
+    {
+        "uid": "FV3APKqi",
+        "link": "https://www.fernsehserien.de/maybrit-illner/folgen/1051-abstiegsangst-im-land-wann-liefert-schwarz-rot-1866063",
+        "guests": [
+            {
+                "name": "Carsten Linnemann",
+                "party": "CDU",
+                "role": "CDU, Generalsekretär",
+                "description": "CDU, Generalsekretär",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Anke Rehlinger",
+                "party": "SPD",
+                "role": "SPD, stellv. Parteivorsitzende, Ministerpräsidentin Saarland",
+                "description": "SPD, stellv. Parteivorsitzende, Ministerpräsidentin Saarland",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Boris Palmer",
+                "party": "parteilos",
+                "role": "parteilos, Oberbürgermeister von Tübingen",
+                "description": "parteilos, Oberbürgermeister von Tübingen",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Gabriel Felbermayr",
+                "party": null,
+                "role": "neues Mitglied im Sachverständigenrat zur Begutachtung der gesamtwirtschaftlichen Entwicklung („Wirtschaftsweiser“)Direktor des Österreichischen Instituts für Wirtschaftsforschung (Wifo)",
+                "description": "neues Mitglied im Sachverständigenrat zur Begutachtung der gesamtwirtschaftlichen Entwicklung („Wirtschaftsweiser“)Direktor des Österreichischen Instituts für Wirtschaftsforschung (Wifo)",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Kristina Dunz",
+                "party": null,
+                "role": "Stellvertretende Leiterin Hauptstadtbüro „RedaktionsNetzwerk Deutschland“ (RND)",
+                "description": "Stellvertretende Leiterin Hauptstadtbüro „RedaktionsNetzwerk Deutschland“ (RND)",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "26.03.2026",
+        "show": "Maybrit Illner",
+        "station": "ZDF",
+        "title": "Abstiegsangst im Land – wann liefert Schwarz-Rot?",
+        "description": "Gäste: Carsten Linnemann (CDU, Generalsekretär), Anke Rehlinger (SPD, stellv. Parteivorsitzende, Ministerpräsidentin Saarland), Boris Palmer (parteilos, Oberbürgermeister von Tübingen), Gabriel Felbermayr (neues Mitglied im Sachverständigenrat zur Begutachtung der gesamtwirtschaftlichen Entwicklung („Wirtschaftsweiser“), Kristina Dunz (Stellvertretende Leiterin Hauptstadtbüro „RedaktionsNetzwerk Deutschland“ (RND)) Es wird ernst für Bundeskanzler Friedrich Merz. Nach den Landtagswahlen gibt es keine Ausrede mehr: Auf den abgesagten „Herbst der Reformen“ und einen Winter voller Wahlkampf müssen jetzt die versprochenen Gesetze kommen – Steuern, Krankenversicherung, Rente, Pflege. Alles soll generalüberholt werden, und nebenbei sollen auch noch Milliarden eingespart werden. Alles in der Hoffnung, dass die Wirtschaft dann wieder wächst. Wie soll dieser große Wurf gelingen mit einer Kanzlerpartei unter Druck und Sozialdemokraten, die um ihr politisches Überleben kämpfen? Mehr Netto vom Brutto wünschen sich die Bürger – und vor allem einen sicheren Arbeitsplatz. Denn die Angst vor Deindustrialisierung und Abstieg ist groß. Reichen der politische Wille und die Kraft der schwarz-roten Koalition? Kann die Regierung das Land modernisieren, ohne viele neue Verlierer zu produzieren?"
+    },
+    {
+        "uid": "PDq0Kzk2",
+        "link": "https://www.fernsehserien.de/maybrit-illner/folgen/1055-land-in-not-merz-in-noeten-reform-chaos-statt-wirtschaftswunder-1873510",
+        "guests": [
+            {
+                "name": "Johannes Winkel",
+                "party": "CDU",
+                "role": "CDU, Bundesvorsitzender der Jungen Union Deutschlands",
+                "description": "CDU, Bundesvorsitzender der Jungen Union Deutschlands",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Wolfgang Kubicki",
+                "party": "FDP",
+                "role": "FDP, stellvertretender Vorsitzender der Freien Demokraten",
+                "description": "FDP, stellvertretender Vorsitzender der Freien Demokraten",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Helena Melnikov",
+                "party": null,
+                "role": "Hauptgeschäftsführerin der Deutschen Industrie- und Handelskammer (DIHK)",
+                "description": "Hauptgeschäftsführerin der Deutschen Industrie- und Handelskammer (DIHK)",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Kevin Kühnert",
+                "party": "SPD",
+                "role": "Bürgerbewegung „Finanzwende“, Mitglied der DGB-Rentenkommission, ehemaliger SPD-Generalsekretär",
+                "description": "Bürgerbewegung „Finanzwende“, Mitglied der DGB-Rentenkommission, ehemaliger SPD-Generalsekretär",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Melanie Amann",
+                "party": null,
+                "role": "",
+                "description": "",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "30.04.2026",
+        "show": "Maybrit Illner",
+        "station": "ZDF",
+        "title": "Land in Not, Merz in Nöten – Reform-Chaos statt Wirtschaftswunder?",
+        "description": "Gäste: Johannes Winkel (CDU, Bundesvorsitzender der Jungen Union Deutschlands), Wolfgang Kubicki (FDP, stellvertretender Vorsitzender der Freien Demokraten), Helena Melnikov (Hauptgeschäftsführerin der Deutschen Industrie- und Handelskammer (DIHK)), Kevin Kühnert (Bürgerbewegung „Finanzwende“, Mitglied der DGB-Rentenkommission, ehemaliger SPD-Generalsekretär), Melanie Amann („Chefredakteurin Digital“ bei Funke) Kurz vor den finalen Verhandlungen gab es noch einmal Beschimpfungen und Maximalforderungen von Bärbel Bas, Markus Söder und Lars Klingbeil. Auch wenn die Minister der Regierung am Mittwoch „Eckwerte“ für den Haushalt und ein Sparpaket für die Gesundheit im Kabinett beschlossen haben, erreicht ist damit nicht so sehr viel, denn die Abgeordneten von Union und SPD wetzen schon die Messer. Was der Kanzler mit „Detaildiskussionen zum Haushalt“ ankündigt, hat das Zeug für neuen, handfesten Streit. Und wenn das mit Steuer, Pflege und Rente dann so weiter geht, könnten Bürger und Wirtschaft vielleicht endgültig die Geduld verlieren. Hat die Koalition einen größeren Plan? Wen will sie belasten und wen entlasten? Bringt sie so das Wachstum zurück? …und das Vertrauen in die Regierungsfähigkeit?"
+    },
+    {
+        "uid": "8b7qwaEp",
+        "link": "https://www.fernsehserien.de/maybrit-illner/folgen/1054-welt-im-oel-schock-unterschaetzt-die-regierung-die-krise-1871947",
+        "guests": [
+            {
+                "name": "Prince Reza Pahlavi",
+                "party": null,
+                "role": "iranischer Oppositionspolitiker im Exil",
+                "description": "iranischer Oppositionspolitiker im Exil",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Thorsten Frei",
+                "party": "CDU",
+                "role": "CDU, Chef des Bundeskanzleramts",
+                "description": "CDU, Chef des Bundeskanzleramts",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Felix Banaszak",
+                "party": "Bündnis 90/Die Grünen",
+                "role": "B’90/​Die Grünen, Parteivorsitzender",
+                "description": "B’90/​Die Grünen, Parteivorsitzender",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Isabella M. Weber",
+                "party": null,
+                "role": "Wirtschaftswissenschaftlerin an der US-Universität Massachusetts Amherst",
+                "description": "Wirtschaftswissenschaftlerin an der US-Universität Massachusetts Amherst",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Moritz Schularick",
+                "party": null,
+                "role": "Präsident „Kiel Institut für Weltwirtschaft“, Professor für Volkswirtschaftslehre",
+                "description": "Präsident „Kiel Institut für Weltwirtschaft“, Professor für Volkswirtschaftslehre",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Helene Bubrowski",
+                "party": null,
+                "role": "stellvertretende Chefredakteurin „Table.Briefings“, designierte FAZ-Herausgeberin",
+                "description": "stellvertretende Chefredakteurin „Table.Briefings“, designierte FAZ-Herausgeberin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "23.04.2026",
+        "show": "Maybrit Illner",
+        "station": "ZDF",
+        "title": "Welt im Öl-Schock – unterschätzt die Regierung die Krise?",
+        "description": "Gäste: Prince Reza Pahlavi (iranischer Oppositionspolitiker im Exil), Thorsten Frei (CDU, Chef des Bundeskanzleramts), Felix Banaszak (B’90/​Die Grünen, Parteivorsitzender), Isabella M. Weber (Wirtschaftswissenschaftlerin an der US-Universität Massachusetts Amherst), Moritz Schularick (Präsident „Kiel Institut für Weltwirtschaft“, Professor für Volkswirtschaftslehre), Helene Bubrowski (stellvertretende Chefredakteurin „Table.Briefings“, designierte FAZ-Herausgeberin) Es ist längst eine globale Energiekrise, womöglich bald die „größte Energiekrise der Neuzeit“, wie der Internationale Währungsfonds warnt. Die Preise für Öl, Benzin und Gas sind hoch und sie dürften weiter steigen, wenn sich der Irankrieg zuspitzt. Die fossilen Energieträger werden Mangelware. Die EU schlägt heute erst Maßnahmen vor: Energie sparen, Wärmepumpen, Gebäudesanierung, mehr ÖPNV und Elektromobilität. Die Bundesregierung dagegen will Öl und Gas in Teilen wieder salonfähig machen, setzt auf Tankrabatt und Technologieoffenheit und verkauft das als Pragmatismus. Die Vorschläge wirken wie ein großes Sammelsurium und sorgen auch zwischen Union und SPD für Streit. Bleibt also nur die Hoffnung auf ein schnelles Ende des Irankrieges und einen belastbaren Frieden? „Maybrit Illner“ spricht am Donnerstag mit dem iranischen Oppositionspolitiker Reza Pahlavi, Sohn des Schahs. Sie diskutiert mit Kanzleramtschef Thorsten Frei, dem Grünen Vorsitzenden Felix Banaszak, den Ökonomen Isabella M. Weber und Moritz Schularick sowie der Journalistin Helene Bubrowski. Wie groß ist die Krise bereits und unterschätzt die Regierung sie immer noch?"
+    },
+    {
+        "uid": "R4JKLq2w",
+        "link": "https://www.fernsehserien.de/maybrit-illner/folgen/1052-sieg-niederlage-oder-chaos-was-hat-trump-erreicht-1869437",
+        "guests": [
+            {
+                "name": "Norbert Röttgen",
+                "party": "CDU",
+                "role": "CDU, stellv. Vorsitzender der CDU/​CSU-Fraktion, Mitglied im Auswärtigen Ausschuss",
+                "description": "CDU, stellv. Vorsitzender der CDU/​CSU-Fraktion, Mitglied im Auswärtigen Ausschuss",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Sigmar Gabriel",
+                "party": "SPD",
+                "role": "Vorsitzender „Atlantik-Brücke e.V.“, ehemaliger Außenminister und SPD-Parteivorsitzender",
+                "description": "Vorsitzender „Atlantik-Brücke e.V.“, ehemaliger Außenminister und SPD-Parteivorsitzender",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Juli Zeh",
+                "party": null,
+                "role": "Schriftstellerin, Juristin",
+                "description": "Schriftstellerin, Juristin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Carlo Masala",
+                "party": null,
+                "role": "Militärexperte, Professor für Internationale Politik, Universität der Bundeswehr in München",
+                "description": "Militärexperte, Professor für Internationale Politik, Universität der Bundeswehr in München",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Souad Mekhennet",
+                "party": null,
+                "role": "deutsche Journalistin in Washington, Expertin für internationale Sicherheit",
+                "description": "deutsche Journalistin in Washington, Expertin für internationale Sicherheit",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "09.04.2026",
+        "show": "Maybrit Illner",
+        "station": "ZDF",
+        "title": "Sieg, Niederlage oder Chaos – Was hat Trump erreicht?",
+        "description": "Gäste: Norbert Röttgen (CDU, stellv. Vorsitzender der CDU/​CSU-Fraktion, Mitglied im Auswärtigen Ausschuss), Sigmar Gabriel (Vorsitzender „Atlantik-Brücke e.V.“, ehemaliger Außenminister und SPD-Parteivorsitzender), Juli Zeh (Schriftstellerin, Juristin), Carlo Masala (Militärexperte, Professor für Internationale Politik, Universität der Bundeswehr in München), Souad Mekhennet (deutsche Journalistin in Washington, Expertin für internationale Sicherheit)"
+    },
+    {
+        "uid": "rzGDEMxP",
+        "link": "https://www.fernsehserien.de/maybrit-illner/folgen/1056-globaler-machtkampf-um-ki-hat-deutschland-eine-chance-1874913",
+        "guests": [
+            {
+                "name": "Karsten Wildberger",
+                "party": "CDU",
+                "role": "CDU, Bundesminister für Digitales und Staatsmodernisierung",
+                "description": "CDU, Bundesminister für Digitales und Staatsmodernisierung",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Ranga Yogeshwar",
+                "party": null,
+                "role": "Physiker und Wissenschaftsjournalist",
+                "description": "Physiker und Wissenschaftsjournalist",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Jeanette zu Fürstenberg",
+                "party": null,
+                "role": "Präsidentin und Geschäftsführerin der Venture-Capital-Gesellschaft General Catalyst (GC) leitet das Europageschäft",
+                "description": "Präsidentin und Geschäftsführerin der Venture-Capital-Gesellschaft General Catalyst (GC) leitet das Europageschäft",
+                "validation_status": "accept",
+                "validation_reason": "extended_person_name"
+            },
+            {
+                "name": "Sascha Lobo",
+                "party": null,
+                "role": "Digitalisierungsexperte, Publizist und Blogger",
+                "description": "Digitalisierungsexperte, Publizist und Blogger",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Sarah Tacke",
+                "party": null,
+                "role": "Juristin, ZDF-Rechtsexpertin",
+                "description": "Juristin, ZDF-Rechtsexpertin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "07.05.2026",
+        "show": "Maybrit Illner",
+        "station": "ZDF",
+        "title": "Globaler Machtkampf um KI – hat Deutschland eine Chance?",
+        "description": "Gäste: Karsten Wildberger (CDU, Bundesminister für Digitales und Staatsmodernisierung), Ranga Yogeshwar (Physiker und Wissenschaftsjournalist), Jeanette zu Fürstenberg (Präsidentin und Geschäftsführerin der Venture-Capital-Gesellschaft General Catalyst (GC) leitet das Europageschäft), Sascha Lobo (Digitalisierungsexperte, Publizist und Blogger), Sarah Tacke (Juristin, ZDF-Rechtsexpertin) Der Kampf um die Vorherrschaft bei künstlicher Intelligenz wird mit allen Mitteln geführt: Staaten, Firmen und Investoren stecken Milliarden in die Entwicklung der selbstlernenden Maschinen und suchen den entscheidenden Vorsprung. Die USA oder China – wer die Schlacht gewinnt, ist noch ungewiss, aber eines steht schon fest: Wer KI beherrscht, hat nicht nur Wirtschaftsmacht, sondern gewinnt auch Kriege. KI-Modelle, Rechenzentren, Roboter und Drohnen werden zu Schlüsselfaktoren. Während die USA und China Tempo und Strecke machen, ist Europa mit vielen Regulierungen und nationalen Egoismen überhaupt erst gestartet. Auch Deutschland will digitale Souveränität, bleibt aber bei Plattformen, Rechenleistung und Programmen abhängig, vor allem von den USA. Dabei sind KI-Anwendungen längst im Alltag angekommen: Chatbots, Übersetzer, KI-Agenten, Analyse-Tools. Sie sollen das Leben leichter machen, greifen dafür aber auf unsere Daten zu. Wie nutzt man die Chancen der KI und begrenzt gleichzeitig deren Risiken? Wo verläuft die Grenze zwischen Freiheit und Regulierung? Hat Deutschland noch eine Chance im Wettlauf um die KI der Zukunft?"
+    },
+    {
+        "uid": "O6R5NAw0",
+        "link": "https://www.fernsehserien.de/maybrit-illner/folgen/1057-reformen-in-der-krise-verspricht-merz-zu-viel-1879059",
+        "guests": [
+            {
+                "name": "Thorsten Frei",
+                "party": "CDU",
+                "role": "CDU /​  Chef des Bundeskanzleramtes",
+                "description": "CDU /​  Chef des Bundeskanzleramtes",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Ricarda Lang",
+                "party": "Bündnis 90/Die Grünen",
+                "role": "B’90/​Die Grünen, ehemalige Grünen-Vorsitzende und Bundestagsabgeordnete",
+                "description": "B’90/​Die Grünen, ehemalige Grünen-Vorsitzende und Bundestagsabgeordnete",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Julia Friedrichs",
+                "party": null,
+                "role": "Filmemacherin und Autorin u.a. „Crazy Rich",
+                "description": "Filmemacherin und Autorin u.a. „Crazy Rich",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Robin Alexander",
+                "party": null,
+                "role": "Journalist und Autor u. a. Podcast „Machtwechsel“",
+                "description": "Journalist und Autor u. a. Podcast „Machtwechsel“",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "28.05.2026",
+        "show": "Maybrit Illner",
+        "station": "ZDF",
+        "title": "Reformen in der Krise – verspricht Merz zu viel?",
+        "description": "Gäste: Thorsten Frei (CDU /​ Chef des Bundeskanzleramtes), Ricarda Lang (B’90/​Die Grünen, ehemalige Grünen-Vorsitzende und Bundestagsabgeordnete), Julia Friedrichs (Filmemacherin und Autorin u.a. „Crazy Rich“), Robin Alexander (Journalist und Autor u. a. Podcast „Machtwechsel“) Friedrich Merz will Ruhe und Vertrauen – doch ausgerechnet die Steuerreform zeigt, wie wenig davon bei Schwarz-Rot übrig ist. Schon die Koalitionsverhandlungen standen durch den Streit um höhere Reichensteuern vor dem Abbruch. Später eskalierte der Streit beim Koalitionsgipfel in der Villa Borsig erneut. Die CDU will die Entlastungen durch Einsparungen finanzieren, die SPD hält an ihrem Plan fest, Topverdiener stärker zu belasten. Lohnt sich der Streit für eine Reform, die kaum mehr bringt als ein paar Hundert Euro im Jahr, die aber schnell 20 bis 30 Milliarden Euro-Löcher in den Haushalt reißt? Die deutsche Wirtschaft lahmt weiterhin. Der Sachverständigenrat erwartet, dass das Bruttoinlandsprodukt (BIP) im Jahr 2026 nur noch um 0,5 Prozent ansteigen wird – das sind 0,4 Prozentpunkte weniger als zuletzt angenommen. Wäre angesichts der Krise eine ehrlichere Debatte die um Belastungen und ihre gerechte Verteilung nicht angezeigt? Weniger für alle – das klingt nicht schön, aber realistischer. Wird das Steuerthema der Aufschlag für die großen Reformpläne oder zum Stolperstein für den Bundeskanzler?"
+    },
+    {
+        "uid": "p9AbVDir",
+        "link": "https://www.fernsehserien.de/maybrit-illner/folgen/1059-trumps-frieden-mit-iran-desaster-oder-durchbruch-1883392",
+        "guests": [
+            {
+                "name": "Norbert Röttgen",
+                "party": "CDU",
+                "role": "CDU, stellv. Fraktionsvorsitzender der CDU/​CSU-Fraktion, Mitglied im Auswärtigen Ausschuss",
+                "description": "CDU, stellv. Fraktionsvorsitzender der CDU/​CSU-Fraktion, Mitglied im Auswärtigen Ausschuss",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Minu Barati",
+                "party": null,
+                "role": "deutsch-iranische Filmproduzentin, Autorin",
+                "description": "deutsch-iranische Filmproduzentin, Autorin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Nicole Deitelhoff",
+                "party": null,
+                "role": "Professorin Internationale Beziehungen und Theorien globaler Ordnungspolitik Goethe-Universität Frankfurt/​Main, Direktorin Leibniz-Institut für Friedens- und Konfliktforschung (PRIF)",
+                "description": "Professorin Internationale Beziehungen und Theorien globaler Ordnungspolitik Goethe-Universität Frankfurt/​Main, Direktorin Leibniz-Institut für Friedens- und Konfliktforschung (PRIF)",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Guido Steinberg",
+                "party": null,
+                "role": "Islamwissenschaftler und Nahostexperte, Stiftung für Wissenschaft und Politik (SWP)",
+                "description": "Islamwissenschaftler und Nahostexperte, Stiftung für Wissenschaft und Politik (SWP)",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Elmar Theveßen",
+                "party": null,
+                "role": "Leiter des ZDF-Studios in Washington",
+                "description": "Leiter des ZDF-Studios in Washington",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "18.06.2026",
+        "show": "Maybrit Illner",
+        "station": "ZDF",
+        "title": "Trumps Frieden mit Iran – Desaster oder Durchbruch?",
+        "description": "Gäste: Norbert Röttgen (CDU, stellv. Fraktionsvorsitzender der CDU/​CSU-Fraktion, Mitglied im Auswärtigen Ausschuss), Minu Barati (deutsch-iranische Filmproduzentin, Autorin), Nicole Deitelhoff (Professorin Internationale Beziehungen und Theorien globaler Ordnungspolitik Goethe-Universität Frankfurt/​Main, Direktorin Leibniz-Institut für Friedens- und Konfliktforschung (PRIF)), Guido Steinberg (Islamwissenschaftler und Nahostexperte, Stiftung für Wissenschaft und Politik (SWP)), Elmar Theveßen (Leiter des ZDF-Studios in Washington) Donald Trump feiert seinen Iran-Deal als großen Friedensschluss. Doch noch ist völlig offen, ob daraus wirklich Stabilität und Frieden erwachsen. Die zentralen Kriegsziele bleiben unerreicht: kein Regimewechsel in Teheran, keine Lösung für das Atomprogramm, keine Entwaffnung der Unterstützergruppen des Irans in der Region. Immerhin könnte die Straße von Hormus wieder geöffnet werden – eine Entlastung für Weltwirtschaft und Energiepreise. Doch was ist dieser Deal wert, wenn Iran den Westen und die Welt weiter erpressen kann? Ist das ein „Durchbruch“, wie der Kanzler sagt, oder ein „Desaster“, wie sein CDU-Parteifreund Kiesewetter meint? Wie sehr ist Trump geschwächt? Und was kann das für die Ukraine bedeuten?"
+    },
+    {
+        "uid": "i7fBH2oy",
+        "link": "https://www.fernsehserien.de/maybrit-illner/folgen/1058-krieg-oder-frieden-trumps-chaos-europas-chance-1880424",
+        "guests": [
+            {
+                "name": "Armin Laschet",
+                "party": "CDU",
+                "role": "CDU, Vorsitzender des Auswärtigen Ausschusses",
+                "description": "CDU, Vorsitzender des Auswärtigen Ausschusses",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Klaus von Dohnanyi",
+                "party": "SPD",
+                "role": "SPD-Politiker, Autor u.a. „Frieden _ Wie geht das?“",
+                "description": "SPD-Politiker, Autor u.a. „Frieden _ Wie geht das?“",
+                "validation_status": "accept",
+                "validation_reason": "extended_person_name"
+            },
+            {
+                "name": "Claudia Major",
+                "party": null,
+                "role": "Politikwissenschaftlerin im Bereich Sicherheitspolitik, Senior Vice President für Transatlantische Sicherheitsinitiativen des German Marshall Fund",
+                "description": "Politikwissenschaftlerin im Bereich Sicherheitspolitik, Senior Vice President für Transatlantische Sicherheitsinitiativen des German Marshall Fund",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Rüdiger Bachmann",
+                "party": null,
+                "role": "deutsch-amerikanischer Wirtschaftswissenschaftler, University of Michigan",
+                "description": "deutsch-amerikanischer Wirtschaftswissenschaftler, University of Michigan",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Wolfgang Merkel",
+                "party": null,
+                "role": "Politikwissenschaftler, bis 2020 Direktor Wissenschaftszentrum Berlin",
+                "description": "Politikwissenschaftler, bis 2020 Direktor Wissenschaftszentrum Berlin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "04.06.2026",
+        "show": "Maybrit Illner",
+        "station": "ZDF",
+        "title": "Krieg oder Frieden – Trumps Chaos, Europas Chance?",
+        "description": "Gäste: Armin Laschet (CDU, Vorsitzender des Auswärtigen Ausschusses), Klaus von Dohnanyi (SPD-Politiker, Autor u.a. „Frieden – Wie geht das?“), Claudia Major (Politikwissenschaftlerin im Bereich Sicherheitspolitik, Senior Vice President für Transatlantische Sicherheitsinitiativen des German Marshall Fund), Rüdiger Bachmann (deutsch-amerikanischer Wirtschaftswissenschaftler, University of Michigan), Wolfgang Merkel (Politikwissenschaftler, bis 2020 Direktor Wissenschaftszentrum Berlin) Ein Ende des Ukraine-Krieges noch vor dem Winter – in Kiew kommt Hoffnung auf. Präsident Selenskyj spricht von stabilen Fronten, sein Stabschef nennt ein Abkommen „realistisch“. Doch während militärische Erfolge Kiews Verhandlungsposition stärken, fehlen ausgerechnet jetzt die Vermittler: Die USA wirken im Iran-Konflikt gefangen, Europa ringt um eine gemeinsame Linie – und Moskau reagiert mit immer noch massiveren Angriffen, nun auch auf die Hauptstadt. Ist die Ukraine tatsächlich näher am Frieden – oder steht der Krieg vor einer neuen Eskalation, die womöglich Nato-Staaten direkt betreffen könnte? Wie gravierend ist es, dass die USA die geplante Stationierung von konventionellen Tomahawk-Marschflugkörpern in Deutschland abgesagt haben? Ist Europa bereit und in der Lage, für die Ukraine und seine eigene Sicherheit einzustehen?"
+    },
+    {
+        "uid": "yZPb6ryz",
+        "link": "https://www.fernsehserien.de/maybrit-illner/folgen/1062-der-osten-waehlt-die-letzten-tage-der-brandmauer-1898874",
+        "guests": [
+            {
+                "name": "Dennis Radtke",
+                "party": "CDU",
+                "role": "CDU, CDA-Bundesvorsitzender, Präsident der Europäischen Union Christlich-Demokratischer Arbeitnehmer (EUCDA), MdEP",
+                "description": "CDU, CDA-Bundesvorsitzender, Präsident der Europäischen Union Christlich-Demokratischer Arbeitnehmer (EUCDA), MdEP",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Stephan Weil",
+                "party": "SPD",
+                "role": "SPD, ehemaliger Ministerpräsident Niedersachsen, Mitglied des Niedersächsischen Landtages",
+                "description": "SPD, ehemaliger Ministerpräsident Niedersachsen, Mitglied des Niedersächsischen Landtages",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Ruth Moschner",
+                "party": null,
+                "role": "Vorständin bei teilensWert e.V., Moderatorin, Autorin",
+                "description": "Vorständin bei teilensWert e.V., Moderatorin, Autorin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Hendrik Bolz",
+                "party": null,
+                "role": "Podcaster, Rapper, Autor „Nullerjahre“ und „Aus Ruinen: Junger Mann in Krisenzeiten“",
+                "description": "Podcaster, Rapper, Autor „Nullerjahre“ und „Aus Ruinen: Junger Mann in Krisenzeiten“",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Nena Brockhaus",
+                "party": null,
+                "role": "Journalistin, Kolumnistin, „WELT TV“",
+                "description": "Journalistin, Kolumnistin, „WELT TV“",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "03.09.2026",
+        "show": "Maybrit Illner",
+        "station": "ZDF",
+        "title": "Der Osten wählt – die letzten Tage der Brandmauer?",
+        "description": "Gäste: Dennis Radtke (CDU, CDA-Bundesvorsitzender, Präsident der Europäischen Union Christlich-Demokratischer Arbeitnehmer (EUCDA), MdEP), Stephan Weil (SPD, ehemaliger Ministerpräsident Niedersachsen, Mitglied des Niedersächsischen Landtages), Ruth Moschner (Vorständin bei teilensWert e.V., Moderatorin, Autorin), Hendrik Bolz (Podcaster, Rapper, Autor „Nullerjahre“ und „Aus Ruinen: Junger Mann in Krisenzeiten“), Nena Brockhaus (Journalistin, Kolumnistin, „WELT TV“) Sachsen-Anhalt wählt, und auch im Berliner Kanzleramt wächst die Nervosität. Kann der rechtsextreme Landesverband der AfD nach der Landtagswahl mit absoluter Mehrheit regieren, droht Bundeskanzler Friedrich Merz ein politisches Desaster und dem Land ein Umbau: Die AfD plant bereits offen den Austausch von 200 Spitzenbeamten, Experten warnen vor Einschnitten bei Medien und Unis. Aber selbst wenn es gelingt, die absehbar stärkste Partei von der Regierung in Magdeburg fernzuhalten, durch eine Minderheitsregierung beispielsweise, ist der Schaden groß. Sollte die sogenannte Brandmauer noch einmal halten, ihre Tage sind von da an gezählt. Bricht das System der politischen Mitte zusammen? Welche echten Antworten haben Union und SPD auf den Aufstieg der AfD?"
+    },
+    {
+        "uid": "m7eZoNsm",
+        "link": "https://www.fernsehserien.de/maybrit-illner/folgen/1061-zwischen-trump-und-putin-wird-europa-zerrieben-1890188",
+        "guests": [
+            {
+                "name": "Armin Laschet",
+                "party": "CDU",
+                "role": "CDU, Vorsitzender des Auswärtigen Ausschusses im Bundestag",
+                "description": "CDU, Vorsitzender des Auswärtigen Ausschusses im Bundestag",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Sergey Lagodinsky",
+                "party": null,
+                "role": "stellvertretender Fraktionsvorsitzender der Grünen/​EFA im Europäischen Parlament",
+                "description": "stellvertretender Fraktionsvorsitzender der Grünen/​EFA im Europäischen Parlament",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Gregor Gysi",
+                "party": "Linke",
+                "role": "Linken-Politiker",
+                "description": "Linken-Politiker",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Rüdiger Lucassen",
+                "party": "AfD",
+                "role": "früherer verteidigungspolitischer Sprecher der AfD-Bundestagsfraktion",
+                "description": "früherer verteidigungspolitischer Sprecher der AfD-Bundestagsfraktion",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Liana Fix",
+                "party": null,
+                "role": "Historikerin und Politikwissenschaftlerin",
+                "description": "Historikerin und Politikwissenschaftlerin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Annett Meiritz",
+                "party": null,
+                "role": "Internationale Korrespondentin beim „Handelsblatt“",
+                "description": "Internationale Korrespondentin beim „Handelsblatt“",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "23.07.2026",
+        "show": "Maybrit Illner",
+        "station": "ZDF",
+        "title": "Zwischen Trump und Putin – wird Europa zerrieben?",
+        "description": "Gäste: Armin Laschet (CDU, Vorsitzender des Auswärtigen Ausschusses im Bundestag), Sergey Lagodinsky (stellvertretender Fraktionsvorsitzender der Grünen/​EFA im Europäischen Parlament), Gregor Gysi (Linken-Politiker), Rüdiger Lucassen (früherer verteidigungspolitischer Sprecher der AfD-Bundestagsfraktion), Liana Fix (Historikerin und Politikwissenschaftlerin), Annett Meiritz (Internationale Korrespondentin beim „Handelsblatt“) Trumps Krieg gegen den Iran ist nicht vorbei. Der US-Präsident droht und bombardiert weiter, zum ersten Mal seit Anfang Juni auch wieder Teheran. Deutschland und die Europäische Union? Sie spielen bei der Lösung des Konfliktes immer noch keine Rolle – spüren aber massiv die Folgen: Die Blockade der Straße von Hormus lässt Spritpreise und Inflation steigen. Trump fordert wieder Unterstützung, doch die verweigert ihm nicht nur der Bundeskanzler. Europa braucht die USA noch immer, die agieren jedoch nicht mehr wie ein Verbündeter, sondern wie ein Gegner. Auf ihren militärischen Beistand will sich jedenfalls niemand mehr verlassen. Ist Europa bereit und in der Lage, für die Ukraine und seine eigene Sicherheit einzustehen? Wie weit ist der Kontinent schon gekommen auf dem Weg zu einer politischen und militärischen Unabhängigkeit von den USA?"
+    },
+    {
+        "uid": "dbV8y_TG",
+        "link": "https://www.fernsehserien.de/maybrit-illner/folgen/1060-gesundheit-nach-kassenlage-sparen-bis-kein-arzt-kommt-1888845",
+        "guests": [
+            {
+                "name": "Nina Warken",
+                "party": "CDU",
+                "role": "CDU, Bundesgesundheitsministerin",
+                "description": "CDU, Bundesgesundheitsministerin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Bernd Lange",
+                "party": "SPD",
+                "role": "SPD, Vorsitzender des Handelsausschusses im Europäischen Parlament",
+                "description": "SPD, Vorsitzender des Handelsausschusses im Europäischen Parlament",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Ricarda Lang",
+                "party": "Bündnis 90/Die Grünen",
+                "role": "B’90/​Die Grünen, ehemalige Grünen-Vorsitzende und Bundestagsabgeordnete",
+                "description": "B’90/​Die Grünen, ehemalige Grünen-Vorsitzende und Bundestagsabgeordnete",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Jens Baas",
+                "party": null,
+                "role": "Vorstandsvorsitzender Techniker Krankenkasse=Humanmediziner",
+                "description": "Vorstandsvorsitzender Techniker Krankenkasse=Humanmediziner",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Sibylle Katzenstein",
+                "party": null,
+                "role": "Hausärztin",
+                "description": "Hausärztin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Melanie Amann",
+                "party": null,
+                "role": "Chefredakteurin Digital der Funke Zentralredaktion",
+                "description": "Chefredakteurin Digital der Funke Zentralredaktion",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "16.07.2026",
+        "show": "Maybrit Illner",
+        "station": "ZDF",
+        "title": "Gesundheit nach Kassenlage – sparen, bis kein Arzt kommt?",
+        "description": "Gäste: Nina Warken (CDU, Bundesgesundheitsministerin), Bernd Lange (SPD, Vorsitzender des Handelsausschusses im Europäischen Parlament), Ricarda Lang (B’90/​Die Grünen, ehemalige Grünen-Vorsitzende und Bundestagsabgeordnete), Jens Baas (Vorstandsvorsitzender Techniker Krankenkasse=Humanmediziner), Sibylle Katzenstein (Hausärztin), Melanie Amann (Chefredakteurin Digital der Funke Zentralredaktion) Im kommenden Jahr fehlen den Krankenkassen 19 Milliarden Euro. Die muss Gesundheitsministerin Warken (CDU) also mindestens einsparen, damit die Kassen-Beiträge nicht steigen. Mit dem sogenannten Beitragsstabilisierungsgesetz scheint wenigstens das gelungen. Was die Regierung Merz als erstes großes Reformpaket feiert, kostet vor allem die Versicherten viel Geld: höhere Medikamentenzuzahlungen, eine höhere Beitragsbemessungsgrenze für Gutverdiener und das Aus für die kostenlose Ehepartner-Mitversicherung. „Die Versorgung wird dafür schlechter“, klagen Ärzte, Psychotherapeuten und Krankenhäuser, es sei nicht mehr als eine „Notoperation“. In der noch zu beschließenden Strukturreform sollen dann ausgerechnet Hausärzte wieder die „Lotsen im System“ sein. Wie voll sind „übermorgen“ also die Wartezimmer? Erst recht, wenn schon für den ersten Tag ein Krankenschein gebraucht wird? Gesundheit nach Kassenlage – sind die Zumutungen wenigstens gerecht verteilt? Warum ist das deutsche Gesundheitssystem teurer, aber nicht besser als in anderen Industrieländern? Warum sind zum Beispiel Medikamente hierzulande teurer?"
+    },
+    {
+        "uid": "rYdlVaGF",
+        "link": "https://www.fernsehserien.de/maybrit-illner/folgen/1064-viele-krisen-wenig-rueckhalt-kriegt-der-kanzler-die-kurve-1901672",
+        "guests": [
+            {
+                "name": "Franziska Hoppermann",
+                "party": "CDU",
+                "role": "CDU, Generalsekretärin",
+                "description": "CDU, Generalsekretärin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Boris Palmer",
+                "party": "parteilos",
+                "role": "parteilos (zuvor B’90/​Die Grünen), seit 2007 Oberbürgermeister der Stadt Tübingen",
+                "description": "parteilos (zuvor B’90/​Die Grünen), seit 2007 Oberbürgermeister der Stadt Tübingen",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Elisa Hoven",
+                "party": null,
+                "role": "Professorin für Strafrecht Universität Leipzig, Autorin u. a. „Das Ende der Wahrheit“",
+                "description": "Professorin für Strafrecht Universität Leipzig, Autorin u. a. „Das Ende der Wahrheit“",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Fabian Grischkat",
+                "party": null,
+                "role": "Moderator und Autor, „Newsfluencer“",
+                "description": "Moderator und Autor, „Newsfluencer“",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Gordon Repinski",
+                "party": null,
+                "role": "Journalist, u.a. „Politico Deutschland“ und „Welt TV“",
+                "description": "Journalist, u.a. „Politico Deutschland“ und „Welt TV“",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "17.09.2026",
+        "show": "Maybrit Illner",
+        "station": "ZDF",
+        "title": "Viele Krisen, wenig Rückhalt – kriegt der Kanzler die Kurve?",
+        "description": "Gäste: Franziska Hoppermann (CDU, Generalsekretärin), Boris Palmer (parteilos (zuvor B’90/​Die Grünen), seit 2007 Oberbürgermeister der Stadt Tübingen), Elisa Hoven (Professorin für Strafrecht Universität Leipzig, Autorin u. a. „Das Ende der Wahrheit“), Fabian Grischkat (Moderator und Autor, „Newsfluencer“), Gordon Repinski (Journalist, u.a. „Politico Deutschland“ und „Welt TV“) Deutschland steckt tief in der Krise. Und nach der Wahl von Sachsen-Anhalt stocken nun auch die Reformen und der Kanzler selbst. Seine eigene Partei zweifelt öffentlich an ihm. Und das vor zwei entscheidenden Landtagswahlen. Kann dieser Kanzler die Wende noch schaffen? Wer oder was wäre die Alternative? Auch ein neuer Kanzler fände die bekannten Probleme und den alten Koalitionspartner vor. Wie werden die beiden Wahlen in Mecklenburg-Vorpommern und Berlin ausgehen? Wie wird die Union abschneiden? Welchen Anteil hätte Friedrich Merz auch daran? Oder ist seine Regierung Symbol einer viel tieferen Krise, der der beiden Volksparteien und der demokratischen Institutionen insgesamt?"
+    },
+    {
+        "uid": "xdyttajm",
+        "link": "https://www.fernsehserien.de/maybrit-illner/folgen/1063-die-denkzettelwahl-was-muss-sich-aendern-1899763",
+        "guests": [
+            {
+                "name": "Armin Laschet",
+                "party": "CDU",
+                "role": "CDU MdB, früherer CDU-Vorsitzender",
+                "description": "CDU MdB, früherer CDU-Vorsitzender",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Cem Özdemir",
+                "party": "Bündnis 90/Die Grünen",
+                "role": "Bündnis 90/​Die Grünen, Ministerpräsident von Baden-Württemberg",
+                "description": "Bündnis 90/​Die Grünen, Ministerpräsident von Baden-Württemberg",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Frauke Rostalski",
+                "party": null,
+                "role": "Rechtswissenschaftlerin und Mitglied des Deutschen Ethikrats",
+                "description": "Rechtswissenschaftlerin und Mitglied des Deutschen Ethikrats",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Robin Alexander",
+                "party": null,
+                "role": "Autor, u. a. Podcast „Machtwechsel“",
+                "description": "Autor, u. a. Podcast „Machtwechsel“",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Sabine Rennefanz",
+                "party": null,
+                "role": "Journalistin u. a. für „Der Spiegel“",
+                "description": "Journalistin u. a. für „Der Spiegel“",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "10.09.2026",
+        "show": "Maybrit Illner",
+        "station": "ZDF",
+        "title": "Die Denkzettelwahl – Was muss sich ändern?",
+        "description": "Gäste: Armin Laschet (CDU MdB, früherer CDU-Vorsitzender), Cem Özdemir (Bündnis 90/​Die Grünen, Ministerpräsident von Baden-Württemberg), Julia Reuschenbach (Politikwissenschaftlerin, Universität Hamburg), Robin Alexander (Autor, u. a. Podcast „Machtwechsel“), Sabine Rennefanz (Journalistin u. a. für „Der Spiegel“) Der Denkzettel hätte kaum größer sein können: 44 Prozent für die AfD in Sachsen-Anhalt. Die Betroffenheit bei den Regierungsparteien in Berlin ist groß – die Antworten sind allerdings sehr verschieden. Der Reformkurs müsse unbedingt beibehalten werden, denn er sei quasi alternativlos, so der Bundeskanzler. Die SPD dagegen will das Paket aufmachen, Härten abmildern. Und nach Baden-Württembergs grünem Ministerpräsidenten Cem Özdemir und Bundesverteidigungsminister Boris Pistorius (SPD) will nun auch CDU-Ministerpräsident Hendrik Wüst ein AfD-Verbot prüfen lassen. Welches Signal kommt aus Sachsen-Anhalt? Wird Ulrich Siegmund Ministerpräsident? Geht es in Berlin so weiter wie bisher? Löst der Erdrutschsieg der AfD eine Koalitionskrise aus? Noch kann sich Friedrich Merz als CDU-Vorsitzender und Kanzler halten, doch wie sieht es nach den Wahlen in Mecklenburg-Vorpommern und Berlin aus?"
+    },
+    {
+        "uid": "3XI0wd-W",
+        "link": "https://www.fernsehserien.de/maybrit-illner/folgen/1065-zumutungen-abgewaehlt-wettlauf-um-gerechtigkeit-1902992",
+        "guests": [
+            {
+                "name": "Alexander Dobrindt",
+                "party": "CSU",
+                "role": "CSU, Bundesinnenminister",
+                "description": "CSU, Bundesinnenminister",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Tim Klüssendorf",
+                "party": "SPD",
+                "role": "SPD, Generalsekretär",
+                "description": "SPD, Generalsekretär",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Heidi Reichinnek",
+                "party": "DIE LINKE",
+                "role": "Die Linke, Fraktionsvorsitzende im Bundestag",
+                "description": "Die Linke, Fraktionsvorsitzende im Bundestag",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Gregor Peter Schmitz",
+                "party": null,
+                "role": "Vorsitzender der Chefredaktionen des stern, von GEO und Capital",
+                "description": "Vorsitzender der Chefredaktionen des stern, von GEO und Capital",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "24.09.2026",
+        "show": "Maybrit Illner",
+        "station": "ZDF",
+        "title": "Zumutungen abgewählt – Wettlauf um Gerechtigkeit?",
+        "description": "Gäste: Alexander Dobrindt (CSU, Bundesinnenminister), Tim Klüssendorf (SPD, Generalsekretär), Heidi Reichinnek (Die Linke, Fraktionsvorsitzende im Bundestag), Gregor Peter Schmitz (Vorsitzender der Chefredaktionen des stern, von GEO und Capital) Die Landtagswahlen sind vorüber – beruhigt hat sich das Land noch nicht. Unter dem Eindruck der Wahlsiege der AfD und der Linken stellen Politiker aus Union und SPD den Kurs der eigenen Regierung in Frage. Selbst der Kanzler entdeckt jetzt Ungerechtigkeiten und verspricht Antworten. Rückt die Bundesregierung nach den Wahlerfolgen von AfD und Linkspartei also nach links? Haben Grüne und SPD kein Problem damit, eine Koalition mit der Berliner Linken einzugehen? Einer Partei, die Enteignungen plant und in ihren Reihen Antisemitismus duldet? Gewählt wurde die Linke, weil sie verspricht, das Leben bezahlbar zu machen. Welche Ideen hat dazu die Bundesregierung?"
+    },
+    {
+        "uid": "ZtXrnb7f",
+        "link": "https://www.fernsehserien.de/maybrit-illner/folgen/1067-steigende-preise-wachsende-bedrohung-kommt-der-krieg-naeher-1907246",
+        "guests": [
+            {
+                "name": "Johann Wadephul",
+                "party": "CDU",
+                "role": "(CDU), Bundesaußenminister",
+                "description": "(CDU), Bundesaußenminister",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Ralf Stegner",
+                "party": "SPD",
+                "role": "(SPD), MdB, Außenpolitiker",
+                "description": "(SPD), MdB, Außenpolitiker",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Peter R. Neumann",
+                "party": null,
+                "role": "Politikwissenschaftler, Sicherheitsexperte, King’s College London",
+                "description": "Politikwissenschaftler, Sicherheitsexperte, King’s College London",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Mareike Müller",
+                "party": null,
+                "role": "Ukraine-Expertin, Journalistin und Autorin – u.a. „Die Zukunft erfinden – mitten im Krieg“",
+                "description": "Ukraine-Expertin, Journalistin und Autorin – u.a. „Die Zukunft erfinden – mitten im Krieg“",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Claudia Wittig",
+                "party": "BSW",
+                "role": "(BSW), stellvertretende Fraktionsvorsitzende im Landtag Sachsen-Anhalt, zugeschaltet",
+                "description": "(BSW), stellvertretende Fraktionsvorsitzende im Landtag Sachsen-Anhalt, zugeschaltet",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "15.10.2026",
+        "show": "Maybrit Illner",
+        "station": "ZDF",
+        "title": "Steigende Preise, wachsende Bedrohung – kommt der Krieg näher?",
+        "description": "Gäste: Johann Wadephul ((CDU), Bundesaußenminister), Ralf Stegner ((SPD), MdB, Außenpolitiker), Peter Neumann (Politikwissenschaftler, Sicherheitsexperte, King’s College London), Mareike Müller (Ukraine-Expertin, Journalistin und Autorin – u.a. „Die Zukunft erfinden – mitten im Krieg“), Claudia Wittig ((BSW), stellvertretende Fraktionsvorsitzende im Landtag Sachsen-Anhalt, zugeschaltet) In Kiew sterben wieder Menschen – und Putin greift die Energieanlagen in der Ukraine weiter Nacht für Nacht an. Schon seit zwei Tagen gibt es keine Warnhinweise der US-Geheimdienste mehr für die ukrainische Armee. Stattdessen vereinbart Donald Trump einen Deal über die Lieferung von Diesel aus Russland, um sich Stimmen für die Midterms in zwei Wochen zu sichern. Die Europäer stehen mit ihrer Solidarität und den neuen Sanktionen gegen Russland allein da. Gleichzeitig häufen sich die hybriden Angriffe auf Deutschland und Europa – die Bedrohung wächst, während die Einigkeit im Inneren abnimmt. AfD und BSW fordern ein Ende der Sanktionen gegen Russland, und Altkanzler Schröder feiert mit Putin Geburtstag. Braucht es neue Gespräche mit Moskau – oder wird der Wunsch nach Frieden und günstiger Energie zum Hebel für Putins Interessen? Wie viel Diplomatie ist nötig – und wie viel Druck auf Moskau muss bleiben? Wie viel Streit gibt es darüber in Brüssel und Berlin? Steht die Ukraine vor dem härtesten Winter seit Kriegsbeginn?"
+    },
+    {
+        "uid": "fCzd0-fB",
+        "link": "https://www.fernsehserien.de/maybrit-illner/folgen/1066-rente-pflege-steuern-wann-sind-reformen-gerecht-1905879",
+        "guests": [
+            {
+                "name": "Thorsten Frei",
+                "party": "CDU",
+                "role": "CDU, Vorsitzender der CDU/​CSU-Fraktion im Bundestag",
+                "description": "CDU, Vorsitzender der CDU/​CSU-Fraktion im Bundestag",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Karl Lauterbach",
+                "party": "SPD",
+                "role": "SPD, MdB, früherer Bundesgesundheitsminister",
+                "description": "SPD, MdB, früherer Bundesgesundheitsminister",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Katharina Dröge",
+                "party": "Bündnis 90/Die Grünen",
+                "role": "Bündnis 90/​Die Grünen, Vorsitzende der Bundestagsfraktion",
+                "description": "Bündnis 90/​Die Grünen, Vorsitzende der Bundestagsfraktion",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Michael Hüther",
+                "party": null,
+                "role": "Ökonom, Direktor des Instituts der deutschen Wirtschaft Köln",
+                "description": "Ökonom, Direktor des Instituts der deutschen Wirtschaft Köln",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Gerald Traufetter",
+                "party": null,
+                "role": "Chefkorrespondent für „Der Spiegel“ im Hauptstadtbüro Berlin",
+                "description": "Chefkorrespondent für „Der Spiegel“ im Hauptstadtbüro Berlin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "08.10.2026",
+        "show": "Maybrit Illner",
+        "station": "ZDF",
+        "title": "Rente, Pflege, Steuern – wann sind Reformen gerecht?",
+        "description": "Gäste: Thorsten Frei (CDU, Vorsitzender der CDU/​CSU-Fraktion im Bundestag), Karl Lauterbach (SPD, MdB, früherer Bundesgesundheitsminister), Katharina Dröge (Bündnis 90/​Die Grünen, Vorsitzende der Bundestagsfraktion), Michael Hüther (Ökonom, Direktor des Instituts der deutschen Wirtschaft Köln), Gerald Traufetter (Chefkorrespondent für „Der Spiegel“ im Hauptstadtbüro Berlin) Ob Politik, Wirtschaft oder Bürger – alle sind sich einig: Das Land muss dringend reformiert werden. Nur auf wessen Kosten? Die Frage ist in der Regierung seit den Landtagswahlen stark umstritten. Denn bei Rente, Pflege und Steuern geht es nun um mehr Gerechtigkeit. Gerechtigkeit für wen? Wer soll verzichten, wer wird entlastet – und wer entscheidet darüber? Der Kanzler hat Widersacher in der eigenen Partei, in der SPD und unter den Ministerpräsidenten. Im Koalitionsausschuss am Mittwoch kommt deshalb vieles zusammen: offene Reformfragen – und die Wahl eines AfD-Politikers zum Landtagspräsidenten in Sachsen-Anhalt, die das Misstrauen zwischen SPD und Union weiter verschärft. Wie findet man da neue Kompromisse – und wie schnell? Kommt 2026 endlich der Herbst der Reformen? Oder werden die letzten Einigungen und „Gesamtkunstwerke“ zerredet? Ist das die letzte Chance für den Kanzler und seine Regierung?"
+    },
+    {
+        "uid": "mP_ciUP8",
+        "link": "https://www.fernsehserien.de/maybrit-illner/folgen/1072-trump-putin-xi-neue-weltordnung-ohne-europa-1916652",
+        "guests": [
+            {
+                "name": "Sigmar Gabriel",
+                "party": "SPD",
+                "role": "Vorsitzender „Atlantik-Brücke e. V.“, ehemaliger SPD-Parteivorsitzender und Außenminister",
+                "description": "Vorsitzender „Atlantik-Brücke e. V.“, ehemaliger SPD-Parteivorsitzender und Außenminister",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Sergey Lagodinsky",
+                "party": "Bündnis 90/Die Grünen",
+                "role": "B’90/​Die Grünen), stellvertretender Fraktionsvorsitzender der Grünen/​ EFA im Europäischen Parlament",
+                "description": "B’90/​Die Grünen), stellvertretender Fraktionsvorsitzender der Grünen/​ EFA im Europäischen Parlament",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Carlo Masala",
+                "party": null,
+                "role": "Militärexperte, Professor für Internationale Politik, Universität der Bundeswehr in München",
+                "description": "Militärexperte, Professor für Internationale Politik, Universität der Bundeswehr in München",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Nicole Deitelhoff",
+                "party": null,
+                "role": "Professorin Internationale Beziehungen und Theorien globaler Ordnungspolitik Goethe-Universität Frankfurt/​Main, Direktorin Leibniz-Institut für Friedens- und Konfliktforschung (PRIF)",
+                "description": "Professorin Internationale Beziehungen und Theorien globaler Ordnungspolitik Goethe-Universität Frankfurt/​Main, Direktorin Leibniz-Institut für Friedens- und Konfliktforschung (PRIF)",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Marina Rudyak",
+                "party": null,
+                "role": "Sinologin an der Universität Heidelberg, Autorin u.a. „Dialog mit dem Drachen – Wie uns strategische Empathie gegenüber China stärken kann“",
+                "description": "Sinologin an der Universität Heidelberg, Autorin u.a. „Dialog mit dem Drachen – Wie uns strategische Empathie gegenüber China stärken kann“",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "19.11.2026",
+        "show": "Maybrit Illner",
+        "station": "ZDF",
+        "title": "Trump, Putin, Xi – neue Weltordnung ohne Europa?",
+        "description": "Gäste: Sigmar Gabriel (Vorsitzender „Atlantik-Brücke e. V.“, ehemaliger SPD-Parteivorsitzender und Außenminister), Sergey Lagodinsky (B’90/​Die Grünen), stellvertretender Fraktionsvorsitzender der Grünen/​ EFA im Europäischen Parlament), Carlo Masala (Militärexperte, Professor für Internationale Politik, Universität der Bundeswehr in München), Nicole Deitelhoff (Professorin Internationale Beziehungen und Theorien globaler Ordnungspolitik Goethe-Universität Frankfurt/​Main, Direktorin Leibniz-Institut für Friedens- und Konfliktforschung (PRIF)), Marina Rudyak (Sinologin an der Universität Heidelberg, Autorin u.a. „Dialog mit dem Drachen – Wie uns strategische Empathie gegenüber China stärken kann“) Trump, Putin und Xi treffen sich in China – in Berlin versammelt Bundeskanzler Merz die sogenannte „Koalition der Willigen“. Der Gipfel in Shenzhen wird im Rest der Welt kritisch beäugt. Werden die drei Großen versuchen, die Welt unter sich aufzuteilen? Dass sich zur selben Zeit in Berlin die Unterstützer der Ukraine treffen, scheint kein Zufall zu sein. Können die „Willigen“ verhindern, dass Teile der Ukraine der russischen Einflusssphäre zugeschlagen werden? Könnte Trump die Ukraine auch militärisch fallen lassen, damit Russland und China ihm im Iran weiterhelfen? Trump ist in der schwächsten Phase seiner Präsidentschaft. Warum sonst wollte er diesen Gipfel? Welche Rolle wird China spielen? Schweißt der Druck eine neue Koalition der westlichen Mächte zusammen – ohne die USA? Und was kann Deutschland in dieser Lage tun?"
+    },
+    {
+        "uid": "W_O_lfxw",
+        "link": "https://www.fernsehserien.de/maybrit-illner/folgen/1068-trumps-kampf-um-die-macht-wie-gefaehrlich-ist-das-fuer-die-welt-1909540",
+        "guests": [
+            {
+                "name": "Armin Laschet",
+                "party": "CDU",
+                "role": "CDU, Vorsitzender des Auswärtigen Ausschusses im Bundestag",
+                "description": "CDU, Vorsitzender des Auswärtigen Ausschusses im Bundestag",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Anthony Scaramucci",
+                "party": null,
+                "role": "US-Unternehmer, zehn Tage lang Kommunikationsdirektor während Trumps erster Amtszeit",
+                "description": "US-Unternehmer, zehn Tage lang Kommunikationsdirektor während Trumps erster Amtszeit",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Michael Mittermeier",
+                "party": null,
+                "role": "Comedian, Kabarettist, Amerikanist",
+                "description": "Comedian, Kabarettist, Amerikanist",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Stormy-Annika Mildner",
+                "party": null,
+                "role": "Wirtschaftswissenschaftlerin und Direktorin des Aspen Institut Deutschland",
+                "description": "Wirtschaftswissenschaftlerin und Direktorin des Aspen Institut Deutschland",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Frederik Pleitgen",
+                "party": null,
+                "role": "",
+                "description": "",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "22.10.2026",
+        "show": "Maybrit Illner",
+        "station": "ZDF",
+        "title": "Trumps Kampf um die Macht – Wie gefährlich ist das für die Welt?",
+        "description": "Gäste: Armin Laschet (CDU, Vorsitzender des Auswärtigen Ausschusses im Bundestag), Anthony Scaramucci (US-Unternehmer, zehn Tage lang Kommunikationsdirektor während Trumps erster Amtszeit), Michael Mittermeier (Comedian, Kabarettist, Amerikanist), Stormy-Annika Mildner (Wirtschaftswissenschaftlerin und Direktorin des Aspen Institut Deutschland), Frederik Pleitgen Donald Trump steht vor den Zwischenwahlen zum US-Kongress so schlecht da wie lange nicht. Steigende Lebenshaltungskosten, der Krieg in der Ukraine, dessen schnelles Ende er versprochen hatte, und ein neuer Krieg gegen Iran kosten ihn Vertrauen. Und ausgerechnet bei der Wirtschaft trauen die Amerikaner den Demokraten inzwischen mehr zu als Trumps Republikanern. Sein Kampf zu Hause hat auch internationale Folgen: Angeblich, um die Energiepreise zu drücken, öffnet Trump russischem Diesel die Häfen in den USA und Putin wieder den Weg auf die internationale Bühne. Wolodymyr Selenskyj solle abtreten, er wolle keinen Frieden und sei ohnehin an allem schuld. Selenskyj spricht von Verrat. Was, wenn ein angeschlagener US-Präsident die Ukraine fallen ließe – und Putin dann auf beiden Seiten des Atlantiks von der Krise profitiert? Sorgen Kriegsangst und Inflation für eine weitere Spaltung der Gesellschaft in den USA und auch bei uns – mit unabsehbaren Folgen?"
+    },
+    {
+        "uid": "QbYhcFxA",
+        "link": "https://www.fernsehserien.de/maybrit-illner/folgen/1070-wahl-verloren-macht-erhalten-wird-trump-noch-gefaehrlicher-1913550",
+        "guests": [
+            {
+                "name": "Norbert Röttgen",
+                "party": "CDU",
+                "role": "CDU, stellvertretender Fraktionsvorsitzender der CDU/​ CSU-Fraktion, Mitglied im Auswärtigen Ausschuss",
+                "description": "CDU, stellvertretender Fraktionsvorsitzender der CDU/​ CSU-Fraktion, Mitglied im Auswärtigen Ausschuss",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Jan van Aken",
+                "party": "DIE LINKE",
+                "role": "Die Linke, Mitglied Auswärtiger Ausschuss im Bundestag",
+                "description": "Die Linke, Mitglied Auswärtiger Ausschuss im Bundestag",
+                "validation_status": "accept",
+                "validation_reason": "extended_person_name"
+            },
+            {
+                "name": "Ben Hodges",
+                "party": null,
+                "role": "US-General a. D., ehemaliger Oberkommandeur der US-Armee in Europa",
+                "description": "US-General a. D., ehemaliger Oberkommandeur der US-Armee in Europa",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Frank Sauer",
+                "party": null,
+                "role": "Politikwissenschaftler, Experte für Sicherheitspolitik an der Universität der Bundeswehr in München",
+                "description": "Politikwissenschaftler, Experte für Sicherheitspolitik an der Universität der Bundeswehr in München",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Souad Mekhennet",
+                "party": null,
+                "role": "deutsche Journalistin in Washington, Expertin für internationale Sicherheit",
+                "description": "deutsche Journalistin in Washington, Expertin für internationale Sicherheit",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "05.11.2026",
+        "show": "Maybrit Illner",
+        "station": "ZDF",
+        "title": "Wahl verloren, Macht erhalten – wird Trump noch gefährlicher?",
+        "description": "Gäste: Norbert Röttgen (CDU, stellvertretender Fraktionsvorsitzender der CDU/​ CSU-Fraktion, Mitglied im Auswärtigen Ausschuss), Jan Van Aken (Die Linke, Mitglied Auswärtiger Ausschuss im Bundestag), Ben Hodges (US-General a. D., ehemaliger Oberkommandeur der US-Armee in Europa), Frank Sauer (Politikwissenschaftler, Experte für Sicherheitspolitik an der Universität der Bundeswehr in München), Souad Mekhennet (deutsche Journalistin in Washington, Expertin für internationale Sicherheit) Bei den Zwischenwahlen haben die Amerikaner Trump eine Abfuhr erteilt. Die Demokraten gewinnen die Mehrheit in beiden Kammern. Ein neuer Krieg im Iran, kein Frieden für die Ukraine, hohe Spritpreise und ein umstrittener Diesel-Deal mit Putin – gebrochene Versprechen brachten ihm das Desaster. Doch ausgerechnet in der Außen- und Handelspolitik kann der Präsident weiter recht eigenständig handeln. Völlig unklar, wie Trump aus der Sackgasse mit Teheran herauskommen will. In Abu Dhabi werden Vertreter aus Washington, Kiew und Moskau über ein Ende des Krieges in der Ukraine verhandeln – Europa ist nicht dabei. Bundeskanzler Merz versucht, mit zusätzlicher Winterhilfe und einem Treffen der „Koalition der Willigen“ in Berlin gegenzusteuern. Ändert Trump nun noch mehr seinen Kurs gegenüber Putin? Wie können Europa und die Regierung Merz Einfluss auf einen möglichen Frieden bekommen? Oder droht eine Friedenslösung, über die andere entscheiden – auf Kosten der Ukraine?"
+    },
+    {
+        "uid": "omVMPYCH",
+        "link": "https://www.fernsehserien.de/maybrit-illner/folgen/1071-land-fuer-frieden-wird-europa-neu-aufgeteilt-1914818",
+        "guests": [
+            {
+                "name": "Armin Laschet",
+                "party": "CDU",
+                "role": "CDU, Vorsitzender des Auswärtigen Ausschusses im Bundestag",
+                "description": "CDU, Vorsitzender des Auswärtigen Ausschusses im Bundestag",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Dmytro Kuleba",
+                "party": null,
+                "role": "ehemaliger ukrainischer Außenminister",
+                "description": "ehemaliger ukrainischer Außenminister",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Amira Mohamed Ali",
+                "party": "BSW",
+                "role": "BSW, Parteivorsitzende",
+                "description": "BSW, Parteivorsitzende",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Christian Mölling",
+                "party": null,
+                "role": "Sicherheitsexperte, Senior Adviser am European Policy Centre und Direktor des Think Tanks EDINA",
+                "description": "Sicherheitsexperte, Senior Adviser am European Policy Centre und Direktor des Think Tanks EDINA",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Katrin Eigendorf",
+                "party": null,
+                "role": "internationale ZDF-Sonderkorrespondentin",
+                "description": "internationale ZDF-Sonderkorrespondentin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "12.11.2026",
+        "show": "Maybrit Illner",
+        "station": "ZDF",
+        "title": "Land für Frieden – wird Europa neu aufgeteilt?",
+        "description": "Gäste: Thorsten Frei (CDU, Vorsitzender der CDU/​CSU-Fraktion im Bundestag), Dmytro Kuleba (ehemaliger ukrainischer Außenminister), Amira Mohamed Ali (BSW, Parteivorsitzende), Christian Mölling (Sicherheitsexperte, Senior Adviser am European Policy Centre und Direktor des Think Tanks EDINA), Katrin Eigendorf (internationale ZDF-Sonderkorrespondentin) US-Präsident Donald Trump stellt die Ukraine auf Gebietsverluste ein, und für Europa stellt er ein „sehr großes“ Abkommen in Aussicht. In Abu Dhabi lehnt Russland einen Waffenstillstand wieder ab und will stattdessen die Sicherheitsordnung Europas neu verhandeln. Wird das, wenn überhaupt, ein Frieden, den Putin und Trump diktieren? Europa ringt um seinen Platz am Verhandlungstisch – und ist dabei tief gespalten. Merz verlangt Ukraine-Mittel von allen EU-Staaten und macht seine Zustimmung zu anderen Finanzfragen davon abhängig. Italiens Regierungschefin Meloni kritisiert Europas zersplitterte Diplomatie und fordert einen gemeinsamen Verhandlungsführer. Wer bezahlt – und wer verhandelt? Beim Treffen in Dublin muss Europa klären, ob es mit einer Stimme spricht oder bei den Entscheidungen über die Zukunft der Ukraine und die Sicherheit des Kontinents weiter nur Zuschauer bleibt."
+    },
+    {
+        "uid": "5__g__T9",
+        "link": "https://www.fernsehserien.de/maybrit-illner/folgen/1069-deutschland-unter-druck-viel-zorn-wenig-zuversicht-1911486",
+        "guests": [
+            {
+                "name": "Joachim Gauck",
+                "party": null,
+                "role": "Bundespräsident a. D.",
+                "description": "Bundespräsident a. D.",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Philipp Blom",
+                "party": null,
+                "role": "Historiker und Autor",
+                "description": "Historiker und Autor",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Melanie Amann",
+                "party": null,
+                "role": "Chefredakteurin Digital der Funke Zentralredaktion",
+                "description": "Chefredakteurin Digital der Funke Zentralredaktion",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Paul Ronzheimer",
+                "party": null,
+                "role": "„Global Reporter“ und Podcaster, Axel Springer",
+                "description": "„Global Reporter“ und Podcaster, Axel Springer",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "29.10.2026",
+        "show": "Maybrit Illner",
+        "station": "ZDF",
+        "title": "Deutschland unter Druck – viel Zorn, wenig Zuversicht?",
+        "description": "Gäste: Joachim Gauck (Bundespräsident a. D.), Philipp Blom (Historiker und Autor), Melanie Amann (Chefredakteurin Digital der Funke Zentralredaktion), Paul Ronzheimer („Global Reporter“ und Podcaster, Axel Springer) In vielen Ländern Europas geht die Jugend auf die Straße. Die Jugendlichen haben unterschiedliche Anliegen, aber es eint sie das Gefühl, von der Politik vergessen und verraten zu sein. In einer Welt der Kriege, Krisen und hohen Preise fürchten sie um ihre Zukunft. Viele Menschen zweifeln mittlerweile daran, dass die Demokratie noch Antworten auf die großen Probleme unserer Zeit findet, und wenden sich Parteien der extremen Rechten und Linken zu. Trump, Putin, der Krieg in der Ukraine und der Konflikt mit dem Iran setzen Europa von außen unter Druck. Wie kann Europa, wie kann Deutschland sein demokratisches Politik- und Gesellschaftsmodell gegen seine Feinde von außen und innen behaupten? Wie kann aus Angst und Wut wieder Mut und Zuversicht werden? Was muss die Politik leisten, damit die Menschen ihr wieder vertrauen?"
+    },
+    {
+        "uid": "ExTYek9l",
+        "link": "https://www.fernsehserien.de/maybrit-illner/folgen/1073-hohe-schulden-schwache-reformen-verspielt-schwarz-rot-die-zukunft-1918751",
+        "guests": [
+            {
+                "name": "Thorsten Frei",
+                "party": "CDU",
+                "role": "CDU, Vorsitzender der CDU/​CSU-Fraktion im Bundestag",
+                "description": "CDU, Vorsitzender der CDU/​CSU-Fraktion im Bundestag",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Tim Klüssendorf",
+                "party": "SPD",
+                "role": "SPD-Generalsekretär",
+                "description": "SPD-Generalsekretär",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Moritz Schularick",
+                "party": null,
+                "role": "Ökonom und Präsident des Kiel Instituts für Weltwirtschaft",
+                "description": "Ökonom und Präsident des Kiel Instituts für Weltwirtschaft",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Quentin Gärtner",
+                "party": null,
+                "role": "Autor",
+                "description": "Autor",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Mariam Lau",
+                "party": null,
+                "role": "politische Korrespondentin der ZEIT",
+                "description": "politische Korrespondentin der ZEIT",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "26.11.2026",
+        "show": "Maybrit Illner",
+        "station": "ZDF",
+        "title": "Hohe Schulden, schwache Reformen – verspielt Schwarz-Rot die Zukunft?",
+        "description": "Gäste: Thorsten Frei (CDU, Vorsitzender der CDU/​CSU-Fraktion im Bundestag), Tim Klüssendorf (SPD-Generalsekretär), Moritz Schularick (Ökonom und Präsident des Kiel Instituts für Weltwirtschaft), Quentin Gärtner (Autor), Mariam Lau (politische Korrespondentin der ZEIT) Schwarz-Rot ringt um den Bundeshaushalt. Jeder dritte ausgegebene Euro wird 2027 schuldenfinanziert sein – ein Rekord. Gestritten wird aber nicht um Einsparungen, sondern vor allem um kleinere Entlastungen wie die Stromsteuersenkung und den Ausgleich der kalten Progression – Ausgang ungewiss. Auch strukturelle Einsparungen sind immer noch nicht geeint – Beispiel Rente. Die CDU drängt, die SPD droht, und beide stellen einander Ultimaten: Dauert es beim Arbeitszeitgesetz länger, kommt erst einmal die Reichensteuer nicht. Vertrauen zwischen Partnern sieht anders aus. Selbst wenn der Haushalt für 2027 mit vielen Tricks verabschiedet wird: Milliardenlücken, Schuldenberg und Zinslast sind riesig. Werden wir bald nicht mehr über Entlastung für die Bürger reden, sondern über radikale Kürzungen und höhere Steuern? Was hält Schwarz-Rot noch zusammen, wenn das Geld fehlt?"
+    },
+    {
+        "uid": "9Z-LA6cH",
+        "link": "https://www.fernsehserien.de/maybrit-illner/folgen/1074-tech-milliardaere-ungebremst-wie-gefaehrlich-ist-ihre-macht-1920715",
+        "guests": [
+            {
+                "name": "Karl Lauterbach",
+                "party": "SPD",
+                "role": "SPD, Vorsitzender des Ausschusses für Forschung, Technologie, Raumfahrt und Technikfolgenabschätzung im Bundestag",
+                "description": "SPD, Vorsitzender des Ausschusses für Forschung, Technologie, Raumfahrt und Technikfolgenabschätzung im Bundestag",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Thomas Jarzombek",
+                "party": "CDU",
+                "role": "CDU, Staatssekretär beim Bundesministerium für Digitales und Staatsmodernisierung",
+                "description": "CDU, Staatssekretär beim Bundesministerium für Digitales und Staatsmodernisierung",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Wolfgang Ischinger",
+                "party": null,
+                "role": "Vorsitzender der Münchner Sicherheitskonferenz (MSC)",
+                "description": "Vorsitzender der Münchner Sicherheitskonferenz (MSC)",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Sascha Lobo",
+                "party": null,
+                "role": "Autor und Strategieberater mit den Schwerpunkten KI und Digitalisierung",
+                "description": "Autor und Strategieberater mit den Schwerpunkten KI und Digitalisierung",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Ulrike Franke",
+                "party": null,
+                "role": "European Council on Foreign Relations, Forschungsschwerpunkte: Zukunft der Kriegsführung und die Auswirkungen neuer Technologien wie Drohnen und künstliche Intelligenz auf Geopolitik",
+                "description": "European Council on Foreign Relations, Forschungsschwerpunkte: Zukunft der Kriegsführung und die Auswirkungen neuer Technologien wie Drohnen und künstliche Intelligenz auf Geopolitik",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "03.12.2026",
+        "show": "Maybrit Illner",
+        "station": "ZDF",
+        "title": "Tech-Milliardäre ungebremst – wie gefährlich ist ihre Macht?",
+        "description": "Gäste: Karl Lauterbach (SPD, Vorsitzender des Ausschusses für Forschung, Technologie, Raumfahrt und Technikfolgenabschätzung im Bundestag), Thomas Jarzombek (CDU, Staatssekretär beim Bundesministerium für Digitales und Staatsmodernisierung), Wolfgang Ischinger (Vorsitzender der Münchner Sicherheitskonferenz (MSC)), Sascha Lobo (Autor und Strategieberater mit den Schwerpunkten KI und Digitalisierung), Ulrike Franke (European Council on Foreign Relations, Forschungsschwerpunkte: Zukunft der Kriegsführung und die Auswirkungen neuer Technologien wie Drohnen und künstliche Intelligenz auf Geopolitik) Geschäfte mit China und eine mutmaßliche Spionin an seiner Seite: Nvidia-Chef Jensen Huang steht im Zentrum einer Affäre, in der es um Geld, politischen Einfluss und nationale Sicherheit geht. US-Präsident Trump stellte sich demonstrativ hinter ihn und setzte sich für seine Rückkehr an die Spitze des Unternehmens ein. Huang und die Chefs der großen US-Tech-Konzerne Elon Musk, Peter Thiel und Sam Altman mischen längst in der Politik mit. Sie verfügen über Schlüsseltechnologien, Daten und Milliarden – und haben so auch Einfluss auf die Kriege dieser Welt und die Sicherheit von Staaten. Cyberangriffe auf Firmen und Supermärkte, Drohnen über Flughäfen und Konferenzorten: Die Bedrohung digitaler und kritischer Infrastruktur wächst. Bei vielen der Angriffe stehen staatliche oder staatlich unterstützte Akteure aus Russland und China unter Verdacht. Wie sicher sind Deutschland und Europa noch? Muss die NATO auch beim Schutz vor Cyberangriffen und Sabotage eine größere Rolle übernehmen? Wer setzt den Tech-Milliardären Grenzen? Und kann die Politik die Entwicklung überhaupt noch steuern?"
+    },
+    {
+        "uid": "e6vD1iHy",
+        "link": "https://www.fernsehserien.de/maybrit-illner/folgen/1075-stunde-der-wahrheit-welche-macht-hat-die-afd-jetzt-1922318",
+        "guests": [
+            {
+                "name": "Franziska Hoppermann",
+                "party": "CDU",
+                "role": "CDU-Generalsekretärin",
+                "description": "CDU-Generalsekretärin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Stefanie Hubig",
+                "party": "SPD",
+                "role": "Bundesjustizministerin (SPD)",
+                "description": "Bundesjustizministerin (SPD)",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Tobias Rausch",
+                "party": "AfD",
+                "role": "Generalsekretär der AfD Sachsen-Anhalt",
+                "description": "Generalsekretär der AfD Sachsen-Anhalt",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Alexander Prinz",
+                "party": null,
+                "role": "YouTuber und Autor",
+                "description": "YouTuber und Autor",
+                "validation_status": "accept",
+                "validation_reason": "extended_person_name"
+            },
+            {
+                "name": "Dagmar Rosenfeld",
+                "party": null,
+                "role": "Journalistin",
+                "description": "Journalistin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "10.12.2026",
+        "show": "Maybrit Illner",
+        "station": "ZDF",
+        "title": "Stunde der Wahrheit – welche Macht hat die AfD jetzt?",
+        "description": "Gäste: Franziska Hoppermann (CDU-Generalsekretärin), Stefanie Hubig (Bundesjustizministerin (SPD)), Tobias Rausch (Generalsekretär der AfD Sachsen-Anhalt), Alexander Prinz (YouTuber und Autor), Dagmar Rosenfeld (Journalistin) Mit Ulrich Siegmund stellt die AfD erstmals einen Ministerpräsidenten in Deutschland – eine „Zäsur“, wie es von allen Seiten heißt. Für Friedrich Merz beginnt damit ein schwieriger Spagat: Er will „konzentriert und gelassen“ mit dem neuen Regierungschef umgehen, eine Normalisierung der AfD aber verhindern. 44 Stimmen bekam Siegmund im Magdeburger Landtag, fünf mehr, als seine Fraktion Sitze hat. Der Verdacht, dass auch CDU-Abgeordnete ihn ins Amt gewählt haben, ist nicht ausgeräumt. Merz weist ihn zurück, Markus Söder hält es für möglich. Mit Mike Mohring wechselt zudem ein früherer CDU-Landeschef in die AfD-Regierung. Seine Partei will ihn jetzt ausschließen. Wie glaubwürdig ist die Brandmauer der Union noch? In Sachsen-Anhalt will die AfD ihre Macht nutzen: unter anderem für mehr Abschiebungen und Sonderklassen für Kinder von Asylbewerbern. Schulen, Kultur und Verwaltung sollen nach den Vorstellungen der AfD umgebaut werden. Was wird diese Regierung wirklich in Angriff nehmen? Und wie weit reicht Siegmunds Einfluss über Magdeburg hinaus – bis in den Bundesrat?"
+    },
+    {
+        "uid": "LkMp3Ysb",
+        "link": "https://www.fernsehserien.de/maybrit-illner/folgen/ist-das-jetzt-der-neustart-herr-merz-1894670",
+        "guests": [],
+        "date": "02.07.2026",
+        "show": "Maybrit Illner",
+        "station": "ZDF",
+        "title": "Ist das jetzt der Neustart, Herr Merz?",
+        "description": "Der Koalitionsausschuss hat sich auf ein großes Reformpaket verständigt – trotz der Differenzen zwischen CDU, CSU und SPD und der schwierigen Haushaltslage. Der Druck ist enorm. Werden diese Reformen reichen, um das Land aus der Dauerkrise und die Wirtschaft wieder in Schwung zu bringen? Kommen Entlastungen für die große Mehrheit? Werden die Lasten fair verteilt? Friedrich Merz, CDU Bundeskanzler"
+    },
+    {
+        "uid": "2P2aIy5Q",
+        "link": "https://www.fernsehserien.de/maybrit-illner/folgen/maybrit-illner-spezial-vom-06-09-2026-1899764",
+        "guests": [
+            {
+                "name": "Thorsten Frei",
+                "party": "CDU",
+                "role": "CDU, Fraktionsvorsitzender der CDU/​CSU",
+                "description": "CDU, Fraktionsvorsitzender der CDU/​CSU",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Beatrix von Storch",
+                "party": "AfD",
+                "role": "AfD, Stellv. Fraktionsvorsitzende",
+                "description": "AfD, Stellv. Fraktionsvorsitzende",
+                "validation_status": "accept",
+                "validation_reason": "extended_person_name"
+            },
+            {
+                "name": "Ines Schwerdtner",
+                "party": "DIE LINKE",
+                "role": "Die Linke, Parteivorsitzende",
+                "description": "Die Linke, Parteivorsitzende",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Dieter Hallervorden",
+                "party": null,
+                "role": "Kabarettist und Schauspieler",
+                "description": "Kabarettist und Schauspieler",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Olaf Sundermeyer",
+                "party": null,
+                "role": "Journalist und Autor",
+                "description": "Journalist und Autor",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Kerstin Münstermann",
+                "party": null,
+                "role": "Parlamentsredaktion „Rheinische Post“",
+                "description": "Parlamentsredaktion „Rheinische Post“",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "06.09.2026",
+        "show": "Maybrit Illner",
+        "station": "ZDF",
+        "title": "maybrit illner spezial vom 06.09.2026",
+        "description": "Sachsen-Anhalt nach der Wahl: Kann die AfD alleine regieren, oder steht das Land vor komplizierten und schwierigen Koalitionsverhandlungen? Wer will oder kann mit wem regieren? Was bedeuten die Wahlergebnisse für das Land und die Bundesregierung? Maybrit Illner diskutiert am Wahl-Sonntag ab 22:15 Uhr im ZDF mit dem Vorsitzenden der Unionsfraktion, Thorsten Frei (CDU), der stellvertretenden AfD-Bundestagsfraktionsvorsitzenden Beatrix von Storch, der Co-Vorsitzenden der Linken, Ines Schwerdtner, dem Kabarettisten Dieter Hallervorden, dem Autor Olaf Sundermeyer und der Journalistin Kerstin Münstermann („Rheinische Post“)."
+    },
+    {
+        "uid": "ZZqeNguQ",
+        "link": "https://www.fernsehserien.de/maybrit-illner/folgen/maybrit-illner-spezial-vom-21-09-2026-1911073",
+        "guests": [
+            {
+                "name": "Thorsten Frei",
+                "party": "CDU",
+                "role": "CDU, Vorsitzender der CDU/​CSU-Fraktion im Bundestag",
+                "description": "CDU, Vorsitzender der CDU/​CSU-Fraktion im Bundestag",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Sigmar Gabriel",
+                "party": "SPD",
+                "role": "Vorsitzender „Atlantik-Brücke e.V.“, ehemaliger SPD-Parteivorsitzender und Außenminister",
+                "description": "Vorsitzender „Atlantik-Brücke e.V.“, ehemaliger SPD-Parteivorsitzender und Außenminister",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Christian Stecker",
+                "party": null,
+                "role": "Politikwissenschaftler, Professor der TU Darmstadt",
+                "description": "Politikwissenschaftler, Professor der TU Darmstadt",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Eva Quadbeck",
+                "party": null,
+                "role": "Chefredakteurin und Leiterin des Hauptstadtbüros „RedaktionsNetzwerk Deutschland“ (RND)",
+                "description": "Chefredakteurin und Leiterin des Hauptstadtbüros „RedaktionsNetzwerk Deutschland“ (RND)",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Manuela Schwesig",
+                "party": "SPD",
+                "role": "SPD, Ministerpräsidentin Mecklenburg-Vorpommern, geschaltet aus Schwerin",
+                "description": "SPD, Ministerpräsidentin Mecklenburg-Vorpommern, geschaltet aus Schwerin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "21.09.2026",
+        "show": "Maybrit Illner",
+        "station": "ZDF",
+        "title": "maybrit illner spezial vom 21.09.2026",
+        "description": "Gäste: Thorsten Frei (CDU, Vorsitzender der CDU/​CSU-Fraktion im Bundestag), Sigmar Gabriel (Vorsitzender „Atlantik-Brücke e.V.“, ehemaliger SPD-Parteivorsitzender und Außenminister), Christian Stecker (Politikwissenschaftler, Professor der TU Darmstadt), Eva Quadbeck (Chefredakteurin und Leiterin des Hauptstadtbüros „RedaktionsNetzwerk Deutschland“ (RND)), Manuela Schwesig (SPD, Ministerpräsidentin Mecklenburg-Vorpommern, geschaltet aus Schwerin) Wer will oder kann mit wem regieren? Was bedeuten die Wahlergebnisse für das Land und die Bundesregierung? Maybrit Illner diskutiert mit Politikern und Beobachtern."
     }
 ]

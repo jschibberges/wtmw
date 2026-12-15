@@ -3103,5 +3103,756 @@
         "station": "Das Erste",
         "title": "Nach den Wahlen in Rheinland-Pfalz",
         "description": "Am Sonntag entscheiden die Wählerinnen und Wähler in Rheinland-Pfalz über ihre künftige Landesregierung. Nach 35 Jahren sozialdemokratischer Führung liefern sich Ministerpräsident Alexander Schweitzer und CDU-Spitzenkandidat Gordon Schnieder ein enges Rennen. Doch egal, wer gewinnt: Für die schwarz-rote Koalition in Berlin kann es schwierig werden, denn eine der beiden Regierungsparteien wird einen schmerzhaften Verlust hinnehmen müssen. Kann Amtsinhaber Schweitzer seine Position trotz der Schwäche der SPD auf Bundesebene verteidigen? Ist es, wie in Baden-Württemberg, wieder eine Personenwahl oder waren Themen wahlentscheidend? Und was bedeutet das Ergebnis für Stabilität und Handlungsfähigkeit der Koalition in Berlin?"
+    },
+    {
+        "uid": "2qf8fiIi",
+        "link": "https://www.fernsehserien.de/caren-miosga/folgen/72-hohe-preise-wenig-zuversicht-wie-findet-deutschland-aus-der-krise-1871385",
+        "guests": [
+            {
+                "name": "Jens Spahn",
+                "party": "CDU",
+                "role": "Vorsitzender der CDU/​CSU-Fraktion",
+                "description": "Vorsitzender der CDU/​CSU-Fraktion",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Monika Schnitzer",
+                "party": null,
+                "role": "Vorsitzende des Sachverständigenrates zur Begutachtung der gesamtwirtschaftlichen Entwicklung",
+                "description": "Vorsitzende des Sachverständigenrates zur Begutachtung der gesamtwirtschaftlichen Entwicklung",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Karina Mößbauer",
+                "party": null,
+                "role": "Journalistin The Pioneer",
+                "description": "Journalistin The Pioneer",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "19.04.2026",
+        "show": "Caren Miosga",
+        "station": "Das Erste",
+        "title": "Hohe Preise, wenig Zuversicht – wie findet Deutschland aus der Krise?",
+        "description": "Die Bundesregierung hat auf die Folgen des Iran-Kriegs für die Verbraucher reagiert: Mit einer zweimonatigen Senkung der Mineralölsteuer auf Benzin und Diesel um rund 17 Cent je Liter und der Möglichkeit einer steuerfreien Entlastungsprämie von bis zu 1.000 Euro will die schwarz-rote Koalition die Bürger entlasten – die Prämie können Arbeitgeber ihren Beschäftigten freiwillig zahlen. Gleichzeitig kündigt Bundeskanzler Friedrich Merz (CDU) grundlegende Reformen bei Gesundheit, Steuern und Rente an. Doch die Kritik ist laut – von Ökonomen, aus der eigenen Koalition und aus der Wirtschaft. Wie sinnvoll sind die beschlossenen Entlastungen – wer profitiert wirklich und wer geht leer aus?"
+    },
+    {
+        "uid": "33h3xvhc",
+        "link": "https://www.fernsehserien.de/caren-miosga/folgen/75-wie-will-die-spd-vertrauen-zurueckgewinnen-frau-schwesig-1875585",
+        "guests": [
+            {
+                "name": "Manuela Schwesig",
+                "party": "SPD",
+                "role": "Ministerpräsidentin Mecklenburg-Vorpommern, SPD",
+                "description": "Ministerpräsidentin Mecklenburg-Vorpommern, SPD",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Luca Piwodda",
+                "party": null,
+                "role": "Bürgermeister Gartz/​Oder, Partei des Fortschritts PdF",
+                "description": "Bürgermeister Gartz/​Oder, Partei des Fortschritts PdF",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Nikolaus Blome",
+                "party": null,
+                "role": "Ressortleiter Politik und Gesellschaft RTL/​ ntv",
+                "description": "Ressortleiter Politik und Gesellschaft RTL/​ ntv",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "10.05.2026",
+        "show": "Caren Miosga",
+        "station": "Das Erste",
+        "title": "Wie will die SPD Vertrauen zurückgewinnen, Frau Schwesig?",
+        "description": "Die politischen Kräfteverhältnisse in Deutschland verschieben sich. In bundesweiten Umfragen liegt die AfD inzwischen vorn, während die Regierungsparteien unter Druck geraten. Besonders die SPD verliert an Zustimmung und steht vor der Frage, warum sich immer mehr Kernwähler abwenden. Mecklenburg-Vorpommern, wo im September ein neuer Landtag gewählt wird, gilt als besonderer Prüfstein: Die SPD konnte in Umfragen zwar zuletzt zulegen, doch weiterhin führt die AfD mit großem Abstand. Wie stark ist die politische Mitte noch und warum wächst die Zustimmung zur AfD, während klassische Volksparteien an Bindungskraft verlieren? Welche Rolle spielt die Bundespolitik für die Entwicklung in den Ländern? Und welche politischen und gesellschaftlichen Folgen hat dieser Wandel vor Ort in Städten und Gemeinden – jenseits der Debatten in Berlin?"
+    },
+    {
+        "uid": "dmc8-CMj",
+        "link": "https://www.fernsehserien.de/caren-miosga/folgen/74-ein-jahr-kanzler-wie-schwer-ist-regieren-herr-merz-1874428",
+        "guests": [
+            {
+                "name": "Friedrich Merz",
+                "party": "CDU",
+                "role": "Bundeskanzler, CDU",
+                "description": "Bundeskanzler, CDU",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "03.05.2026",
+        "show": "Caren Miosga",
+        "station": "Das Erste",
+        "title": "Ein Jahr Kanzler – wie schwer ist Regieren, Herr Merz?",
+        "description": "Ein Jahr nach seinem Amtsantritt steht Bundeskanzler Friedrich Merz (CDU) unter erheblichem Druck. Die Spannungen in der schwarz-roten Koalition wachsen. Eine Gesundheitsreform ist zwar gerade auf den Weg gebracht worden, aber weitere Reformprojekte bei Rente, Steuern und Sozialstaat lassen auf sich warten. Gleichzeitig sinken seine Umfragewerte und die Wirtschaft fordert spürbare Entlastungen und strukturelle Reformen, während internationale Krisen wie zuletzt der Iran-Krieg die Lage auch in Deutschland zusätzlich verschärfen. Kann Friedrich Merz seine umfassenden Reformversprechen einlösen? Und wie handlungsfähig sind der Kanzler und sein nicht immer harmonisch agierendes Kabinett zwischen innenpolitischem Streit und globalen Krisen? Gast: Friedrich Merz (Bundeskanzler, CDU)"
+    },
+    {
+        "uid": "S6mhJ_DT",
+        "link": "https://www.fernsehserien.de/caren-miosga/folgen/77-ist-die-spd-bereit-fuer-grosse-reformen-frau-bas-1881146",
+        "guests": [
+            {
+                "name": "Bärbel Bas",
+                "party": "SPD",
+                "role": "SPD, Parteivorsitzende, Bundesministerin für Arbeit und Soziales",
+                "description": "SPD, Parteivorsitzende, Bundesministerin für Arbeit und Soziales",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Moritz Schularick",
+                "party": null,
+                "role": "Präsident des Kiel Instituts für Weltwirtschaft",
+                "description": "Präsident des Kiel Instituts für Weltwirtschaft",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Daniel Friedrich Sturm",
+                "party": null,
+                "role": "Leiter Hauptstadtbüro, Der Tagesspiegel",
+                "description": "Leiter Hauptstadtbüro, Der Tagesspiegel",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "07.06.2026",
+        "show": "Caren Miosga",
+        "station": "Das Erste",
+        "title": "Ist die SPD bereit für große Reformen, Frau Bas?",
+        "description": "Die SPD steht unter Druck wie selten zuvor: Im aktuellen ARD-DeutschlandTrend liegt die Partei bei dreizehn Prozent, ihre klassische Anhängerschaft wählt immer häufiger die AfD. Gleichzeitig muss die SPD-Vorsitzende und Bundesarbeitsministerin Bärbel Bas Reformen mitverantworten, von denen sie selbst sagt, sie würde manche lieber nicht anfassen. Wie steht es um die Reformbereitschaft der SPD? Was wird aus der geplanten Flexibilisierung des Acht-Stunden-Tags, wie soll die Rente langfristig finanziert werden – und wie kann die SPD das Vertrauen der arbeitenden Mitte wieder für sich gewinnen?"
+    },
+    {
+        "uid": "S3myQze3",
+        "link": "https://www.fernsehserien.de/caren-miosga/folgen/73-usa-gegen-iran-nicht-unser-krieg-aber-unser-problem-1872775",
+        "guests": [
+            {
+                "name": "Hubertus Heil",
+                "party": "SPD",
+                "role": "Mitglied Auswärtiger Ausschuss, SPD",
+                "description": "Mitglied Auswärtiger Ausschuss, SPD",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Claudia Major",
+                "party": null,
+                "role": "Vizepräsidentin für Transatlantische Sicherheitsinitiativen German Marshall Fund",
+                "description": "Vizepräsidentin für Transatlantische Sicherheitsinitiativen German Marshall Fund",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Daniel Gerlach",
+                "party": null,
+                "role": "Publizist, Herausgeber zenith-Magazin",
+                "description": "Publizist, Herausgeber zenith-Magazin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Bojan Pancevski",
+                "party": null,
+                "role": "Chefkorrespondent für Europapolitik, Wall Street Journal",
+                "description": "Chefkorrespondent für Europapolitik, Wall Street Journal",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "26.04.2026",
+        "show": "Caren Miosga",
+        "station": "Das Erste",
+        "title": "USA gegen Iran – nicht unser Krieg, aber unser Problem?",
+        "description": "Das Ultimatum von US-Präsident Donald Trump an den Iran ist auf unbestimmte Zeit verlängert worden. Die Lage in der Straße von Hormus bleibt angespannt, diplomatische Bemühungen sind bislang ohne Erfolg geblieben. Und die wirtschaftlichen Folgen des Konflikts zeichnen sich längst weltweit und damit auch in Deutschland ab: an der Tankstelle, im Supermarkt und in den Lieferketten. Während sich die USA und der Iran in einem anhaltenden Kräftemessen gegenüberstehen, wächst in Europa der politische Druck zu reagieren. Auch ein militärischer Einsatz zur Sicherung der Meerenge nach einem möglichen Waffenstillstand wird diskutiert. Was bedeutet das für Deutschland? Wie unabhängig kann Europa von den USA agieren? Und worauf müssen sich die Bürgerinnen und Bürger einstellen?"
+    },
+    {
+        "uid": "WDDB4dCy",
+        "link": "https://www.fernsehserien.de/caren-miosga/folgen/76-kriegt-die-regierung-die-kurve-herr-soeder-1876748",
+        "guests": [
+            {
+                "name": "Markus Söder",
+                "party": "CSU",
+                "role": "Ministerpräsident Bayern, CSU",
+                "description": "Ministerpräsident Bayern, CSU",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Melanie Baum",
+                "party": null,
+                "role": "Unternehmerin, Geschäftsführerin Baum Zerspanungstechnik",
+                "description": "Unternehmerin, Geschäftsführerin Baum Zerspanungstechnik",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Gordon Repinski",
+                "party": null,
+                "role": "Chefredakteur POLITICO Deutschland",
+                "description": "Chefredakteur POLITICO Deutschland",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "17.05.2026",
+        "show": "Caren Miosga",
+        "station": "Das Erste",
+        "title": "Kriegt die Regierung die Kurve, Herr Söder?",
+        "description": "Ein Jahr nach Beginn der schwarz-roten Koalition ringt die Bundesregierung um eine gemeinsame Linie für weitreichende Reformen, die von allen Beteiligten als nötig angesehen werden. Auch zentrale wirtschaftspolitische Vorhaben sind dabei noch nicht umgesetzt. Hohe Energiekosten belasten weiter den Mittelstand, eine Steuerreform ist noch nicht beschlossen, der avisierte Bürokratieabbau nicht spürbar. Laut aktuellem ARD-DeutschlandTrend trauen 71 Prozent der Deutschen der Koalition eine Stärkung der Wirtschaft nicht zu. Welche Faktoren verzögern die Umsetzung der Reformvorhaben, und welche Akteure tragen dafür politische Verantwortung? Wo liegen mögliche Hindernisse – und welche Maßnahmen werden diskutiert?"
+    },
+    {
+        "uid": "MA5U9hix",
+        "link": "https://www.fernsehserien.de/caren-miosga/folgen/71-digitale-gewalt-wie-koennen-frauen-besser-geschuetzt-werden-1867258",
+        "guests": [
+            {
+                "name": "Stefanie Hubig",
+                "party": "SPD",
+                "role": "Bundesjustizministerin, SPD",
+                "description": "Bundesjustizministerin, SPD",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Collien Monica Fernandes",
+                "party": null,
+                "role": "Schauspielerin und Moderatorin",
+                "description": "Schauspielerin und Moderatorin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Ronen Steinke",
+                "party": null,
+                "role": "Leitender Redakteur Rechtspolitik, Süddeutsche Zeitung",
+                "description": "Leitender Redakteur Rechtspolitik, Süddeutsche Zeitung",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Theresia Crone",
+                "party": null,
+                "role": "Jurastudentin, Aktivistin und Betroffene von digitaler Gewalt",
+                "description": "Jurastudentin, Aktivistin und Betroffene von digitaler Gewalt",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "29.03.2026",
+        "show": "Caren Miosga",
+        "station": "Das Erste",
+        "title": "Digitale Gewalt – wie können Frauen besser geschützt werden?",
+        "description": "Collien Fernandes setzt sich seit Jahren öffentlich mit dem Thema digitale sexualisierte Gewalt auseinander – ihr Fall hat die Debatte darüber und die Schutzlücken im deutschen Recht nun neu entfacht. Digitale Gewalt, wozu unter anderem Identitätsbetrug im Netz aber auch sogenannte sexualisierte Deepfakes gehören, betrifft weltweit Hunderttausende und richtet sich vor allem gegen Frauen. Bundesjustizministerin Stefanie Hubig will nun einen Gesetzentwurf gegen digitale Gewalt in all ihren Formen vorlegen, um Schutzlücken zu schließen. Wie wirksam kann das neue Gesetz sein? Warum gibt es das nicht schon längst? Und was muss sich strukturell, gesellschaftlich und in der Prävention ändern, damit Menschen besser vor Gewalt geschützt werden – im Netz und außerhalb?"
+    },
+    {
+        "uid": "qRRl2alr",
+        "link": "https://www.fernsehserien.de/caren-miosga/folgen/78-ist-die-brandmauer-noch-zu-halten-1896778",
+        "guests": [
+            {
+                "name": "Armin Laschet",
+                "party": "CDU",
+                "role": "CDU-Bundestagsabgeordneter und ehemaliger CDU-Vorsitzender",
+                "description": "CDU-Bundestagsabgeordneter und ehemaliger CDU-Vorsitzender",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Christian Friedel",
+                "party": null,
+                "role": "Schauspieler, Unterstützer der Kampagne „Wahre Heimatliebe ist",
+                "description": "Schauspieler, Unterstützer der Kampagne „Wahre Heimatliebe ist",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Valerie Schönian",
+                "party": null,
+                "role": "Journalistin, ZEIT",
+                "description": "Journalistin, ZEIT",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Christian Stecker",
+                "party": null,
+                "role": "Politikwissenschaftler, Technische Universität Darmstadt)",
+                "description": "Politikwissenschaftler, Technische Universität Darmstadt)",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "23.08.2026",
+        "show": "Caren Miosga",
+        "station": "Das Erste",
+        "title": "Ist die Brandmauer noch zu halten?",
+        "description": "Die AfD könnte bei der Landtagswahl in Sachsen-Anhalt in zwei Wochen mehr als 40 Prozent erreichen – und ein AfD-Ministerpräsident in Deutschland erstmals möglich werden. Die derzeit regierende CDU liegt in den Umfragen deutlich dahinter – in Sachsen-Anhalt und in bundesweiten Erhebungen. Sind die Entwicklungen in Ostdeutschland Vorboten für die politische Entwicklung im ganzen Land? Haben die etablierten Parteien mit ihrer Politik und dem Festhalten an der Brandmauer zum Aufstieg der AfD beigetragen? Und was würde ein AfD-Wahlsieg für die Bundesregierung und die Demokratie hierzulande bedeuten?"
+    },
+    {
+        "uid": "RvsorM02",
+        "link": "https://www.fernsehserien.de/caren-miosga/folgen/83-zerbricht-die-politische-ordnung-herr-habeck-1904082",
+        "guests": [
+            {
+                "name": "Robert Habeck",
+                "party": "Bündnis 90/Die Grünen",
+                "role": "Vizekanzler und Bundeswirtschaftsminister a.D., Bündnis 90/​Die Grünen, Senior Analyst am Danish Institute for International Studies",
+                "description": "Vizekanzler und Bundeswirtschaftsminister a.D., Bündnis 90/​Die Grünen, Senior Analyst am Danish Institute for International Studies",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "27.09.2026",
+        "show": "Caren Miosga",
+        "station": "Das Erste",
+        "title": "Zerbricht die politische Ordnung, Herr Habeck?",
+        "description": "Die Landtagswahlen in Sachsen-Anhalt, Mecklenburg-Vorpommern und Berlin haben verdeutlicht, dass sich die politische Landschaft im Wandel befindet: Volksparteien verlieren an Bindungskraft, die Ränder erstarken. Gleichzeitig erschüttern der Krieg gegen die Ukraine, der schwelende Konflikt im Nahen Osten und ein Amerika, das sich aus Europa zurückzieht, die Weltordnung. Robert Habeck war Hauptakteur einer Koalition, die auch unter dem Druck solcher Krisen zerbrach – und blickt heute mit dem Abstand des Beobachters auf die Entwicklungen der vergangenen Jahre. Welche Fehler haben das Vertrauen in die politische Mitte beschädigt? Und wie lässt sich Vertrauen in die Handlungsfähigkeit von Politik zurückgewinnen? Gast: Robert Habeck (Vizekanzler und Bundeswirtschaftsminister a.D., Bündnis 90/​Die Grünen, Senior Analyst am Danish Institute for International Studies)"
+    },
+    {
+        "uid": "dxzwBYoB",
+        "link": "https://www.fernsehserien.de/caren-miosga/folgen/79-russlands-hybrider-krieg-wie-gross-ist-die-gefahr-fuer-deutschland-1898243",
+        "guests": [
+            {
+                "name": "Wolfgang Schmidt",
+                "party": "SPD",
+                "role": "ehemaliger Kanzleramtschef und Beauftragter für die Nachrichtendienste, SPD",
+                "description": "ehemaliger Kanzleramtschef und Beauftragter für die Nachrichtendienste, SPD",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Hanna Notte",
+                "party": null,
+                "role": "Sicherheits- und Russland-Expertin, Direktorin des Eurasien-Programms am James Martin Center for Nonproliferation Studies CNS",
+                "description": "Sicherheits- und Russland-Expertin, Direktorin des Eurasien-Programms am James Martin Center for Nonproliferation Studies CNS",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Nico Lange",
+                "party": null,
+                "role": "Direktor des Instituts für Risikoanalysen und Internationale Sicherheit",
+                "description": "Direktor des Instituts für Risikoanalysen und Internationale Sicherheit",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "30.08.2026",
+        "show": "Caren Miosga",
+        "station": "Das Erste",
+        "title": "Russlands hybrider Krieg – wie groß ist die Gefahr für Deutschland?",
+        "description": "Deutschland sei täglich Ziel hybrider Kriegsführung, sagt Bundesinnenminister Alexander Dobrindt und spricht von einem „Schattenkrieg des 21. Jahrhunderts“. Der Anschlagsversuch am Flughafen Leipzig/​Halle ist der bislang spektakulärste Fall einer wachsenden Serie, die von Drohnenangriffen über Cyberattacken bis hin zu Brandanschlägen reicht. Zuletzt reiste CIA-Direktor John Ratcliffe unangekündigt nach Moskau, laut Medienberichten auch um den Kreml vor weiterer Eskalation gegen Nato-Verbündete zu warnen. Wie weit ist Russlands Präsident Wladimir Putin bereit zu gehen? Wie gut ist Deutschland auf diesen hybriden Krieg vorbereitet? Und verfolgt die Bundesregierung eine wirksame Strategie zur Abwehr dieser Gefahren? Hanna Notte (Sicherheits- und Russland-Expertin, Direktorin des Eurasien-Programms am James Martin Center for Nonproliferation Studies CNS) Nico Lange (Direktor des Instituts für Risikoanalysen und Internationale Sicherheit)"
+    },
+    {
+        "uid": "38BakAjF",
+        "link": "https://www.fernsehserien.de/caren-miosga/folgen/81-nach-sachsen-anhalt-wackeln-jetzt-die-reformen-1900692",
+        "guests": [
+            {
+                "name": "Anke Rehlinger",
+                "party": "SPD",
+                "role": "SPD, Ministerpräsidentin Saarland",
+                "description": "SPD, Ministerpräsidentin Saarland",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Karin Prien",
+                "party": "CDU",
+                "role": "CDU, Bundesministerin für Bildung, Familie, Senioren, Frauen und Jugend",
+                "description": "CDU, Bundesministerin für Bildung, Familie, Senioren, Frauen und Jugend",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Nikolaus Blome",
+                "party": null,
+                "role": "Ressortleiter Politik und Gesellschaft, RTL/​ntv",
+                "description": "Ressortleiter Politik und Gesellschaft, RTL/​ntv",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "13.09.2026",
+        "show": "Caren Miosga",
+        "station": "Das Erste",
+        "title": "Nach Sachsen-Anhalt: Wackeln jetzt die Reformen?",
+        "description": "Bundeskanzler Friedrich Merz (CDU) steht massiv unter Druck – von der eigenen Partei, vom Koalitionspartner SPD und von einer AfD, die nach ihrem Wahlsieg in Sachsen-Anhalt gestärkt wie selten auftritt. Ob Bildungspolitik, Rentenreform oder Haushalt – Union und SPD streiten öffentlich, wo sie eigentlich liefern wollten. Gleichzeitig rückt die Frage eines AfD-Verbotsverfahrens wieder in den Mittelpunkt: Nordrhein-Westfalens Ministerpräsident Hendrik Wüst (CDU) will eine Bund-Länder-Gruppe einsetzen, die ein solches Verfahren ergebnisoffen prüfen soll; sein bayerischer Amtskollege Markus Söder (CSU) sieht das anders. Was müssen Union und SPD jetzt ändern, um das Vertrauen der Bevölkerung zurückzugewinnen? Steht der Reformkurs der Koalition jetzt wieder infrage? Und ist ein AfD-Verbotsverfahren der richtige Weg? Karin Prien (CDU), Bundesministerin für Bildung, Familie, Senioren, Frauen und Jugend Nikolaus Blome, Ressortleiter Politik und Gesellschaft, RTL/​ntv"
+    },
+    {
+        "uid": "h6hQFryy",
+        "link": "https://www.fernsehserien.de/caren-miosga/folgen/82-nach-den-wahlen-in-berlin-und-mecklenburg-vorpommern-1902279",
+        "guests": [
+            {
+                "name": "Tim Klüssendorf",
+                "party": "SPD",
+                "role": "SPD-Generalsekretär",
+                "description": "SPD-Generalsekretär",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Mathias Middelberg",
+                "party": "CDU",
+                "role": "Mitglied im CDU-Präsidium",
+                "description": "Mitglied im CDU-Präsidium",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Beatrix von Storch",
+                "party": "AfD",
+                "role": "stellvertretende AfD-Fraktionsvorsitzende",
+                "description": "stellvertretende AfD-Fraktionsvorsitzende",
+                "validation_status": "accept",
+                "validation_reason": "extended_person_name"
+            },
+            {
+                "name": "Robin Alexander",
+                "party": null,
+                "role": "Journalist",
+                "description": "Journalist",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "20.09.2026",
+        "show": "Caren Miosga",
+        "station": "Das Erste",
+        "title": "Nach den Wahlen in Berlin und Mecklenburg-Vorpommern",
+        "description": "Zum zweiten Mal innerhalb von zwei Wochen blickt ganz Deutschland auf Wahlen im Osten – neben Mecklenburg-Vorpommern wird auch in Berlin gewählt. Nach dem schwachen CDU-Abschneiden in Sachsen-Anhalt könnte ein weiterer Rückschlag auch die Debatte über Bundeskanzler Friedrich Merz (CDU) weiter befeuern. Kann SPD-Ministerpräsidentin Manuela Schwesig ihre Aufholjagd in den Umfragen mit einem Wahlsieg krönen – oder wird die AfD auch in Mecklenburg-Vorpommern zum Wahlsieger? Wer gewinnt das Kopf-an-Kopf-Rennen in Berlin? Und welche Folgen hat dieser Wahlabend für die Bundespolitik?"
+    },
+    {
+        "uid": "n3UoyThB",
+        "link": "https://www.fernsehserien.de/caren-miosga/folgen/80-nach-der-wahl-in-sachsen-anhalt-1899740",
+        "guests": [
+            {
+                "name": "Tino Chrupalla",
+                "party": "AfD",
+                "role": "AfD-Bundessprecher",
+                "description": "AfD-Bundessprecher",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Thomas de Maizière",
+                "party": "CDU",
+                "role": "CDU, Bundesminister a.D.",
+                "description": "CDU, Bundesminister a.D.",
+                "validation_status": "accept",
+                "validation_reason": "extended_person_name"
+            },
+            {
+                "name": "Giovanni di Lorenzo",
+                "party": null,
+                "role": "Chefredakteur DIE ZEIT",
+                "description": "Chefredakteur DIE ZEIT",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Vera Wolfskämpf",
+                "party": null,
+                "role": "Landeskorrespondentin Sachsen-Anhalt, RedaktionsNetzwerk Deutschland",
+                "description": "Landeskorrespondentin Sachsen-Anhalt, RedaktionsNetzwerk Deutschland",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Christian Stecker",
+                "party": null,
+                "role": "Politikwissenschaftler TU Darmstadt",
+                "description": "Politikwissenschaftler TU Darmstadt",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "06.09.2026",
+        "show": "Caren Miosga",
+        "station": "Das Erste",
+        "title": "Nach der Wahl in Sachsen-Anhalt",
+        "description": "Heute wählt Sachsen-Anhalt und ganz Deutschland blickt gespannt auf das Ergebnis. Laut aktuellen Umfragen liegt die AfD mit ihrem Spitzenkandidaten Ulrich Siegmund bei rund 40 Prozent und damit klar vorn, hofft sogar auf eine absolute Mehrheit inklusive damit einhergehender Alleinregierung. Die CDU kämpft derweil mit Ministerpräsident Sven Schulze um den Verbleib in der Staatskanzlei. Welche Parteien schaffen den Sprung in den Landtag – und welche Koalitionen lässt das Ergebnis am Ende zu? Was haben die regierenden Parteien in der Ansprache der Wähler versäumt? Ist die Strategie der Brandmauer gescheitert? Und ist dieses Wahlergebnis ein Vorbote für ganz Deutschland?"
+    },
+    {
+        "uid": "4f6UEeFd",
+        "link": "https://www.fernsehserien.de/caren-miosga/folgen/84-wie-kommt-die-regierung-aus-der-krise-herr-soeder-1906438",
+        "guests": [
+            {
+                "name": "Markus Söder",
+                "party": "CSU",
+                "role": "Ministerpräsident Bayern, CSU",
+                "description": "Ministerpräsident Bayern, CSU",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Christoph Werner",
+                "party": null,
+                "role": "Vorsitzender der Geschäftsführung dm-drogerie markt",
+                "description": "Vorsitzender der Geschäftsführung dm-drogerie markt",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Julia Löhr",
+                "party": null,
+                "role": "Wirtschaftskorrespondentin, Frankfurter Allgemeine Zeitung",
+                "description": "Wirtschaftskorrespondentin, Frankfurter Allgemeine Zeitung",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "11.10.2026",
+        "show": "Caren Miosga",
+        "station": "Das Erste",
+        "title": "Wie kommt die Regierung aus der Krise, Herr Söder?",
+        "description": "Nach den Landtagswahlen im Osten und in Berlin steht die Bundesregierung unter erheblichem Druck. Der Koalitionsausschuss beteuerte diese Woche, an den Reformplänen festhalten zu wollen, neue Beschlüsse brachte er allerdings nicht. Hoffnung macht die aktuelle Konjunkturprognose der Bundesregierung, die für 2026 ein Wachstum von 1,3 Prozent sieht – getragen vor allem von Exporten und staatlichen Infrastrukturinvestitionen. Für viele Unternehmen bleibt die Lage dennoch schwierig. Ist die Wirtschaftspolitik der Bundesregierung auf dem richtigen Kurs? Wie bekommt der Standort Deutschland wieder mehr Luft unter die Flügel? Und wie kommt die Regierung aus der Krise?"
+    },
+    {
+        "uid": "75Q0MWqS",
+        "link": "https://www.fernsehserien.de/caren-miosga/folgen/87-verstehen-sie-die-wut-der-jugend-herr-kretschmann-1915851",
+        "guests": [
+            {
+                "name": "Winfried Kretschmann",
+                "party": "Bündnis 90/Die Grünen",
+                "role": "Bündnis 90/​Die Grünen, ehemaliger Ministerpräsident Baden-Württemberg",
+                "description": "Bündnis 90/​Die Grünen, ehemaliger Ministerpräsident Baden-Württemberg",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Philipp Türmer",
+                "party": "SPD",
+                "role": "SPD, Juso-Vorsitzender",
+                "description": "SPD, Juso-Vorsitzender",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Nina Kolleck",
+                "party": null,
+                "role": "Bildungsforscherin, Universität Potsdam",
+                "description": "Bildungsforscherin, Universität Potsdam",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "15.11.2026",
+        "show": "Caren Miosga",
+        "station": "Das Erste",
+        "title": "Verstehen Sie die Wut der Jugend, Herr Kretschmann?",
+        "description": "Die Jungen in Deutschland haben genug: von Zukunftsängsten, steigenden Lebenshaltungskosten, dem Gefühl, nicht gehört zu werden. Laut ARD-DeutschlandTrend spüren 77 Prozent der Deutschen immer stärkere Belastungen, junge Erwachsene tragen mit 25,5 Prozent das höchste Armutsgefährdungsrisiko aller Altersgruppen. 21 Prozent planen laut der Studie „Jugend in Deutschland 2026“, Deutschland zu verlassen. Und während die Bundesregierung für den neuen Wehrdienst wirbt, lautet die Frage der jungen Generation längst: Warum für einen Staat eintreten, der uns nicht zuhört? Welche Verantwortung trägt die Politik für diese Entfremdung? Wie lässt sich Vertrauen bei jungen Menschen zurückgewinnen? Und was bedeutet es für eine Gesellschaft, wenn es für eine ganze Generation das Versprechen vom sozialen Aufstieg nicht mehr gibt?"
+    },
+    {
+        "uid": "lMsLBy3Z",
+        "link": "https://www.fernsehserien.de/caren-miosga/folgen/88-ein-krieg-zwei-gipfel-hat-die-ukraine-eine-chance-auf-frieden-1917876",
+        "guests": [
+            {
+                "name": "Norbert Röttgen",
+                "party": "CDU",
+                "role": "CDU, Außen- und Sicherheitspolitiker, Mitglied des Deutschen Bundestages",
+                "description": "CDU, Außen- und Sicherheitspolitiker, Mitglied des Deutschen Bundestages",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Dmytro Kuleba",
+                "party": null,
+                "role": "Außenminister der Ukraine a.D.",
+                "description": "Außenminister der Ukraine a.D.",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Sabine Fischer",
+                "party": null,
+                "role": "Politikwissenschaftlerin, Stiftung Wissenschaft und Politik",
+                "description": "Politikwissenschaftlerin, Stiftung Wissenschaft und Politik",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Wolfgang Ischinger",
+                "party": null,
+                "role": "Botschafter a.D., ehemaliger Vorsitzender der Münchner Sicherheitskonferenz",
+                "description": "Botschafter a.D., ehemaliger Vorsitzender der Münchner Sicherheitskonferenz",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "22.11.2026",
+        "show": "Caren Miosga",
+        "station": "Das Erste",
+        "title": "Ein Krieg, zwei Gipfel – hat die Ukraine eine Chance auf Frieden?",
+        "description": "Die Gegensätze könnten kaum größer sein: Während in Berlin rund 40 Nationen im Rahmen der „Koalition der Willigen“ gemeinsam mit dem ukrainischen Präsidenten Selenskyj um die weitere Unterstützung für Kiew ringen, treffen sich US-Präsident Trump, Russlands Präsident Putin und Chinas Staatschef Xi im südchinesischen Shenzhen erstmals zu einem Dreiergespräch, um über ihre Vorstellungen einer neuen Weltordnung zu sprechen. Zugleich bombardiert Russland weiter ukrainische Städte mit unverminderter Härte. Was bleibt vom Berliner Versprechen der weiteren Unterstützung für die Ukraine, wenn Washington gleichzeitig Deals mit Moskau und Peking schließen will? Wie viel Einfluss hat Europa zukünftig auf den Verlauf eines seit mehr als vier Jahren andauernden Krieges? Und was bedeutet das für die Menschen in der Ukraine, denen ein weiterer Winter unter russischem Beschuss droht? Dmytro Kuleba, Außenminister der Ukraine a.D. Sabine Fischer, Politikwissenschaftlerin, Stiftung Wissenschaft und Politik Wolfgang Ischinger, Botschafter a.D., ehemaliger Vorsitzender der Münchner Sicherheitskonferenz"
+    },
+    {
+        "uid": "wLk68Rfc",
+        "link": "https://www.fernsehserien.de/caren-miosga/folgen/89-warum-fehlt-der-regierung-der-wille-zum-sparen-1919983",
+        "guests": [
+            {
+                "name": "Hubertus Heil",
+                "party": "SPD",
+                "role": "Mitglied des Deutschen Bundestages, SPD, Kandidat für den Parteivorsitz",
+                "description": "Mitglied des Deutschen Bundestages, SPD, Kandidat für den Parteivorsitz",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Monika Schnitzer",
+                "party": null,
+                "role": "Vorsitzende des Sachverständigenrates zur Begutachtung der gesamtwirtschaftlichen Entwicklung",
+                "description": "Vorsitzende des Sachverständigenrates zur Begutachtung der gesamtwirtschaftlichen Entwicklung",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Robin Alexander",
+                "party": null,
+                "role": "Journalist und Autor, Podcast „Machtwechsel“",
+                "description": "Journalist und Autor, Podcast „Machtwechsel“",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "29.11.2026",
+        "show": "Caren Miosga",
+        "station": "Das Erste",
+        "title": "Warum fehlt der Regierung der Wille zum Sparen?",
+        "description": "Der Bundestag hat den Bundeshaushalt 2027 verabschiedet. Die Sondervermögen eingeschlossen, heißt das: Rund 210 Milliarden Euro neue Schulden – damit wird knapp jeder dritte Euro über Kredite finanziert. Gleichzeitig kündigt die Regierung Einsparungen und Reformen an. Doch wenn es konkret wird, scheitern Union und SPD immer wieder am Streit über die Frage, wo soll gespart werden: bei Sozialleistungen, Subventionen oder anderen staatlichen Aufgaben? Unterdessen wächst der finanzielle Druck durch eine alternde Gesellschaft, steigende Verteidigungsausgaben und hohe Investitionsbedarfe. Was muss passieren, um Deutschlands Finanzen fit für die Zukunft zu machen? Fehlt der Regierung der Wille, auch unbequeme Entscheidungen zu treffen? Und wer muss künftig auf was verzichten, damit der Staat handlungsfähig bleibt? Hubertus Heil (Mitglied des Deutschen Bundestages, SPD, Kandidat für den Parteivorsitz) Monika Schnitzer (Vorsitzende des Sachverständigenrates zur Begutachtung der gesamtwirtschaftlichen Entwicklung) Robin Alexander (Journalist und Autor, Podcast „Machtwechsel“)"
+    },
+    {
+        "uid": "7wPd24yj",
+        "link": "https://www.fernsehserien.de/caren-miosga/folgen/85-vertrauenskrise-in-der-koalition-koennen-reformen-noch-gelingen-1909026",
+        "guests": [
+            {
+                "name": "Thorsten Frei",
+                "party": "CDU",
+                "role": "Vorsitzender CDU/​CSU-Bundestagsfraktion",
+                "description": "Vorsitzender CDU/​CSU-Bundestagsfraktion",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Matthias Miersch",
+                "party": "SPD",
+                "role": "Vorsitzender SPD-Bundestagsfraktion",
+                "description": "Vorsitzender SPD-Bundestagsfraktion",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Mona Jaeger",
+                "party": null,
+                "role": "Journalistin, Frankfurter Allgemeine Zeitung",
+                "description": "Journalistin, Frankfurter Allgemeine Zeitung",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "18.10.2026",
+        "show": "Caren Miosga",
+        "station": "Das Erste",
+        "title": "Vertrauenskrise in der Koalition – können Reformen noch gelingen?",
+        "description": "Der Rücktritt von Bärbel Bas als SPD-Vorsitzende und Bundesarbeitsministerin hat in der Bundesregierung erneut für Unruhe und Streit gesorgt. Ihr Nachfolger im Ministerium, Alexander Schweitzer, übernimmt eine lange Reformagenda: Rente, Flexibilisierung von Arbeitszeit und Kündigungsschutz – vieles versprochen, wenig beschlossen. Gleichzeitig will die Union mit der Senkung der Stromsteuer ein Signal für ein bezahlbares Leben setzen, die SPD verweist auf fehlende Haushaltsspielräume. Ist der Vertrauensverlust zwischen den Koalitionspartnern nach dem Rücktritt von Bärbel Bas wieder zu kitten? Glauben Union und SPD noch ans Gelingen der Reformen? Und was heißt das konkret für die geplanten strukturellen Veränderungen des Sozialstaates?"
+    },
+    {
+        "uid": "DPdeyqd9",
+        "link": "https://www.fernsehserien.de/caren-miosga/folgen/90-entscheidung-in-magdeburg-gibt-es-die-erste-afd-regierung-1921627",
+        "guests": [
+            {
+                "name": "Leif-Erik Holm",
+                "party": "AfD",
+                "role": "Landesvorsitzender der AfD Mecklenburg-Vorpommern, wirtschaftspolitischer Sprecher der AfD-Bundestagsfraktion",
+                "description": "Landesvorsitzender der AfD Mecklenburg-Vorpommern, wirtschaftspolitischer Sprecher der AfD-Bundestagsfraktion",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Sepp Müller",
+                "party": "CDU",
+                "role": "Vorsitzender der CDU Sachsen-Anhalt, Vize-Vorsitzender der CDU/​CSU-Bundestagsfraktion",
+                "description": "Vorsitzender der CDU Sachsen-Anhalt, Vize-Vorsitzender der CDU/​CSU-Bundestagsfraktion",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Vera Wolfskämpf",
+                "party": null,
+                "role": "Landeskorrespondentin RedaktionsNetzwerk Deutschland für Sachsen-Anhalt",
+                "description": "Landeskorrespondentin RedaktionsNetzwerk Deutschland für Sachsen-Anhalt",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "06.12.2026",
+        "show": "Caren Miosga",
+        "station": "Das Erste",
+        "title": "Entscheidung in Magdeburg – gibt es die erste AfD-Regierung?",
+        "description": "Am 8. Dezember will sich Ulrich Siegmund im Magdeburger Landtag zum Ministerpräsidenten wählen lassen. Er wäre der erste AfD-Regierungschef eines deutschen Bundeslandes. Die absolute Mehrheit, die er in den ersten beiden Wahlgängen bräuchte, hat seine Partei bei der Landtagswahl knapp verfehlt. Koalitionspartner hat er keine, die anderen Fraktionen wollen ihn nicht wählen, das BSW will sich enthalten. Doch der AfD-Kandidat ist zuversichtlich, die nötigen Stimmen zu bekommen. Wer könnte Siegmund zum Erfolg verhelfen und wäre eine stabile Regierung auf dieser Grundlage möglich? Und sollte es so kommen: In welchen Bereichen könnte die AfD ihr Programm umgehend umsetzen, wo liegen die Grenzen und welche Dynamik könnte ein AfD-Ministerpräsident in der Bundespolitik auslösen?"
+    },
+    {
+        "uid": "emdV7Ezl",
+        "link": "https://www.fernsehserien.de/caren-miosga/folgen/86-trumps-niederlage-chance-oder-risiko-fuer-uns-1914285",
+        "guests": [
+            {
+                "name": "Sigmar Gabriel",
+                "party": "SPD",
+                "role": "Vizekanzler a.D., SPD, Vorsitzender der Atlantik-Brücke e.V",
+                "description": "Vizekanzler a.D., SPD, Vorsitzender der Atlantik-Brücke e.V",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Annett Meiritz",
+                "party": null,
+                "role": "Journalistin, Vize-Chefredakteurin POLITICO Deutschland",
+                "description": "Journalistin, Vize-Chefredakteurin POLITICO Deutschland",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Ben LaBolt",
+                "party": null,
+                "role": "ehemaliger Kommunikationsdirektor des Weißen Hauses",
+                "description": "ehemaliger Kommunikationsdirektor des Weißen Hauses",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "08.11.2026",
+        "show": "Caren Miosga",
+        "station": "Das Erste",
+        "title": "Trumps Niederlage – Chance oder Risiko für uns?",
+        "description": "Die Demokraten haben bei den Zwischenwahlen in den USA in beiden Kammern des Kongresses deutliche Siege errungen. Donald Trump ist innenpolitisch geschwächt. Aber der republikanische US-Präsident hat schon in den ersten beiden Jahren dieser Amtszeit Kongress, Gerichte und Verbündete vielfach übergangen, wenn es seiner Politik nützte. Was bedeutet dieses Wahlergebnis für die US-Außenpolitik – für die Unterstützung der Ukraine und den Krieg gegen den Iran, für die Nato und Trumps Zollpolitik? Kann seine eingeschränkte Macht für eine Entspannung des transatlantischen Verhältnisses sorgen – oder könnte er nun noch unberechenbarer werden? Wächst der Druck auf Russlands Machthaber Wladimir Putin, weil dieser zu Zugeständnissen bereit sein könnte, solange er nicht weiß, wer Trump im Amt folgen wird? Oder müssen Europa und Deutschland ihre Sicherheit noch entschlossener selbst in die Hand nehmen?"
+    },
+    {
+        "uid": "W0eJhQaX",
+        "link": "https://www.fernsehserien.de/caren-miosga/folgen/91-afd-regiert-wie-reagiert-schwarz-rot-1923271",
+        "guests": [
+            {
+                "name": "Annegret Kramp-Karrenbauer",
+                "party": "CDU",
+                "role": "Vorsitzende der Konrad-Adenauer-Stiftung und ehemalige CDU-Vorsitzende",
+                "description": "Vorsitzende der Konrad-Adenauer-Stiftung und ehemalige CDU-Vorsitzende",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Peer Steinbrück",
+                "party": "SPD",
+                "role": "SPD, ehemaliger Bundesfinanzminister und Ministerpräsident von Nordrhein-Westfalen",
+                "description": "SPD, ehemaliger Bundesfinanzminister und Ministerpräsident von Nordrhein-Westfalen",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "13.12.2026",
+        "show": "Caren Miosga",
+        "station": "Das Erste",
+        "title": "AfD regiert – wie reagiert Schwarz-Rot?",
+        "description": "Ulrich Siegmund ist in Sachsen-Anhalt zum ersten AfD-Ministerpräsidenten eines deutschen Bundeslandes gewählt worden. Die Frage, wer im Landtag über die eigene Fraktion hinaus für ihn gestimmt hat, entzweit Union und SPD auch im Bund. Zusätzlich gerät die Bundesregierung durch die verschobene Rentenreform und die Suche der Sozialdemokraten nach einer neuen Parteispitze unter Druck. Wie belastbar ist das schwarz-rote Bündnis noch? Was folgt aus Siegmunds Wahl für die CDU und ihren Kurs gegenüber der AfD? Und was heißt das für die fünf Landtagswahlen im kommenden Jahr?"
     }
 ]

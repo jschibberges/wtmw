@@ -30152,5 +30152,2933 @@
         "station": "Das Erste",
         "title": "Sendung vom 18.03.2026",
         "description": "Exklusiv bei „maischberger“: der Bestseller-Autor Salman Rushdie: Im Studio zu Meinungsfreiheit, Kulturkampf und der Demokratie in den USA. Migration und Zustand der Bundesregierung: Fragen an den Bundesminister des Innern der CSU, Alexander Dobrindt. Über die Rolle der NATO im Iran-Krieg: Im Gespräch der Militärexperte Carlo Masala."
+    },
+    {
+        "uid": "3hs6t9M1",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/934-sendung-vom-14-04-2026-1870559",
+        "guests": [
+            {
+                "name": "Michael Kretschmer",
+                "party": "CDU",
+                "role": "CDU, Ministerpräsident von Sachsen",
+                "description": "CDU, Ministerpräsident von Sachsen",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Omid Nouripour",
+                "party": "Bündnis 90/Die Grünen",
+                "role": "Bündnis 90/​Die Grünen, Bundestagsvizepräsident",
+                "description": "Bündnis 90/​Die Grünen, Bundestagsvizepräsident",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Karl-Theodor zu Guttenberg",
+                "party": "CSU",
+                "role": "CSU, Bundesverteidigungsminister a.D.",
+                "description": "CSU, Bundesverteidigungsminister a.D.",
+                "validation_status": "accept",
+                "validation_reason": "extended_person_name"
+            },
+            {
+                "name": "Cherno Jobatey",
+                "party": null,
+                "role": "Journalist und Moderator",
+                "description": "Journalist und Moderator",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Kerstin Palzer",
+                "party": null,
+                "role": "ARD-Hauptstadtstudio",
+                "description": "ARD-Hauptstadtstudio",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Claus Strunz",
+                "party": null,
+                "role": "Euronews",
+                "description": "Euronews",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "14.04.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 14.04.2026",
+        "description": "Koalition verspricht Entlastungen: Im Studio: der Ministerpräsident von Sachsen, Michael Kretschmer. Abgebrochene Friedensverhandlungen zwischen USA und Iran: Im Gespräch: der Bundestagsvizepräsident Omid Nouripour und der ehemalige Bundesverteidigungsminister Karl-Theodor zu Guttenberg. Es kommentieren: der Journalist und Moderator Cherno Jobatey, die Korrespondentin im ARD-Hauptstadtstudio, Kerstin Palzer, und der Chefredakteur von Euronews, Claus Strunz."
+    },
+    {
+        "uid": "xbCIvzKM",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/932-sendung-vom-24-03-2026-1866361",
+        "guests": [
+            {
+                "name": "Katrin Göring-Eckardt",
+                "party": "Bündnis 90/Die Grünen",
+                "role": "B’90/​Grüne, ehemalige Bundestagsvizepräsidentin",
+                "description": "B’90/​Grüne, ehemalige Bundestagsvizepräsidentin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Johannes Winkel",
+                "party": "CDU",
+                "role": "CDU, Bundesvorsitzender Junge Union",
+                "description": "CDU, Bundesvorsitzender Junge Union",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Martin Richenhagen",
+                "party": null,
+                "role": "deutsch-US-amerikanischer Manager",
+                "description": "deutsch-US-amerikanischer Manager",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Theo Koll",
+                "party": null,
+                "role": "Journalist und Moderator",
+                "description": "Journalist und Moderator",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Ulrike Herrmann",
+                "party": null,
+                "role": "taz",
+                "description": "taz",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Beatrice Achterberg",
+                "party": null,
+                "role": "NZZ",
+                "description": "NZZ",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "24.03.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 24.03.2026",
+        "description": "Hohe Energiepreise und die Arbeit der Bundesregierung: Im Gespräch: die langjährige Bundestagsvizepräsidentin Katrin Göring-Eckardt (B’90/​Grüne) und der Bundesvorsitzende der Jungen Union, Johannes Winkel (CDU). Lage der US-Wirtschaft und transatlantisches Verhältnis: Im Studio: der deutsch-US-amerikanische Manager Martin Richenhagen. Es kommentieren: der langjährige Leiter des ZDF-Hauptstadtstudios, Theo Koll, die Wirtschaftskorrespondentin der taz, Ulrike Herrmann, und die Journalistin der NZZ, Beatrice Achterberg."
+    },
+    {
+        "uid": "_CuIq4KY",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/933-sendung-vom-25-03-2026-1865708",
+        "guests": [
+            {
+                "name": "Ralf Stegner",
+                "party": "SPD",
+                "role": "SPD, Bundestagsabgeordneter",
+                "description": "SPD, Bundestagsabgeordneter",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Bernd Baumann",
+                "party": "AfD",
+                "role": "AfD, Parlamentarischer Geschäftsführer",
+                "description": "AfD, Parlamentarischer Geschäftsführer",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Rüdiger von Fritsch",
+                "party": null,
+                "role": "ehem. Botschafter",
+                "description": "ehem. Botschafter",
+                "validation_status": "accept",
+                "validation_reason": "extended_person_name"
+            },
+            {
+                "name": "Urban Priol",
+                "party": null,
+                "role": "Kabarettist",
+                "description": "Kabarettist",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Nena Brockhaus",
+                "party": null,
+                "role": "Journalistin",
+                "description": "Journalistin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Veit Medick",
+                "party": null,
+                "role": "Stern",
+                "description": "Stern",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "25.03.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 25.03.2026",
+        "description": "Themen u.a.: * Reform des Sozialstaats und deutsche Außenpolitik Darüber diskutieren der Bundestagsabgeordnete Ralf Stegner (SPD) und der Erste Parlamentarische Geschäftsführer Bernd Baumann (AfD). * Lage in der Ukraine und Rolle Russlands im Irankrieg Im Studio: der langjährige deutsche Botschafter in Moskau, Rüdiger von Fritsch. * Es kommentieren: der Kabarettist Urban Priol, die Journalistin und Moderatorin Nena Brockhaus und der Politikchef des Stern, Veit Medick. * Rüdiger von Fritsch (ehem. Botschafter) * Urban Priol (Kabarettist) * Nena Brockhaus (Journalistin) * Veit Medick (Stern)"
+    },
+    {
+        "uid": "2JkAAYp_",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/937-sendung-vom-28-04-2026-1873494",
+        "guests": [
+            {
+                "name": "Franziska Giffey",
+                "party": "SPD",
+                "role": "SPD, Wirtschaftssenatorin Berlin",
+                "description": "SPD, Wirtschaftssenatorin Berlin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Monika Schnitzer",
+                "party": null,
+                "role": "Wirtschaftsweise",
+                "description": "Wirtschaftsweise",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "John Bolton",
+                "party": null,
+                "role": "ehem. Diplomat und Trump-Berater",
+                "description": "ehem. Diplomat und Trump-Berater",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Rüdiger Bachmann",
+                "party": null,
+                "role": "deutsch-US-amerikanischer Wirtschaftswissenschaftler",
+                "description": "deutsch-US-amerikanischer Wirtschaftswissenschaftler",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Christian Rach",
+                "party": null,
+                "role": "Spitzenkoch und Moderator",
+                "description": "Spitzenkoch und Moderator",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Annett Meiritz",
+                "party": null,
+                "role": "Handelsblatt",
+                "description": "Handelsblatt",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Markus Feldenkirchen",
+                "party": null,
+                "role": "Der Spiegel",
+                "description": "Der Spiegel",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "28.04.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 28.04.2026",
+        "description": "Notwendige Entlastungen und geplante Reformen: Darüber diskutieren die Berliner Wirtschaftssenatorin Franziska Giffey (SPD) und die Vorsitzende der „Wirtschaftsweisen“, Monika Schnitzer. Anschlagsversuch auf Donald Trump und Folgen des Iran-Kriegs: Im Gespräch: Trumps ehemaliger Nationaler Sicherheitsberater John Bolton und der deutsch-US-amerikanische Wirtschaftswissenschaftler Rüdiger Bachmann. Es kommentieren: der Spitzenkoch und Moderator Christian Rach, die internationale Korrespondentin beim Handelsblatt, Annett Meiritz, und der Spiegel-Autor Markus Feldenkirchen."
+    },
+    {
+        "uid": "IJ1qz_AG",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/936-sendung-vom-22-04-2026-1871676",
+        "guests": [
+            {
+                "name": "Bärbel Bas",
+                "party": "SPD",
+                "role": "SPD, Bundesarbeitsministerin",
+                "description": "SPD, Bundesarbeitsministerin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Vassili Golod",
+                "party": null,
+                "role": "ARD",
+                "description": "ARD",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Ursula Wagner",
+                "party": null,
+                "role": "Tochter fiel im Ukrainekrieg",
+                "description": "Tochter fiel im Ukrainekrieg",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Petra Gerster",
+                "party": null,
+                "role": "Moderatorin und Autorin",
+                "description": "Moderatorin und Autorin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Sven Gösmann",
+                "party": null,
+                "role": "dpa",
+                "description": "dpa",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Mariam Lau",
+                "party": null,
+                "role": "Die Zeit",
+                "description": "Die Zeit",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "22.04.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 22.04.2026",
+        "description": "Notwendige Reformen und der Zustand der Koalition: Im Gespräch: die Bundesarbeitsministerin Bärbel Bas (SPD). Lage in der Ukraine und die Tagebücher von Savita Wagner: Im Studio: Ursula Wagner, Mutter der im Ukrainekrieg gefallenen Soldatin Savita Wagner, und der ARD-Journalist Vassili Golod. Es kommentieren: die langjährige ZDF-heute Moderatorin Petra Gerster, der Chefredakteur der dpa, Sven Gösmann, und die Politikredakteurin der Zeit, Mariam Lau."
+    },
+    {
+        "uid": "v6253rgR",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/935-sendung-vom-15-04-2026-1870028",
+        "guests": [
+            {
+                "name": "Sigmar Gabriel",
+                "party": "SPD",
+                "role": "SPD, ehemaliger Bundesaußenminister und Parteivorsitzender",
+                "description": "SPD, ehemaliger Bundesaußenminister und Parteivorsitzender",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Reiner Haseloff",
+                "party": "CDU",
+                "role": "CDU, langjähriger Ministerpräsident von Sachsen-Anhalt",
+                "description": "CDU, langjähriger Ministerpräsident von Sachsen-Anhalt",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Peter Rough",
+                "party": null,
+                "role": "US-Politikanalyst",
+                "description": "US-Politikanalyst",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Giovanni di Lorenzo",
+                "party": null,
+                "role": "Die Zeit",
+                "description": "Die Zeit",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Melanie Amann",
+                "party": null,
+                "role": "Funke Mediengruppe",
+                "description": "Funke Mediengruppe",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Franca Lehfeldt",
+                "party": null,
+                "role": "Autorin",
+                "description": "Autorin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "15.04.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 15.04.2026",
+        "description": "Krieg im Nahen Osten und die Rolle Deutschlands: Im Gespräch: der ehemalige Außenminister und Parteivorsitzende Sigmar Gabriel (SPD). Trumps Außenpolitik: Darüber spricht der US-Politikanalyst Peter Rough. Reformpläne der Koalition und Entlastungen für die Bürger. Im Studio: der langjährige Ministerpräsident von Sachsen-Anhalt, Reiner Haseloff (CDU). Es kommentieren: der Chefredakteur der Wochenzeitung „Die Zeit“, Giovanni di Lorenzo, die Chefredakteurin Digital der Funke Mediengruppe, Melanie Amann, und die Unternehmerin und Autorin Franca Lehfeldt."
+    },
+    {
+        "uid": "SjUjL-zJ",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/938-sendung-vom-29-04-2026-1872776",
+        "guests": [
+            {
+                "name": "Carsten Linnemann",
+                "party": "CDU",
+                "role": "CDU, Generalsekretär",
+                "description": "CDU, Generalsekretär",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Jakob Augstein",
+                "party": null,
+                "role": "Verleger, Der Freitag",
+                "description": "Verleger, Der Freitag",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Nikolaus Blome",
+                "party": null,
+                "role": "Politikchef RTL/​ntv",
+                "description": "Politikchef RTL/​ntv",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Bettina Böttinger",
+                "party": null,
+                "role": "Moderatorin",
+                "description": "Moderatorin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Michael Bröcker",
+                "party": null,
+                "role": "Table.Briefings",
+                "description": "Table.Briefings",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Anna Lehmann",
+                "party": null,
+                "role": "taz",
+                "description": "taz",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "29.04.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 29.04.2026",
+        "description": "Bundeshaushalt 2027 und Reformvorhaben: Im Gespräch: Generalsekretär Carsten Linnemann (CDU). Ein Jahr schwarz-rote Koalition und die internationalen Krisen: Darüber diskutieren die Podcast-Hosts Jakob Augstein, Verleger „Der Freitag“, und Nikolaus Blome, Leiter des Politikressorts von RTL/​ntv. Es kommentieren: die Moderatorin Bettina Böttinger, der Chefredakteur von Table.Briefings, Michael Bröcker, und dieaz-Journalistin Anna Lehmann."
+    },
+    {
+        "uid": "0Uh3kMCm",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/941-sendung-vom-12-05-2026-1875588",
+        "guests": [
+            {
+                "name": "Thomas de Maizière",
+                "party": "CDU",
+                "role": "CDU, ehemaliger Bundesminister",
+                "description": "CDU, ehemaliger Bundesminister",
+                "validation_status": "accept",
+                "validation_reason": "extended_person_name"
+            },
+            {
+                "name": "Gregor Gysi",
+                "party": "DIE LINKE",
+                "role": "Die Linke, langjähriger Fraktionsvorsitzender",
+                "description": "Die Linke, langjähriger Fraktionsvorsitzender",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Carlo Masala",
+                "party": null,
+                "role": "Militärexperte",
+                "description": "Militärexperte",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Annette Dittert",
+                "party": null,
+                "role": "ehem. ARD-Korrespondentin",
+                "description": "ehem. ARD-Korrespondentin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Robin Alexander",
+                "party": null,
+                "role": "Journalist",
+                "description": "Journalist",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Hajo Schumacher",
+                "party": null,
+                "role": "Journalist",
+                "description": "Journalist",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "12.05.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 12.05.2026",
+        "description": "„maischberger“ mit diesen Gästen und Themen: Thomas de Maizière (CDU, ehemaliger Bundesminister) Gregor Gysi (Die Linke, langjähriger Fraktionsvorsitzender) Carlo Masala (Militärexperte) Annette Dittert (ehem. ARD-Korrespondentin) Robin Alexander (Journalist) Hajo Schumacher (Journalist) Reformpläne und Krisenmanagement der Bundesregierung Darüber diskutieren der ehemalige Kanzleramtschef sowie Bundesinnenminister und Bundesverteidigungsminister a.D. Thomas de Maizière (CDU) und der langjährige Fraktionsvorsitzende Gregor Gysi (Die Linke). Zukunft der Nato und internationale Sicherheitslage Im Studio: der Militärexperte Carlo Masala. Es kommentieren: die langjährige ARD-Auslandskorrespondentin Annette Dittert, der Journalist und Podcaster Robin Alexander sowie der Kolumnist und Podcaster Hajo Schumacher."
+    },
+    {
+        "uid": "JbnRouZY",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/939-sendung-vom-05-05-2026-1874896",
+        "guests": [
+            {
+                "name": "Nina Warken",
+                "party": "CDU",
+                "role": "CDU, Bundesgesundheitsministerin",
+                "description": "CDU, Bundesgesundheitsministerin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Britta Haßelmann",
+                "party": "Bündnis 90/Die Grünen",
+                "role": "B’90/​Grüne, Fraktionsvorsitzende",
+                "description": "B’90/​Grüne, Fraktionsvorsitzende",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Jimmy Wales",
+                "party": null,
+                "role": "Wikipedia-Gründer",
+                "description": "Wikipedia-Gründer",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Dirk Steffens",
+                "party": null,
+                "role": "Wissenschaftsjournalist und Moderator",
+                "description": "Wissenschaftsjournalist und Moderator",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Kristina Dunz",
+                "party": null,
+                "role": "Journalistin",
+                "description": "Journalistin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Hans-Ulrich Jörges",
+                "party": null,
+                "role": "Kolumnist und Journalist",
+                "description": "Kolumnist und Journalist",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "05.05.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 05.05.2026",
+        "description": "Die Gesundheitsreform und die Arbeit der Koalition: Darüber diskutieren: Bundesgesundheitsministerin Nina Warken (CDU) und Britta Haßelmann, Fraktionsvorsitzende B’90/​Grüne. Meinungsfreiheit und die USA unter Präsident Trump: Im Studio: der Wikipedia-Gründer Jimmy Wales. Es kommentieren: der Wissenschaftsjournalist und Moderator Dirk Steffens, die stellvertretende Leiterin des RND-Hauptstadtbüros, Kristina Dunz, und der Kolumnist und Journalist Hans-Ulrich Jörges."
+    },
+    {
+        "uid": "susBzhmw",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/940-sendung-vom-06-05-2026-1874426",
+        "guests": [
+            {
+                "name": "Jens Spahn",
+                "party": "CDU",
+                "role": "CDU, Fraktionsvorsitzender",
+                "description": "CDU, Fraktionsvorsitzender",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Heidi Reichinnek",
+                "party": "DIE LINKE",
+                "role": "Die Linke, Fraktionsvorsitzende",
+                "description": "Die Linke, Fraktionsvorsitzende",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Wolfgang Ischinger",
+                "party": null,
+                "role": "ehem. Diplomat und Außenpolitik-Experte",
+                "description": "ehem. Diplomat und Außenpolitik-Experte",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Jürgen Becker",
+                "party": null,
+                "role": "Kabarettist",
+                "description": "Kabarettist",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Katharina Hamberger",
+                "party": null,
+                "role": "Deutschlandfunk",
+                "description": "Deutschlandfunk",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Gabor Steingart",
+                "party": null,
+                "role": "The Pioneer",
+                "description": "The Pioneer",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "06.05.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 06.05.2026",
+        "description": "Ein Jahr schwarz-rote Bundesregierung und der Streit um Steuergerechtigkeit: Darüber diskutieren der Fraktionsvorsitzende der CDU/​CSU, Jens Spahn und die Fraktionsvorsitzende der Linke, Heidi Reichinnek. Das Verhältnis von Merz und Trump und die außenpolitischen Krisen: Im Gespräch der langjährige Vorsitzende der Münchener Sicherheitskonferenz Wolfgang Ischinger. Es kommentieren: Der Kabarettist Jürgen Becker, die Hauptstadtkorrespondentin des Deutschlandfunks Katharina Hamberger und der Herausgeber von „The Pioneer Briefing“ Gabor Steingart."
+    },
+    {
+        "uid": "flmUAcwI",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/942-sendung-vom-13-05-2026-1875589",
+        "guests": [
+            {
+                "name": "Tim Klüssendorf",
+                "party": "SPD",
+                "role": "SPD, Generalsekretär",
+                "description": "SPD, Generalsekretär",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Christoph Ahlhaus",
+                "party": null,
+                "role": "Bundesverband mittelständische Wirtschaft",
+                "description": "Bundesverband mittelständische Wirtschaft",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Heiner Lauterbach",
+                "party": null,
+                "role": "Schauspieler",
+                "description": "Schauspieler",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Anja Kohl",
+                "party": null,
+                "role": "ARD",
+                "description": "ARD",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Sophia Maier",
+                "party": null,
+                "role": "Journalistin und Autorin",
+                "description": "Journalistin und Autorin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "René Pfister",
+                "party": null,
+                "role": "Der Spiegel",
+                "description": "Der Spiegel",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "13.05.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 13.05.2026",
+        "description": "„maischberger“ mit diesen Gästen und Themen: Tim Klüssendorf (SPD, Generalsekretär) Christoph Ahlhaus (Bundesverband mittelständische Wirtschaft) Heiner Lauterbach (Schauspieler) Anja Kohl (ARD) Sophia Maier (Journalistin und Autorin) René Pfister (Der Spiegel) Reform des Sozialstaats und Lage der Wirtschaft Darüber diskutieren: SPD-Generalsekretär Tim Klüssendorf und Christoph Ahlhaus, Vorsitzender des Bundesverbands mittelständische Wirtschaft und ehemaliger CDU-Bürgermeister von Hamburg. 50 Jahre auf der Leinwand und der Blick auf die aktuelle Politik Im Studio: Schauspieler Heiner Lauterbach. Es kommentieren: die ARD-Wirtschaftsexpertin Anja Kohl, die Kriegsreporterin und Autorin Sophia Maier und der Paris-Korrespondent des Spiegel, René Pfister."
+    },
+    {
+        "uid": "Q52phBSH",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/943-sendung-vom-19-05-2026-1876762",
+        "guests": [
+            {
+                "name": "Julia Klöckner",
+                "party": "CDU",
+                "role": "CDU, Bundestagspräsidentin",
+                "description": "CDU, Bundestagspräsidentin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Veronika Grimm",
+                "party": null,
+                "role": "Wirtschaftsweise",
+                "description": "Wirtschaftsweise",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Ralf Stegner",
+                "party": "SPD",
+                "role": "SPD, Bundestagsabgeordneter",
+                "description": "SPD, Bundestagsabgeordneter",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Theo Koll",
+                "party": null,
+                "role": "Journalist und Moderator",
+                "description": "Journalist und Moderator",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Christoph Schwennicke",
+                "party": null,
+                "role": "t-online",
+                "description": "t-online",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Victoria Reichelt",
+                "party": null,
+                "role": "Journalistin",
+                "description": "Journalistin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "19.05.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 19.05.2026",
+        "description": "„maischberger“ mit diesen Gästen und Themen: Julia Klöckner (CDU, Bundestagspräsidentin) Veronika Grimm (Wirtschaftsweise) Ralf Stegner (SPD, Bundestagsabgeordneter) Theo Koll (Journalist und Moderator) Christoph Schwennicke (t-online) Victoria Reichelt (Journalistin) Wirtschaftspolitik und Reformvorhaben von Schwarz-Rot Darüber diskutieren der SPD-Bundestagsabgeordnete Ralf Stegner und die „Wirtschaftsweise“ Veronika Grimm. Polarisierung in der Gesellschaft und im Bundestag Im Gespräch: Bundestagspräsidentin Julia Klöckner (CDU). Es kommentieren: der langjährige Leiter des ZDF-Hauptstadtstudios, Theo Koll, der Journalist und Publizist Christoph Schwennicke und die Journalistin Victoria Reichelt."
+    },
+    {
+        "uid": "zgoPEJkA",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/944-sendung-vom-20-05-2026-1876763",
+        "guests": [
+            {
+                "name": "Daniel Günther",
+                "party": "CDU",
+                "role": "CDU, Ministerpräsident Schleswig-Holstein",
+                "description": "CDU, Ministerpräsident Schleswig-Holstein",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Rüdiger von Fritsch",
+                "party": null,
+                "role": "ehem. Botschafter in Moskau",
+                "description": "ehem. Botschafter in Moskau",
+                "validation_status": "accept",
+                "validation_reason": "extended_person_name"
+            },
+            {
+                "name": "Gudrun Engel",
+                "party": null,
+                "role": "ARD-Studioleiterin in Washington",
+                "description": "ARD-Studioleiterin in Washington",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Markus Preiß",
+                "party": null,
+                "role": "Leiter des ARD-Hauptstadtstudio",
+                "description": "Leiter des ARD-Hauptstadtstudio",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Jagoda Marinic",
+                "party": null,
+                "role": "Autorin",
+                "description": "Autorin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Jan Fleischhauer",
+                "party": null,
+                "role": "Focus",
+                "description": "Focus",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "20.05.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 20.05.2026",
+        "description": "„maischberger“ mit diesen Gästen und Themen: Daniel Günther (CDU, Ministerpräsident Schleswig-Holstein) Rüdiger von Fritsch (ehem. Botschafter in Moskau) Gudrun Engel (ARD-Studioleiterin in Washington) Markus Preiß (Leiter des ARD-Hauptstadtstudio) Jagoda Marinic (Autorin) Jan Fleischhauer (Focus) Schwarz-Rot im Umfragetief und Wirtschafts- und Energiepolitik Im Gespräch: der Ministerpräsident von Schleswig-Holstein, Daniel Günther (CDU). US-Außenpolitik und Rolle Russlands in der Weltpolitik Im Studio: die Leiterin des ARD-Studios in Washington, Gudrun Engel, und der langjährige deutsche Botschafter in Moskau, Rüdiger von Fritsch. Es kommentieren: der Leiter des ARD-Hauptstadtstudios, Markus Preiß, die Autorin Jagoda Marinic und der Focus-Kolumnist Jan Fleischhauer."
+    },
+    {
+        "uid": "xewwaXqh",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/948-sendung-vom-09-06-2026-1881153",
+        "guests": [
+            {
+                "name": "Wolfgang Kubicki",
+                "party": "FDP",
+                "role": "FDP, Parteivorsitzender",
+                "description": "FDP, Parteivorsitzender",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Wolfgang Grupp",
+                "party": null,
+                "role": "ehemaliger Trigema-Chef",
+                "description": "ehemaliger Trigema-Chef",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Marcel Reif",
+                "party": null,
+                "role": "Sportjournalist",
+                "description": "Sportjournalist",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Iris Sayram",
+                "party": null,
+                "role": "ARD-Hauptstadtstudio",
+                "description": "ARD-Hauptstadtstudio",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Susanne Gaschke",
+                "party": null,
+                "role": "Neue Zürcher Zeitung",
+                "description": "Neue Zürcher Zeitung",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "09.06.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 09.06.2026",
+        "description": "Mit diesen Gästen und Themen: * Wolfgang Kubicki (FDP, Parteivorsitzender) * Wolfgang Grupp (ehemaliger Trigema-Chef) * Marcel Reif (Sportjournalist) * Iris Sayram (ARD-Hauptstadtstudio) * Susanne Gaschke (Neue Zürcher Zeitung) * Kampfkandidatur um Parteivorsitz und Neuausrichtung der FDP Im Gespräch: der neue Bundesvorsitzende der FDP, Wolfgang Kubicki * Ein Leben als Unternehmer und sein Blick auf die aktuelle Politik Im Studio: der Unternehmer und ehemalige Trigema-Chef Wolfgang Grupp Es kommentieren: der Sportjournalist Marcel Reif, die Korrespondentin im ARD-Hauptstadtstudio Iris Sayram und die Autorin der Neuen Zürcher Zeitung Susanne Gaschke"
+    },
+    {
+        "uid": "zTtpirtG",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/946-sendung-vom-03-06-2026-1879719",
+        "guests": [
+            {
+                "name": "Manfred Weber",
+                "party": "CSU",
+                "role": "CSU, Parteivorsitzender der Europäischen Volkspartei",
+                "description": "CSU, Parteivorsitzender der Europäischen Volkspartei",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Jan van Aken",
+                "party": "DIE LINKE",
+                "role": "Die Linke, Parteivorsitzender",
+                "description": "Die Linke, Parteivorsitzender",
+                "validation_status": "accept",
+                "validation_reason": "extended_person_name"
+            },
+            {
+                "name": "Nikolas Stihl",
+                "party": null,
+                "role": "Aufsichtsratschef der Firma Stihl",
+                "description": "Aufsichtsratschef der Firma Stihl",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Pinar Atalay",
+                "party": null,
+                "role": "RTL/​ntv",
+                "description": "RTL/​ntv",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Ulrike Herrmann",
+                "party": null,
+                "role": "taz",
+                "description": "taz",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Christoph von Marschall",
+                "party": null,
+                "role": "Tagesspiegel",
+                "description": "Tagesspiegel",
+                "validation_status": "accept",
+                "validation_reason": "extended_person_name"
+            }
+        ],
+        "date": "03.06.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 03.06.2026",
+        "description": "„maischberger“ mit diesen Themen und diesen Gästen: Manfred Weber (CSU, Parteivorsitzender der Europäischen Volkspartei) Jan van Aken (Die Linke, Parteivorsitzender) Nikolas Stihl (Aufsichtsratschef der Firma Stihl) Pinar Atalay (RTL/​ntv) Ulrike Herrmann („taz“) Christoph von Marschall („Tagesspiegel“) Verteidigungsfähigkeit Europas und Zustand der NATO Darüber diskutieren der Partei- und Fraktionsvorsitzende der EVP im Europäischen Parlament, Manfred Weber, und der Bundesvorsitzender der Linken, Jan van Aken. Lage der deutschen Wirtschaft Im Gespräch der Unternehmer Nikolas Stihl."
+    },
+    {
+        "uid": "VvsQWb-W",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/947-sendung-vom-08-06-2026-1881152",
+        "guests": [
+            {
+                "name": "Hubert Aiwanger",
+                "party": "freie wähler",
+                "role": "Freie Wähler, Bayerischer Wirtschaftsminister und Parteivorsitzender",
+                "description": "Freie Wähler, Bayerischer Wirtschaftsminister und Parteivorsitzender",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Katharina Dröge",
+                "party": "Bündnis 90/Die Grünen",
+                "role": "Bündnis’90/​Die Grünen, Fraktionsvorsitzende",
+                "description": "Bündnis’90/​Die Grünen, Fraktionsvorsitzende",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Jana Puglierin",
+                "party": null,
+                "role": "Sicherheitsexpertin",
+                "description": "Sicherheitsexpertin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Constantin Schreiber",
+                "party": null,
+                "role": "Axel Springer",
+                "description": "Axel Springer",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Gregor Peter Schmitz",
+                "party": null,
+                "role": "Stern",
+                "description": "Stern",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Alisha Mendgen",
+                "party": null,
+                "role": "Focus",
+                "description": "Focus",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "08.06.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 08.06.2026",
+        "description": "Schwarz-Rote Reformen und Wirtschafts- und Energiepolitik: Darüber diskutieren der bayerische Wirtschaftsminister und Vorsitzende der Freien Wähler, Hubert Aiwanger, und die Fraktionsvorsitzende der Grünen im Bundestag, Katharina Dröge. NATO-Strategie der USA und Krieg in der Ukraine: Im Studio: die Politikwissenschaftlerin des European Council on Foreign Relations, Jana Puglierin. Es kommentieren: Der Auslandsreporter von Axel Springer, Constantin Schreiber, der Chefredakteur des Stern, Gregor Peter Schmitz, und die Hauptstadtkorrespondentin des Focus, Alisha Mendgen."
+    },
+    {
+        "uid": "9C3AXyUn",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/945-sendung-vom-02-06-2026-1879718",
+        "guests": [
+            {
+                "name": "Karsten Wildberger",
+                "party": "CDU",
+                "role": "CDU, Bundesminister für Digitales und Staatsmodernisierung",
+                "description": "CDU, Bundesminister für Digitales und Staatsmodernisierung",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Beatrix von Storch",
+                "party": "AfD",
+                "role": "AfD, (Bundestagsabgeordnete",
+                "description": "AfD, (Bundestagsabgeordnete",
+                "validation_status": "accept",
+                "validation_reason": "extended_person_name"
+            },
+            {
+                "name": "Albrecht von Lucke",
+                "party": null,
+                "role": "Publizist und Journalist",
+                "description": "Publizist und Journalist",
+                "validation_status": "accept",
+                "validation_reason": "extended_person_name"
+            },
+            {
+                "name": "Oliver Kalkofe",
+                "party": null,
+                "role": "Comedian und Schauspieler",
+                "description": "Comedian und Schauspieler",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Sabine Rennefanz",
+                "party": null,
+                "role": "Journalistin und Kolumnistin",
+                "description": "Journalistin und Kolumnistin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Paul Ronzheimer",
+                "party": null,
+                "role": "BILD",
+                "description": "BILD",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "02.06.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 02.06.2026",
+        "description": "Modernisierung des Staates und die Arbeit der Bundesregierung: Im Gepräch: der Bundesminister für Digitales und Staatsmodernisierung, Karsten Wildberger von der CDU Landtagswahlen im Herbst: Darüber diskutieren der Publizist Albrecht von Lucke und die Bundestagsabgeordnete der AfD Beatrix von Storch. Es kommentieren: der Comedian und Schauspieler Oliver Kalkofe, die Journalistin und Kolumnistin Sabine Rennefanz und der stellv. BILD-Chefredakteur Paul Ronzheimer."
+    },
+    {
+        "uid": "J1Bvrtmx",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/949-sendung-vom-10-06-2026-1881154",
+        "guests": [
+            {
+                "name": "Joschka Fischer",
+                "party": "Bündnis 90/Die Grünen",
+                "role": "Bündnis’90/​Die Grünen, Bundesaußenminister a.D.",
+                "description": "Bündnis’90/​Die Grünen, Bundesaußenminister a.D.",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Jürgen Klinsmann",
+                "party": null,
+                "role": "ehemaliger Bundestrainer",
+                "description": "ehemaliger Bundestrainer",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Ingo Zamperoni",
+                "party": null,
+                "role": "ARD-Moderator und Journalist",
+                "description": "ARD-Moderator und Journalist",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Denis Scheck",
+                "party": null,
+                "role": "Literaturkritiker und Moderator",
+                "description": "Literaturkritiker und Moderator",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Nena Brockhaus",
+                "party": null,
+                "role": "Journalistin",
+                "description": "Journalistin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Julie Kurz",
+                "party": null,
+                "role": "ARD-Hauptstadtstudio",
+                "description": "ARD-Hauptstadtstudio",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "10.06.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 10.06.2026",
+        "description": "Joschka Fischer, Bündnis’90/​Die Grünen (Bundesaußenminister a.D.) Jürgen Klinsmann (ehemaliger Bundestrainer) Ingo Zamperoni (ARD-Moderator und Journalist) Denis Scheck (Literaturkritiker und Moderator) Nena Brockhaus (Journalistin) Julie Kurz (ARD-Hauptstadtstudio) Europas Sicherheit und Verteidigungsfähigkeit Im Studio der ehemalige Außenminister Joschka Fischer, Bündnis’90/​Die Grünen. Fußball WM: Politische Stimmung in den USA und Chancen der DFB-Elf Im Gespräch der ehemalige Bundestrainer Jürgen Klinsmann und der ARD-Moderator Ingo Zamperoni. Es kommentieren: Der Literaturkritiker und Moderator Denis Scheck, die Journalistin und Moderatorin Nena Brockhaus und die ARD-Korrespondentin im Hauptstadtstudio Julie Kurz."
+    },
+    {
+        "uid": "oEm45ioG",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/953-sendung-vom-18-08-2026-1895887",
+        "guests": [
+            {
+                "name": "Nathanael Liminski",
+                "party": "CDU",
+                "role": "CDU, NRW-Minister für Bundes- und Europaangelegenheiten, Internationales",
+                "description": "CDU, NRW-Minister für Bundes- und Europaangelegenheiten, Internationales",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Bernd Baumann",
+                "party": "AfD",
+                "role": "AfD, Parlamentarischer Geschäftsführer",
+                "description": "AfD, Parlamentarischer Geschäftsführer",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Wolfgang Ischinger",
+                "party": null,
+                "role": "ehem. Diplomat und Außenpolitik-Experte",
+                "description": "ehem. Diplomat und Außenpolitik-Experte",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Anja Kohl",
+                "party": null,
+                "role": "ARD-Moderatorin und Wirtschaftsexpertin",
+                "description": "ARD-Moderatorin und Wirtschaftsexpertin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Victoria Reichelt",
+                "party": null,
+                "role": "ZDF",
+                "description": "ZDF",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Christoph von Marschall",
+                "party": null,
+                "role": "Tagesspiegel",
+                "description": "Tagesspiegel",
+                "validation_status": "accept",
+                "validation_reason": "extended_person_name"
+            }
+        ],
+        "date": "18.08.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 18.08.2026",
+        "description": "Landtagswahl in Sachsen-Anhalt und Diskussion um Brandmauer: Im Studio der NRW-Minister für Bundes- und Europaangelegenheiten sowie Chef der nordrhein-westfälischen Staatskanzlei Nathanael Liminski (CDU) und der Parlamentarische Geschäftsführer der AfD im Bundestag Bernd Baumann. Hybride Kriegsführung und Außenpolitik unter Präsident Trump: Im Gespräch der langjährige Vorsitzende der Münchener Sicherheitskonferenz Wolfgang Ischinger. Es kommentieren: Die ARD-Wirtschaftsexpertin Anja Kohl, der Korrespondent des Tagesspiegel Christoph von Marschall und die Journalistin Victoria Reichelt."
+    },
+    {
+        "uid": "4-eYa7wP",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/954-sendung-vom-19-08-2026-1895126",
+        "guests": [
+            {
+                "name": "Steffen Bilger",
+                "party": "CDU",
+                "role": "CDU, Bundesverkehrsminister",
+                "description": "CDU, Bundesverkehrsminister",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Susanne Petersohn",
+                "party": null,
+                "role": "ARD-Studio Kyjiw",
+                "description": "ARD-Studio Kyjiw",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Anna Elsbernd",
+                "party": null,
+                "role": "Universal Aid Ukraine",
+                "description": "Universal Aid Ukraine",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Theo Koll",
+                "party": null,
+                "role": "Journalist und Moderator",
+                "description": "Journalist und Moderator",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Kristina Dunz",
+                "party": null,
+                "role": "Redaktionsnetzwerk Deutschland",
+                "description": "Redaktionsnetzwerk Deutschland",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Anna Lehmann",
+                "party": null,
+                "role": "taz",
+                "description": "taz",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "19.08.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 19.08.2026",
+        "description": "Mit diesen Gästen und Themen: Steffen Bilger, CDU (Bundesverkehrsminister) Susanne Petersohn (ARD-Studio Kyjiw) Anna Elsbernd (Universal Aid Ukraine) Theo Koll (Journalist und Moderator) Kristina Dunz (Redaktionsnetzwerk Deutschland) Anna Lehmann (taz) Verkehrspolitik und die Herausforderungen der Regierung Im Studio der neue Bundesverkehrsminister Steffen Bilger (CDU) Evakuierungen von der Front und die Lage in der Ukraine Im Gespräch die Korrespondentin im ARD-Studio Kyjiw, Susanne Petersohn und die Leiterin der NGO Universal Aid Ukraine, Anna Elsbernd Es kommentieren: Der langjährige Leiter des ZDF-Hauptstadtstudios, Theo Koll, die stellvertretende Leiterin des RND-Hauptstadtbüros, Kristina Dunz und die taz-Journalistin Anna Lehmann"
+    },
+    {
+        "uid": "xQsq-J8h",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/951-sendung-vom-12-08-2026-1894011",
+        "guests": [
+            {
+                "name": "Armin Laschet",
+                "party": "CDU",
+                "role": "CDU, Vorsitzender Auswärtiger Ausschuss",
+                "description": "CDU, Vorsitzender Auswärtiger Ausschuss",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Ben Hodges",
+                "party": null,
+                "role": "US-General a.D.",
+                "description": "US-General a.D.",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Sebastian Ebel",
+                "party": null,
+                "role": "Vorstandsvorsitzender TUI AG",
+                "description": "Vorstandsvorsitzender TUI AG",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Ulrich Wickert",
+                "party": null,
+                "role": "Autor",
+                "description": "Autor",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Kerstin Palzer",
+                "party": null,
+                "role": "ARD-Hauptstadtstudio",
+                "description": "ARD-Hauptstadtstudio",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Paul Ronzheimer",
+                "party": null,
+                "role": "BILD",
+                "description": "BILD",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "12.08.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 12.08.2026",
+        "description": "Mit diesen Gästen und Themen: Armin Laschet, CDU (Vorsitzender Auswärtiger Ausschuss) Ben Hodges (US-General a.D.) Sebastian Ebel (Vorstandsvorsitzender TUI AG) Ulrich Wickert (Autor) Kerstin Palzer (ARD-Hauptstadtstudio) Paul Ronzheimer (BILD) Das transatlantische Verhältnis und die europäische Sicherheit Darüber diskutieren der Vorsitzende des Auswärtigen Ausschusses, Armin Laschet (CDU) und der US-General a.D., Ben Hodges. Die deutsche Wirtschaft und die Probleme der Tourismus-Branche Im Studio der Vorstandsvorsitzende der TUI AG, Sebastian Ebel. Es kommentieren: Der ehemalige Tagesthemen-Moderator und Autor Ulrich Wickert, die Korrespondentin im ARD-Hauptstadtstudio Kerstin Palzer und der stellvertretende BILD-Chefredakteur Paul Ronzheimer."
+    },
+    {
+        "uid": "y7qJywES",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/950-sendung-vom-11-08-2026-1894401",
+        "guests": [
+            {
+                "name": "Karl Lauterbach",
+                "party": "SPD",
+                "role": "SPD, Bundestagsabgeordneter",
+                "description": "SPD, Bundestagsabgeordneter",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Tilman Kuban",
+                "party": "CDU",
+                "role": "CDU, Bundestagsabgeordneter",
+                "description": "CDU, Bundestagsabgeordneter",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Ai Weiwei",
+                "party": null,
+                "role": "chinesischer Künstler",
+                "description": "chinesischer Künstler",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Heinz Rudolf Kunze",
+                "party": null,
+                "role": "Musiker",
+                "description": "Musiker",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Ulrike Herrmann",
+                "party": null,
+                "role": "taz",
+                "description": "taz",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Nikolaus Blome",
+                "party": null,
+                "role": "RTL/​ntv",
+                "description": "RTL/​ntv",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "11.08.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 11.08.2026",
+        "description": "Mit diesen Gästen und Themen: Karl Lauterbach (SPD, Bundestagsabgeordneter) Tilman Kuban (CDU, Bundestagsabgeordneter) Ai Weiwei (chinesischer Künstler) Heinz Rudolf Kunze (Musiker) Ulrike Herrmann (taz) Nikolaus Blome (RTL/​ntv) Personalumbau bei der CDU und Koalitionsdebatte um Rente Darüber diskutieren der Sozialpolitiker Karl Lauterbach (SPD) und der Bundestagsabgeordnete Tilman Kuban (CDU). Leben als kritischer Künstler in China und Deutschland Im Studio der chinesische Künstler Ai Weiwei. Es kommentieren: der Rocksänger und Liedermacher Heinz Rudolf Kunze, die Wirtschaftskorrespondentin der „taz“ Ulrike Herrmann und der Leiter des Politikressorts von RTL/​ntv Nikolaus Blome. „maischberger“ ist eine Gemeinschaftsproduktion der ARD, hergestellt vom WDR in Zusammenarbeit mit Vincent productions GmbH."
+    },
+    {
+        "uid": "Qq0NL81C",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/956-sendung-vom-01-09-2026-1899732",
+        "guests": [
+            {
+                "name": "Sigmar Gabriel",
+                "party": "SPD",
+                "role": "SPD, ehemaliger Bundesaußenminister und Parteivorsitzender",
+                "description": "SPD, ehemaliger Bundesaußenminister und Parteivorsitzender",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Ricarda Lang",
+                "party": "Bündnis 90/Die Grünen",
+                "role": "B’90/​Grüne, ehemalige Parteivorsitzende",
+                "description": "B’90/​Grüne, ehemalige Parteivorsitzende",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Ulf Poschardt",
+                "party": null,
+                "role": "Journalist und Autor",
+                "description": "Journalist und Autor",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Markus Preiß",
+                "party": null,
+                "role": "Leiter ARD-Hauptstadtstudio",
+                "description": "Leiter ARD-Hauptstadtstudio",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Nicole Diekmann",
+                "party": null,
+                "role": "ZDF",
+                "description": "ZDF",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Ijoma Mangold",
+                "party": null,
+                "role": "Die Zeit",
+                "description": "Die Zeit",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "01.09.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 01.09.2026",
+        "description": "Sigmar Gabriel (SPD, ehemaliger Bundesaußenminister und Parteivorsitzender) Ricarda Lang (B’90/​Grüne, ehemalige Parteivorsitzende) Ulf Poschardt (Journalist und Autor) Markus Preiß (Leiter ARD-Hauptstadtstudio) Nicole Diekmann (ZDF) Ijoma Mangold (Die Zeit) Deutsche Reaktion auf hybride Angriffe Im Studio: der ehemalige Außenminister und Parteivorsitzende Sigmar Gabriel (SPD). Polarisierung und Meinungsfreiheit Im Gespräch: die ehemalige Grünen-Parteivorsitzende Ricarda Lang und der Journalist und Autor Ulf Poschardt. Es kommentieren: der Leiter des ARD-Hauptstadtstudios, Markus Preiß, die ZDF-Journalistin Nicole Diekmann und der Kulturkorrespondent der Zeit, Ijoma Mangold."
+    },
+    {
+        "uid": "nUVrjozf",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/952-sendung-vom-17-08-2026-1895125",
+        "guests": [
+            {
+                "name": "Ines Schwerdtner",
+                "party": "DIE LINKE",
+                "role": "Die Linke",
+                "description": "Die Linke",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Monika Schnitzer",
+                "party": null,
+                "role": "Wirtschaftsweise",
+                "description": "Wirtschaftsweise",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Frederik Pleitgen",
+                "party": null,
+                "role": "CNN-Korrespondent",
+                "description": "CNN-Korrespondent",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Dirk Steffens",
+                "party": null,
+                "role": "Fernsehmoderator und Journalist",
+                "description": "Fernsehmoderator und Journalist",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Mariam Lau",
+                "party": null,
+                "role": "Die Zeit",
+                "description": "Die Zeit",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Fabian Grischkat",
+                "party": null,
+                "role": "Moderator und Autor",
+                "description": "Moderator und Autor",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "17.08.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 17.08.2026",
+        "description": "Mit diesen Themen und Gästen: Ines Schwerdtner (Die Linke, Parteivorsitzende) Monika Schnitzer (Wirtschaftsweise) Frederik Pleitgen (CNN-Korrespondent) Dirk Steffens (Fernsehmoderator und Journalist) Mariam Lau (Die Zeit) Fabian Grischkat (Moderator und Autor) Enteignungspläne der Linken und Sozialreformen der Bundesregierung Darüber diskutieren die Parteivorsitzende der Linken Ines Schwerdtner und die Chefin der Wirtschaftsweisen Monika Schnitzer. Ukrainische Angriffe auf Russland und Lage im Iran Im Studio der CNN-Korrespondent Frederik Pleitgen. Es kommentieren: Der Wissenschaftsjournalist und ARD-Moderator Dirk Steffens, die Politikredakteurin der Zeit Mariam Lau und der Moderator und Journalist Fabian Grischkat. maischberger“ ist eine Gemeinschaftsproduktion der ARD, hergestellt vom WDR in Zusammenarbeit mit Vincent productions GmbH."
+    },
+    {
+        "uid": "5feySmgY",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/955-sendung-vom-26-08-2026-1896780",
+        "guests": [
+            {
+                "name": "Philipp Türmer",
+                "party": "SPD",
+                "role": "SPD, Vorsitzender der Jusos",
+                "description": "SPD, Vorsitzender der Jusos",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Christoph Ahlhaus",
+                "party": "CDU",
+                "role": "CDU, Bundesverband mittelständische Wirtschaft",
+                "description": "CDU, Bundesverband mittelständische Wirtschaft",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Florence Gaub",
+                "party": null,
+                "role": "Militär- und Sicherheitsexpertin",
+                "description": "Militär- und Sicherheitsexpertin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Oliver Kalkofe",
+                "party": null,
+                "role": "Comedian und Schauspieler",
+                "description": "Comedian und Schauspieler",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Anna Schneider",
+                "party": null,
+                "role": "Die Welt",
+                "description": "Die Welt",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Markus Feldenkirchen",
+                "party": null,
+                "role": "Der Spiegel",
+                "description": "Der Spiegel",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "26.08.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 26.08.2026",
+        "description": "Mit diesen Gästen und Themen: * Philipp Türmer (SPD, Vorsitzender der Jusos) * Christoph Ahlhaus (CDU, Bundesverband mittelständische Wirtschaft) * Florence Gaub (Militär- und Sicherheitsexpertin) * Oliver Kalkofe (Comedian und Schauspieler) * Anna Schneider (Die Welt) * Markus Feldenkirchen (Der Spiegel) * Reformvorhaben der Bundesregierung und Lage der Wirtschaft Darüber diskutieren der Juso-Vorsitzende Philipp Türmer (SPD) und Christoph Ahlhaus (CDU), Vorsitzender des Bundesverbands mittelständische Wirtschaft und ehemaliger Bürgermeister von Hamburg. * Hybride Angriffe und die Rolle der NATO Im Studio die NATO-Forschungsdirektorin Florence Gaub. * Es kommentieren: der Comedian und Schauspieler Oliver Kalkofe, die Chefreporterin Freiheit bei der „Welt“ Anna Schneider und der „Spiegel“-Autor Markus Feldenkirchen."
+    },
+    {
+        "uid": "hIoNGFK5",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/957-sendung-vom-08-09-2026-1899733",
+        "guests": [
+            {
+                "name": "Markus Söder",
+                "party": "CSU",
+                "role": "CSU, Ministerpräsident Bayern",
+                "description": "CSU, Ministerpräsident Bayern",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Carsten Maschmeyer",
+                "party": null,
+                "role": "Unternehmer",
+                "description": "Unternehmer",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Robin Alexander",
+                "party": null,
+                "role": "Journalist und Podcaster",
+                "description": "Journalist und Podcaster",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Iris Sayram",
+                "party": null,
+                "role": "ARD-Hauptstadtstudio",
+                "description": "ARD-Hauptstadtstudio",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Sergej Lochthofen",
+                "party": null,
+                "role": "Journalist",
+                "description": "Journalist",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "08.09.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 08.09.2026",
+        "description": "Themen und Gäste: * Wahlen in Sachsen-Anhalt und Auswirkungen auf die Bundesregierung /​ Im Studio: der bayerische Ministerpräsident Markus Söder (CSU). * Lage der deutschen Wirtschaft und notwendige Reformen /​ Im Gespräch: der Unternehmer Carsten Maschmeyer. Es kommentieren: der Journalist und Podcaster Robin Alexander, die Korrespondentin im ARD-Hauptstadtstudio, Iris Sayram, und der Journalist Sergej Lochthofen. Gäste: * Markus Söder (CSU, Ministerpräsident Bayern) * Carsten Maschmeyer (Unternehmer) * Robin Alexander (Journalist und Podcaster) * Iris Sayram (ARD-Hauptstadtstudio) * Sergej Lochthofen (Journalist)"
+    },
+    {
+        "uid": "KprS1yJT",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/961-sendung-vom-21-09-2026-1902281",
+        "guests": [
+            {
+                "name": "Hubertus Heil",
+                "party": "SPD",
+                "role": "SPD, Bundestagsabgeordneter",
+                "description": "SPD, Bundestagsabgeordneter",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Armin Laschet",
+                "party": "CDU",
+                "role": "CDU, Bundestagsabgeordneter",
+                "description": "CDU, Bundestagsabgeordneter",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Joe Kaeser",
+                "party": null,
+                "role": "Siemens Energy",
+                "description": "Siemens Energy",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Ruth Moschner",
+                "party": null,
+                "role": "Moderatorin",
+                "description": "Moderatorin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Annett Meiritz",
+                "party": null,
+                "role": "Handelsblatt",
+                "description": "Handelsblatt",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Susanne Gaschke",
+                "party": null,
+                "role": "NZZ",
+                "description": "NZZ",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "21.09.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 21.09.2026",
+        "description": "Nach den Wahlen in Mecklenburg-Vorpommern und Berlin: Darüber diskutieren die Bundestagsabgeordneten Armin Laschet (CDU) und Hubertus Heil (SPD). Blick der Wirtschaft auf Wahlergebnisse und Arbeit der Regierung: Im Studio: der Manager und Aufsichtsratsvorsitzende von Siemens Energy, Joe Kaeser. Es kommentieren: die Autorin und Moderatorin Ruth Moschner, die internationale Korrespondentin beim Handelsblatt, Annett Meiritz, und die Autorin der Neuen Zürcher Zeitung, Susanne Gaschke."
+    },
+    {
+        "uid": "do4sts5d",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/962-sendung-vom-22-09-2026-1903228",
+        "guests": [
+            {
+                "name": "Karin Prien",
+                "party": "CDU",
+                "role": "CDU, Bundesbildungsministerin",
+                "description": "CDU, Bundesbildungsministerin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Felix Banaszak",
+                "party": "Bündnis 90/Die Grünen",
+                "role": "Bündnis 90/​Die Grünen, Parteivorsitzender",
+                "description": "Bündnis 90/​Die Grünen, Parteivorsitzender",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Rolf Mützenich",
+                "party": "SPD",
+                "role": "SPD, ehemaliger Fraktionsvorsitzender",
+                "description": "SPD, ehemaliger Fraktionsvorsitzender",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Petra Gerster",
+                "party": null,
+                "role": "Moderatorin und Autorin",
+                "description": "Moderatorin und Autorin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Lars Sänger",
+                "party": null,
+                "role": "MDR",
+                "description": "MDR",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Dagmar Rosenfeld",
+                "party": null,
+                "role": "Podcast: Machtwechsel",
+                "description": "Podcast: Machtwechsel",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "22.09.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 22.09.2026",
+        "description": "Karin Prien (CDU, Bundesbildungsministerin) Felix Banaszak (Bündnis 90/​Die Grünen, Parteivorsitzender) Rolf Mützenich (SPD, ehemaliger Fraktionsvorsitzender) Petra Gerster (Moderatorin und Autorin) Lars Sänger (MDR) Dagmar Rosenfeld (Podcast: Machtwechsel) Folgen der Landtagswahlen für die Bundesregierung Darüber diskutieren die Bundesbildungsministerin und stellvertretende Parteivorsitzende Karin Prien (CDU) und der Parteivorsitzende Felix Banaszak (B’90/​Grüne). Kurs der SPD und Diplomatie im Ukrainekrieg Im Studio: der Bundestagsabgeordnete und langjährige Fraktionsvorsitzende Rolf Mützenich (SPD). Es kommentieren: die langjährige ZDF-heute Moderatorin Petra Gerster, Fernsehmoderator und MDR-Journalist Lars Sänger sowie die Journalistin und Podcasterin Dagmar Rosenfeld."
+    },
+    {
+        "uid": "zRVQUwHU",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/958-sendung-vom-09-09-2026-1899734",
+        "guests": [
+            {
+                "name": "Sebastian Fiedler",
+                "party": "SPD",
+                "role": "SPD, innenpolitischer Sprecher",
+                "description": "SPD, innenpolitischer Sprecher",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Stephan Brandner",
+                "party": "AfD",
+                "role": "AfD, Mitglied des Rechtsausschusses",
+                "description": "AfD, Mitglied des Rechtsausschusses",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Carsten Breuer",
+                "party": null,
+                "role": "Generalinspekteur der Bundeswehr",
+                "description": "Generalinspekteur der Bundeswehr",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Constantin Schreiber",
+                "party": null,
+                "role": "Axel Springer",
+                "description": "Axel Springer",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Julie Kurz",
+                "party": null,
+                "role": "ARD",
+                "description": "ARD",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Alexander Prinz",
+                "party": null,
+                "role": "Autor und YouTuber",
+                "description": "Autor und YouTuber",
+                "validation_status": "accept",
+                "validation_reason": "extended_person_name"
+            }
+        ],
+        "date": "09.09.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 09.09.2026",
+        "description": "Mit diesen Gästen und Themen: * Sebastian Fiedler (SPD, innenpolitischer Sprecher) * Stephan Brandner (AfD, Mitglied des Rechtsausschusses) * Carsten Breuer (Generalinspekteur der Bundeswehr) * Constantin Schreiber (Axel Springer) * Julie Kurz (ARD) * Alexander Prinz (Autor und YouTuber) * Die Folgen des AfD-Wahlsiegs in Sachsen-Anhalt Darüber diskutieren der innenpolitische Sprecher der SPD, Sebastian Fiedler, und der Bundestagsabgeordnete der AfD, Stephan Brandner. * Die Bundeswehr in Zeiten hybrider Bedrohung Im Studio: der Generalinspekteur der Bundeswehr, Carsten Breuer. * Es kommentieren: der Axel-Springer-Journalist Constantin Schreiber, die ARD-Korrespondentin im Hauptstadtstudio, Julie Kurz, und der Autor und YouTuber Alexander Prinz."
+    },
+    {
+        "uid": "OEtinkav",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/960-sendung-vom-16-09-2026-1900690",
+        "guests": [
+            {
+                "name": "Thorsten Frei",
+                "party": "CDU",
+                "role": "CDU, Unionsfraktionsvorsitzender",
+                "description": "CDU, Unionsfraktionsvorsitzender",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Omid Nouripour",
+                "party": "Bündnis 90/Die Grünen",
+                "role": "Bündnis 90/​Die Grünen, Bundestagsvizepräsident",
+                "description": "Bündnis 90/​Die Grünen, Bundestagsvizepräsident",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Margot Käßmann",
+                "party": null,
+                "role": "Theologin",
+                "description": "Theologin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Hubertus Meyer-Burckhardt",
+                "party": null,
+                "role": "Moderator und TV-Produzent",
+                "description": "Moderator und TV-Produzent",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Victoria Reichelt",
+                "party": null,
+                "role": "Journalistin",
+                "description": "Journalistin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "René Pfister",
+                "party": null,
+                "role": "Der Spiegel",
+                "description": "Der Spiegel",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "16.09.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 16.09.2026",
+        "description": "* Rechtsruck und Reformdruck: Die Koalition unter Zugzwang Darüber diskutieren der Unionsfraktionsvorsitzende der CDU, Thorsten Frei, und der Bundestagsvizepräsident Omid Nouripour von den Grünen. * Pazifismus in Zeiten von Krieg und globalen Krisen Im Gespräch: die Theologin Margot Käßmann. Gäste: * Thorsten Frei (CDU, Unionsfraktionsvorsitzender) * Omid Nouripour (Bündnis 90/​Die Grünen, Bundestagsvizepräsident) * Margot Käßmann (Theologin) * Hubertus Meyer-Burckhardt (Moderator und TV-Produzent) * Victoria Reichelt (Journalistin) * René Pfister (Der Spiegel) Es kommentieren: der Moderator und TV-Produzent Hubertus Meyer-Burckhardt, die Journalistin Victoria Reichelt und der Paris-Korrespondent des Spiegel, René Pfister."
+    },
+    {
+        "uid": "Tk6snFuC",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/959-sendung-vom-15-09-2026-1901668",
+        "guests": [
+            {
+                "name": "Carsten Schneider",
+                "party": "SPD",
+                "role": "SPD, Bundesumweltminister",
+                "description": "SPD, Bundesumweltminister",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Sahra Wagenknecht",
+                "party": "BSW",
+                "role": "BSW, Parteigründerin",
+                "description": "BSW, Parteigründerin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Reiner Haseloff",
+                "party": "CDU",
+                "role": "CDU, ehemaliger Ministerpräsident von Sachsen-Anhalt",
+                "description": "CDU, ehemaliger Ministerpräsident von Sachsen-Anhalt",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Cherno Jobatey",
+                "party": null,
+                "role": "Journalist und Autor",
+                "description": "Journalist und Autor",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Susann Reichenbach",
+                "party": null,
+                "role": "MDR",
+                "description": "MDR",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Christoph von Marschall",
+                "party": null,
+                "role": "Tagesspiegel-Korrespondent",
+                "description": "Tagesspiegel-Korrespondent",
+                "validation_status": "accept",
+                "validation_reason": "extended_person_name"
+            }
+        ],
+        "date": "15.09.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 15.09.2026",
+        "description": "Mögliche Zusammenarbeit mit der AfD und Bundesregierung unter Druck: Darüber diskutieren die Parteigründerin Sahra Wagenknecht (BSW) und der Bundesumweltminister und ehemalige Ostbeauftragte der Bundesregierung, Carsten Schneider (SPD). Folgen der Landtagswahl in Sachsen-Anhalt: Im Studio: der langjährige Ministerpräsident von Sachsen-Anhalt, Reiner Haseloff (CDU). Es kommentieren: der Journalist und Autor Cherno Jobatey, die MDR-Moderatorin Susann Reichenbach und der Korrespondent des Tagesspiegel, Christoph von Marschall."
+    },
+    {
+        "uid": "rrpknpog",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/964-sendung-vom-28-09-2026-1904086",
+        "guests": [
+            {
+                "name": "Sven Schulze",
+                "party": "CDU",
+                "role": "CDU, Ministerpräsident Sachsen-Anhalt",
+                "description": "CDU, Ministerpräsident Sachsen-Anhalt",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Peer Steinbrück",
+                "party": "SPD",
+                "role": "SPD, ehem. Bundesfinanzminister",
+                "description": "SPD, ehem. Bundesfinanzminister",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Christian Rach",
+                "party": null,
+                "role": "Spitzenkoch und Moderator",
+                "description": "Spitzenkoch und Moderator",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Sophia Maier",
+                "party": null,
+                "role": "Journalistin",
+                "description": "Journalistin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Paul Ronzheimer",
+                "party": null,
+                "role": "BILD",
+                "description": "BILD",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Bernd Baumann",
+                "party": "AfD",
+                "role": "AfD, Parlamentarischer Geschäftsführer",
+                "description": "AfD, Parlamentarischer Geschäftsführer",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "28.09.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 28.09.2026",
+        "description": "Sven Schulze (CDU, Ministerpräsident Sachsen-Anhalt) Bernd Baumann (AfD, Parlamentarischer Geschäftsführer) Peer Steinbrück (SPD, ehem. Bundesfinanzminister) Christian Rach (Spitzenkoch und Moderator) Sophia Maier (Journalistin) Paul Ronzheimer (BILD) Koalitionsoptionen nach den Landtagswahlen Dazu im Studio: der Ministerpräsident von Sachsen-Anhalt, Sven Schulze (CDU), und der Parlamentarische Geschäftsführer der AfD im Bundestag, Bernd Baumann. Zustand der SPD und Reformdruck Im Studio: der ehemalige Bundesfinanzminister Peer Steinbrück (SPD). Es kommentieren: der Spitzenkoch und Moderator Christian Rach, die Autorin Sophia Maier und der stellvertretende BILD-Chefredakteur Paul Ronzheimer."
+    },
+    {
+        "uid": "TYWdnGae",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/965-sendung-vom-29-09-2026-1904525",
+        "guests": [
+            {
+                "name": "Sven Schulze",
+                "party": "CDU",
+                "role": "CDU, Ministerpräsident Sachsen-Anhalt",
+                "description": "CDU, Ministerpräsident Sachsen-Anhalt",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Peer Steinbrück",
+                "party": "SPD",
+                "role": "SPD, ehemaliger Bundesfinanzminister",
+                "description": "SPD, ehemaliger Bundesfinanzminister",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Bernd Baumann",
+                "party": "AfD",
+                "role": "AfD, Parlamentarischer Geschäftsführer",
+                "description": "AfD, Parlamentarischer Geschäftsführer",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Christian Rach",
+                "party": null,
+                "role": "Spitzenkoch und Moderator",
+                "description": "Spitzenkoch und Moderator",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Sophia Maier",
+                "party": null,
+                "role": "Journalistin",
+                "description": "Journalistin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Paul Ronzheimer",
+                "party": null,
+                "role": "BILD",
+                "description": "BILD",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "29.09.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 29.09.2026",
+        "description": "Themen und Gäste: * Antisemitismusvorwürfe und Enteignungspläne – wofür steht die Berliner Linke? Darüber diskutieren der Bundestagsabgeordnete Jan van Aken (Die Linke) und der Politikwissenschaftler Peter Neumann. * Gespräche mit Russland und ukrainische Angriffe auf Moskau Im Studio: der CNN-Korrespondent Frederik Pleitgen. Es kommentieren: der Literaturkritiker und Moderator Denis Scheck, die Wirtschaftskorrespondentin der taz, Ulrike Herrmann, und der Chefredakteur von Table.Briefings, Michael Bröcker. Gäste: * Jan van Aken (Die Linke, Bundestagsabgeordneter) * Peter Neumann (Politikwissenschaftler) * Frederik Pleitgen (CNN-Korrespondent) * Denis Scheck (Literaturkritiker und Moderator) * Ulrike Herrmann (taz) * Michael Bröcker (Table.Briefings)"
+    },
+    {
+        "uid": "fR41M40S",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/963-sendung-vom-23-09-2026-1902282",
+        "guests": [
+            {
+                "name": "Marie-Agnes Strack-Zimmermann",
+                "party": "FDP",
+                "role": "FDP, Vorsitzende EU-Verteidigungsausschuss",
+                "description": "FDP, Vorsitzende EU-Verteidigungsausschuss",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Amira Mohamed Ali",
+                "party": "BSW",
+                "role": "BSW, Parteivorsitzende",
+                "description": "BSW, Parteivorsitzende",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Smudo",
+                "party": null,
+                "role": "Musiker",
+                "description": "Musiker",
+                "validation_status": "accept",
+                "validation_reason": "mononym"
+            },
+            {
+                "name": "Pinar Atalay",
+                "party": null,
+                "role": "RTL/​ntv",
+                "description": "RTL/​ntv",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Daniel Friedrich Sturm",
+                "party": null,
+                "role": "Der Tagesspiegel",
+                "description": "Der Tagesspiegel",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Hajo Schumacher",
+                "party": null,
+                "role": "Journalist",
+                "description": "Journalist",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "23.09.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 23.09.2026",
+        "description": "Mit diesen Gästen und Themen: * Marie-Agnes Strack-Zimmermann (FDP, Vorsitzende EU-Verteidigungsausschuss) * Amira Mohamed Ali (BSW, Parteivorsitzende) * Smudo (Musiker) * Pinar Atalay (RTL/​ntv) * Daniel Friedrich Sturm (Der Tagesspiegel) * Hajo Schumacher (Journalist) Neue Machtverhältnisse nach der Doppel-Wahl Darüber diskutieren die Vorsitzende des Verteidigungsausschusses im Europaparlament Marie-Agnes Strack-Zimmermann (FDP) und Amira Mohamed Ali, Vorsitzende des Bündnis Sahra Wagenknecht (BSW). Mehr als 35 Jahre Bühnenkarriere und Engagement Im Gespräch der Mitbegründer „Der Fantastischen Vier“ Smudo Es kommentieren: die RTL/​ntv-Moderatorin Pinar Atalay, der politische Chefkorrespondent des Tagesspiegel Daniel Friedrich Sturm und der Kolumnist und Podcaster Hajo Schumacher."
+    },
+    {
+        "uid": "xqzNQuCW",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/966-sendung-vom-30-09-2026-1904087",
+        "guests": [
+            {
+                "name": "Ralf Stegner",
+                "party": "SPD",
+                "role": "SPD (Bundestagsabgeordneter)",
+                "description": "SPD (Bundestagsabgeordneter)",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Johannes Winkel",
+                "party": "CDU",
+                "role": "CDU /​ Bundesvorsitzender Junge Union",
+                "description": "CDU /​ Bundesvorsitzender Junge Union",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Charlotte Knobloch",
+                "party": null,
+                "role": "Präsidentin Israelitische Kultusgemeinde München und Oberbayern",
+                "description": "Präsidentin Israelitische Kultusgemeinde München und Oberbayern",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Jörg Pilawa",
+                "party": null,
+                "role": "Fernsehmoderator",
+                "description": "Fernsehmoderator",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Jagoda Marinic",
+                "party": null,
+                "role": "Autorin",
+                "description": "Autorin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Nikolaus Blome",
+                "party": null,
+                "role": "RTL/​n-tv",
+                "description": "RTL/​n-tv",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "30.09.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 30.09.2026",
+        "description": "Ralf Stegner (SPD, Bundestagsabgeordneter) Johannes Winkel (CDU, Bundesvorsitzender Junge Union) Charlotte Knobloch (Präsidentin Israelitische Kultusgemeinde München und Oberbayern) Jörg Pilawa (Fernsehmoderator) Jagoda Marinic (Autorin) Nikolaus Blome (RTL/​n-tv) Debatte um Sozialreformen und Koalitionskurs Darüber diskutieren der Bundestagsabgeordnete Ralf Stegner (SPD) und der Bundesvorsitzende der Jungen Union, Johannes Winkel (CDU). Ein Leben für die Demokratie und gegen Diskriminierung Im Gespräch: die Holocaust-Überlebende Charlotte Knobloch. Es kommentieren: der Fernsehmoderator Jörg Pilawa, die Autorin Jagoda Marinic und der RTL/​n-tv Politikchef Nikolaus Blome."
+    },
+    {
+        "uid": "HOxFW9Iz",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/968-sendung-vom-07-10-2026-1905327",
+        "guests": [
+            {
+                "name": "Klaus Wowereit",
+                "party": "SPD",
+                "role": "SPD, ehem. Regierender Bürgermeister Berlin",
+                "description": "SPD, ehem. Regierender Bürgermeister Berlin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Ole von Beust",
+                "party": "CDU",
+                "role": "CDU ehem. Erster Bürgermeister Hamburg",
+                "description": "CDU ehem. Erster Bürgermeister Hamburg",
+                "validation_status": "accept",
+                "validation_reason": "extended_person_name"
+            },
+            {
+                "name": "Moritz Schularick",
+                "party": null,
+                "role": "Wirtschaftswissenschaftler",
+                "description": "Wirtschaftswissenschaftler",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Werner Sonne",
+                "party": null,
+                "role": "Journalist und Autor",
+                "description": "Journalist und Autor",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Alev Doğan",
+                "party": null,
+                "role": "The Pioneer",
+                "description": "The Pioneer",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Markus Feldenkirchen",
+                "party": null,
+                "role": "Der Spiegel",
+                "description": "Der Spiegel",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "07.10.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 07.10.2026",
+        "description": "Klaus Wowereit (SPD, ehem. Regierender Bürgermeister Berlin) Ole von Beust (CDU, ehem. Erster Bürgermeister Hamburg) Moritz Schularick (Wirtschaftswissenschaftler) Werner Sonne (Journalist und Autor) Alev Dogan (The Pioneer) Markus Feldenkirchen (Der Spiegel) Stabilität der politischen Mitte und Reformbedarf des Staates Im Gespräch: der ehemalige Regierende Bürgermeister von Berlin, Klaus Wowereit (SPD), und der ehemalige Erste Bürgermeister von Hamburg, Ole von Beust (CDU). Lage der deutschen Wirtschaft und Enteignungspläne in Berlin Im Studio: der Präsident des Kiel Instituts für Weltwirtschaft, Moritz Schularick. Es kommentieren: der Journalist und Autor Werner Sonne, die stellvertretende Chefredakteurin von „The Pioneer“, Alev Dogan, und der Spiegel-Autor Markus Feldenkirchen. „maischberger“ ist eine Gemeinschaftsproduktion der ARD, hergestellt vom WDR in Zusammenarbeit mit Vincent productions GmbH."
+    },
+    {
+        "uid": "QAffavS6",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/969-sendung-vom-13-10-2026-1908325",
+        "guests": [
+            {
+                "name": "Franziska Brantner",
+                "party": "Bündnis 90/Die Grünen",
+                "role": "Bündnis 90/​Die Grünen, Parteivorsitzende",
+                "description": "Bündnis 90/​Die Grünen, Parteivorsitzende",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Mathias Middelberg",
+                "party": "CDU",
+                "role": "CDU, Präsidiumsmitglied",
+                "description": "CDU, Präsidiumsmitglied",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Wolf Biermann",
+                "party": null,
+                "role": "Liedermacher und Lyriker",
+                "description": "Liedermacher und Lyriker",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Theo Koll",
+                "party": null,
+                "role": "Journalist und Moderator",
+                "description": "Journalist und Moderator",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Iris Sayram",
+                "party": null,
+                "role": "ARD-Hauptstadtstudio",
+                "description": "ARD-Hauptstadtstudio",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Alisha Mendgen",
+                "party": null,
+                "role": "Focus",
+                "description": "Focus",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "13.10.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 13.10.2026",
+        "description": "* Der Rücktritt von Bärbel Bas und die Folgen für die Bundesregierung Darüber diskutieren die Parteivorsitzende Franziska Brantner (B’90/​Grüne) und der Bundestagsabgeordnete Mathias Middelberg (CDU). * Über seine Biografie und seinen Blick auf Deutschland Im Gespräch: der Liedermacher und Lyriker Wolf Biermann. * Es kommentieren: der langjährige Leiter des ZDF-Hauptstadtstudios, Theo Koll, die Korrespondentin im ARD-Hauptstadtstudio, Iris Sayram, und die Chefreporterin Politik des Focus, Alisha Mendgen. Gästen und Themen * Franziska Brantner (Bündnis 90/​Die Grünen, Parteivorsitzende) * Mathias Middelberg (CDU, Präsidiumsmitglied) * Wolf Biermann (Liedermacher und Lyriker) * Theo Koll (Journalist und Moderator) * Iris Sayram (ARD-Hauptstadtstudio) * Alisha Mendgen (Focus)"
+    },
+    {
+        "uid": "9f8qQAxi",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/970-sendung-vom-14-10-2026-1906647",
+        "guests": [
+            {
+                "name": "Thorsten Frei",
+                "party": "CDU",
+                "role": "CDU, Unionsfraktionsvorsitzender",
+                "description": "CDU, Unionsfraktionsvorsitzender",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Tim Klüssendorf",
+                "party": "SPD",
+                "role": "SPD, Generalsekretär",
+                "description": "SPD, Generalsekretär",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Richard David Precht",
+                "party": null,
+                "role": "Philosoph",
+                "description": "Philosoph",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Markus Preiß",
+                "party": null,
+                "role": "Leiter ARD-Hauptstadtstudio",
+                "description": "Leiter ARD-Hauptstadtstudio",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Anja Kohl",
+                "party": null,
+                "role": "ARD-Moderatorin und Wirtschaftsexpertin",
+                "description": "ARD-Moderatorin und Wirtschaftsexpertin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Nena Brockhaus",
+                "party": null,
+                "role": "Journalistin",
+                "description": "Journalistin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "14.10.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 14.10.2026",
+        "description": "Zukunft der Koalition und der Reformvorhaben: Darüber diskutieren der Unionsfraktionsvorsitzende im Bundestag, Thorsten Frei (CDU), und der SPD-Generalsekretär Tim Klüssendorf. Chancen und Gefahren künstlicher Intelligenz: Dazu im Studio: der Philosoph und Autor Richard David Precht. Es kommentieren: der Leiter des ARD-Hauptstadtstudios, Markus Preiß, die ARD-Wirtschaftsexpertin Anja Kohl sowie die Journalistin und Moderatorin Nena Brockhaus."
+    },
+    {
+        "uid": "tUudnK6-",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/973-sendung-vom-10-11-2026-1915058",
+        "guests": [
+            {
+                "name": "Robert Habeck",
+                "party": "Bündnis 90/Die Grünen",
+                "role": "Bündnis 90/​Die Grünen, Autor und ehem. Wirtschaftsminister",
+                "description": "Bündnis 90/​Die Grünen, Autor und ehem. Wirtschaftsminister",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Giovanni di Lorenzo",
+                "party": null,
+                "role": "Die Zeit",
+                "description": "Die Zeit",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Anna Lehmann",
+                "party": null,
+                "role": "taz",
+                "description": "taz",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Jan Fleischhauer",
+                "party": null,
+                "role": "Focus",
+                "description": "Focus",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "10.11.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 10.11.2026",
+        "description": ""
+    },
+    {
+        "uid": "4Hl67DBx",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/967-sendung-vom-06-10-2026-1905866",
+        "guests": [
+            {
+                "name": "Gregor Gysi",
+                "party": "DIE LINKE",
+                "role": "Die Linke, Bundestagsabgeordneter",
+                "description": "Die Linke, Bundestagsabgeordneter",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Andreas Rödder",
+                "party": "CDU",
+                "role": "Historiker und CDU-Mitglied",
+                "description": "Historiker und CDU-Mitglied",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Florian Schroeder",
+                "party": null,
+                "role": "Kabarettist",
+                "description": "Kabarettist",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Franca Lehfeldt",
+                "party": null,
+                "role": "Unternehmerin und Autorin",
+                "description": "Unternehmerin und Autorin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Matthias Deiß",
+                "party": null,
+                "role": "ARD",
+                "description": "ARD",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "06.10.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 06.10.2026",
+        "description": "Gregor Gysi (Die Linke, Bundestagsabgeordneter) Andreas Rödder (Historiker und CDU-Mitglied) Florian Schroeder (Kabarettist) Franca Lehfeldt (Unternehmerin und Autorin) Matthias Deiß (ARD) Zusammenarbeit mit den politischen Rändern Darüber diskutieren: der langjährige Fraktionsvorsitzende Gregor Gysi (Die Linke) und der Historiker Andreas Rödder (CDU). Merz in der Ukraine und Bedrohung durch Russland Gast wird noch bekanntgegeben. Es kommentieren: der Kabarettist Florian Schroeder, die Unternehmerin und Autorin Franca Lehfeldt sowie der stellvertretende Leiter des ARD-Hauptstadtstudios, Matthias Deiß."
+    },
+    {
+        "uid": "82Rfj8u9",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/972-sendung-vom-04-11-2026-1912620",
+        "guests": [
+            {
+                "name": "Franziska Giffey",
+                "party": "SPD",
+                "role": "SPD",
+                "description": "SPD",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Karl-Theodor zu Guttenberg",
+                "party": "CSU",
+                "role": "CSU, Bundesverteidigungsminister a.D.",
+                "description": "CSU, Bundesverteidigungsminister a.D.",
+                "validation_status": "accept",
+                "validation_reason": "extended_person_name"
+            },
+            {
+                "name": "John Bolton",
+                "party": null,
+                "role": "ehem. Diplomat und Trump-Berater",
+                "description": "ehem. Diplomat und Trump-Berater",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Hannes Jaenicke",
+                "party": null,
+                "role": "Schauspieler",
+                "description": "Schauspieler",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Beatrice Achterberg",
+                "party": null,
+                "role": "Neue Zürcher Zeitung",
+                "description": "Neue Zürcher Zeitung",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Markus Feldenkirchen",
+                "party": null,
+                "role": "Der Spiegel",
+                "description": "Der Spiegel",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "04.11.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 04.11.2026",
+        "description": "Franziska Giffey (SPD, Wirtschaftssenatorin Berlin) Karl-Theodor zu Guttenberg (CSU, Bundesverteidigungsminister a.D.) John Bolton (ehem. Diplomat und Trump-Berater) Hannes Jaenicke (Schauspieler) Beatrice Achterberg (Neue Zürcher Zeitung) Markus Feldenkirchen (Der Spiegel) Folgen der Zwischenwahlen für die US-Politik und Europa Darüber sprechen der ehemalige Bundesverteidigungsminister Karl-Theodor zu Guttenberg und Trumps ehemaliger Nationaler Sicherheitsberater John Bolton. Koalitionsverhandlungen in Berlin und Zustand der Bundesregierung Im Studio: die Berliner Wirtschaftssenatorin Franziska Giffey (SPD). Es kommentieren: der Schauspieler Hannes Jaenicke, die Journalistin der NZZ Beatrice Achterberg und der Spiegel-Autor Markus Feldenkirchen."
+    },
+    {
+        "uid": "r95ZuRkg",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/974-sendung-vom-11-11-2026-1914283",
+        "guests": [
+            {
+                "name": "Monika Schnitzer",
+                "party": null,
+                "role": "Wirtschaftsweise",
+                "description": "Wirtschaftsweise",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Karl Lauterbach",
+                "party": "SPD",
+                "role": "SPD, Bundestagsabgeordneter",
+                "description": "SPD, Bundestagsabgeordneter",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Armin Laschet",
+                "party": "CDU",
+                "role": "CDU, Außenpolitiker",
+                "description": "CDU, Außenpolitiker",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Amelie Fried",
+                "party": null,
+                "role": "Autorin und Moderatorin",
+                "description": "Autorin und Moderatorin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Christoph Schwennicke",
+                "party": null,
+                "role": "t-online",
+                "description": "t-online",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Kerstin Palzer",
+                "party": null,
+                "role": "ARD-Hauptstadtstudio",
+                "description": "ARD-Hauptstadtstudio",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "11.11.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 11.11.2026",
+        "description": "Lage der deutschen Wirtschaft und Haushaltspläne: Darüber diskutieren der SPD-Bundestagsabgeordnete Karl Lauterbach und die Vorsitzende des Sachverständigenrates Wirtschaft Monika Schnitzer. Ukraine-Verhandlungen in Abu Dhabi: Im Studio: der CDU-Außenpolitiker Armin Laschet. Es kommentieren: die Autorin und Moderatorin Amelie Fried, der Politikchef von t-online Christoph Schwennicke und die Korrespondentin im ARD-Hauptstadtstudio Kerstin Palzer."
+    },
+    {
+        "uid": "0HOwaryG",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/977-sendung-vom-24-11-2026-1919229",
+        "guests": [
+            {
+                "name": "Markus Blume",
+                "party": "CSU",
+                "role": "CSU, Wissenschaftsminister Bayern",
+                "description": "CSU, Wissenschaftsminister Bayern",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Felix Banaszak",
+                "party": "Bündnis 90/Die Grünen",
+                "role": "Bündnis 90/​Die Grünen, Parteivorsitzender",
+                "description": "Bündnis 90/​Die Grünen, Parteivorsitzender",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Rüdiger von Fritsch",
+                "party": null,
+                "role": "ehem. Botschafter",
+                "description": "ehem. Botschafter",
+                "validation_status": "accept",
+                "validation_reason": "extended_person_name"
+            },
+            {
+                "name": "Jürgen Becker",
+                "party": null,
+                "role": "Kabarettist",
+                "description": "Kabarettist",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Sophia Maier",
+                "party": null,
+                "role": "Journalistin",
+                "description": "Journalistin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Daniel Friedrich Sturm",
+                "party": null,
+                "role": "Der Tagesspiegel",
+                "description": "Der Tagesspiegel",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "24.11.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 24.11.2026",
+        "description": "Debatte um Haushalt und Entlastungen: Darüber diskutieren der bayerische Wissenschaftsminister Markus Blume (CSU) und der Parteivorsitzende Felix Banaszak (B’90/​Grüne). Verhandlungen mit Russland und die Rolle Trumps: Im Studio: der langjährige deutsche Botschafter in Moskau Rüdiger von Fritsch. Es kommentieren: der Kabarettist Jürgen Becker, die Autorin Sophia Maier und der politische Chefkorrespondent des Tagesspiegel Daniel Friedrich Sturm."
+    },
+    {
+        "uid": "SLfa8OYZ",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/975-sendung-vom-17-11-2026-1916640",
+        "guests": [
+            {
+                "name": "Ines Schwerdtner",
+                "party": "Linke",
+                "role": "Parteivorsitzende der Linken",
+                "description": "Parteivorsitzende der Linken",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Martin Huber",
+                "party": "CSU",
+                "role": "CSU, Generalsekretär",
+                "description": "CSU, Generalsekretär",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "René Obermann",
+                "party": null,
+                "role": "SAP-Manager",
+                "description": "SAP-Manager",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Petra Gerster",
+                "party": null,
+                "role": "langjährige ZDF-heute Moderatorin",
+                "description": "langjährige ZDF-heute Moderatorin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Gabor Steingart",
+                "party": null,
+                "role": "Herausgeber von „The Pioneer Briefing“",
+                "description": "Herausgeber von „The Pioneer Briefing“",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Ulrike Herrmann",
+                "party": null,
+                "role": "Wirtschaftskorrespondentin der taz",
+                "description": "Wirtschaftskorrespondentin der taz",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "17.11.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 17.11.2026",
+        "description": ""
+    },
+    {
+        "uid": "D7utnzU5",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/976-sendung-vom-18-11-2026-1915850",
+        "guests": [
+            {
+                "name": "Franziska Brantner",
+                "party": "Bündnis 90/Die Grünen",
+                "role": "Bündnis 90/​Die Grünen, Parteivorsitzende",
+                "description": "Bündnis 90/​Die Grünen, Parteivorsitzende",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Michael Kretschmer",
+                "party": "CDU",
+                "role": "CDU, Ministerpräsident von Sachsen",
+                "description": "CDU, Ministerpräsident von Sachsen",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Martin Richenhagen",
+                "party": null,
+                "role": "deutsch-amerikanischer Manager",
+                "description": "deutsch-amerikanischer Manager",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Walter Sittler",
+                "party": null,
+                "role": "Schauspieler",
+                "description": "Schauspieler",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Ilanit Spinner",
+                "party": null,
+                "role": "ARD-Hauptstadtstudio",
+                "description": "ARD-Hauptstadtstudio",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Christoph von Marschall",
+                "party": null,
+                "role": "Tagesspiegel",
+                "description": "Tagesspiegel",
+                "validation_status": "accept",
+                "validation_reason": "extended_person_name"
+            }
+        ],
+        "date": "18.11.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 18.11.2026",
+        "description": "Bezahlbare Energie und Reformen für mehr Wachstum: Darüber diskutieren die Parteivorsitzende der Grünen Franziska Brantner und der Ministerpräsident von Sachsen Michael Kretschmer (CDU). Donald Trumps Kurs nach den Midterms: Im Studio: der deutsch-amerikanische Manager Martin Richenhagen. Es kommentieren: der Schauspieler Walter Sittler, die Korrespondentin im ARD-Hauptstadtstudio Ilanit Spinner und der Korrespondent des Tagesspiegel Christoph von Marschall."
+    },
+    {
+        "uid": "PEbfps7P",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/978-sendung-vom-25-11-2026-1917885",
+        "guests": [
+            {
+                "name": "Luigi Pantisano",
+                "party": "DIE LINKE",
+                "role": "Die Linke, Parteivorsitzender",
+                "description": "Die Linke, Parteivorsitzender",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Wolfgang Kubicki",
+                "party": "FDP",
+                "role": "FDP, Parteivorsitzender",
+                "description": "FDP, Parteivorsitzender",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Frank Thelen",
+                "party": null,
+                "role": "Unternehmer",
+                "description": "Unternehmer",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Manfred Lütz",
+                "party": null,
+                "role": "Autor und Psychiater",
+                "description": "Autor und Psychiater",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Dagmar Rosenfeld",
+                "party": null,
+                "role": "Podcast: Machtwechsel",
+                "description": "Podcast: Machtwechsel",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Victoria Reichelt",
+                "party": null,
+                "role": "Journalistin",
+                "description": "Journalistin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "25.11.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 25.11.2026",
+        "description": "Ringen um Gerechtigkeit und Regierungsbildung in Berlin: Darüber diskutieren der Parteivorsitzende der Linkspartei Luigi Pantisano und der FDP-Parteivorsitzende Wolfgang Kubicki. Chancen und Risiken künstlicher Intelligenz für die deutsche Wirtschaft: Im Studio: der Unternehmer und Investor Frank Thelen. Es kommentieren: der Psychiater und Autor Manfred Lütz, die Journalistin und Podcasterin Dagmar Rosenfeld sowie die Journalistin Victoria Reichelt."
+    },
+    {
+        "uid": "6tAPH7Rx",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/971-sendung-vom-03-11-2026-1913529",
+        "guests": [
+            {
+                "name": "Wolfram Weimer",
+                "party": null,
+                "role": "Kulturstaatsminister",
+                "description": "Kulturstaatsminister",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Sandra Navidi",
+                "party": null,
+                "role": "Autorin und USA-Exprtin",
+                "description": "Autorin und USA-Exprtin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Eric T. Hansen",
+                "party": null,
+                "role": "US-Autor",
+                "description": "US-Autor",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Cherno Jobatey",
+                "party": null,
+                "role": "Journalist und Autor",
+                "description": "Journalist und Autor",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Melanie Amann",
+                "party": null,
+                "role": "Funke Mediengruppe",
+                "description": "Funke Mediengruppe",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Robin Alexander",
+                "party": null,
+                "role": "Journalist und Podcaster",
+                "description": "Journalist und Podcaster",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "03.11.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 03.11.2026",
+        "description": "„maischberger“ mit diesen Gästen und Themen: Wolfram Weimer (Kulturstaatsminister) Sandra Navidi (Autorin und USA-Expertin) Eric T. Hansen (US-Autor) Cherno Jobatey (Journalist und Autor) Melanie Amann (Funke Mediengruppe) Robin Alexander (Journalist und Podcaster) Kanzler in der Kritik und Abgrenzung zur AfD Dazu im Studio: Kulturstaatsminister Wolfram Weimer. Vor den Zwischenwahlen in den USA Im Gespräch: die USA-Expertin Sandra Navidi und der US-Autor Eric T. Hansen. Es kommentieren: der Journalist und Autor Cherno Jobatey, die Chefredakteurin Digital der Funke Mediengruppe Melanie Amann sowie der Journalist und Podcaster Robin Alexander."
+    },
+    {
+        "uid": "CRruG3GX",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/979-sendung-vom-01-12-2026-1921052",
+        "guests": [
+            {
+                "name": "Petra Köpping",
+                "party": "SPD",
+                "role": "SPD, Sozialministerin Sachsen",
+                "description": "SPD, Sozialministerin Sachsen",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Claudia Wittig",
+                "party": "BSW",
+                "role": "BSW, stellv. Fraktionsvorsitzende Sachsen-Anhalt",
+                "description": "BSW, stellv. Fraktionsvorsitzende Sachsen-Anhalt",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Claudia Major",
+                "party": null,
+                "role": "Sicherheitsexpertin",
+                "description": "Sicherheitsexpertin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Oliver Kalkofe",
+                "party": null,
+                "role": "Comedian",
+                "description": "Comedian",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Iris Sayram",
+                "party": null,
+                "role": "ARD-Hauptstadtstudio",
+                "description": "ARD-Hauptstadtstudio",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Gordon Repinski",
+                "party": null,
+                "role": "Politico",
+                "description": "Politico",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "01.12.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 01.12.2026",
+        "description": "Mit diesen Gästen und Themen: * Petra Köpping (SPD, Sozialministerin Sachsen) * Claudia Wittig (BSW, stellv. Fraktionsvorsitzende Sachsen-Anhalt) * Claudia Major (Sicherheitsexpertin) * Oliver Kalkofe (Comedian) * Iris Sayram (ARD-Hauptstadtstudio) * Gordon Repinski (Politico) Ministerpräsidentenwahl in Sachsen-Anhalt und Umgang mit der AfD Darüber diskutieren die sächsische Sozialministerin Petra Köpping (SPD) und die stellvertretende Fraktionsvorsitzende des BSW in Sachsen-Anhalt Claudia Wittig. Sorge vor Ausweitung des Ukrainekriegs und Debatte über mögliche Sicherheitsgarantien Im Studio: die Expertin für Militär- und Sicherheitspolitik des German Marshall Fund Claudia Major. Es kommentieren: der Comedian Oliver Kalkofe, die Korrespondentin im ARD-Hauptstadtstudio Iris Sayram und Gordon Repinski von der Premium-Gruppe des Axel Springer-Verlags."
+    },
+    {
+        "uid": "JRXMnF_G",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/980-sendung-vom-08-12-2026-1922308",
+        "guests": [
+            {
+                "name": "Thomas de Maizière",
+                "party": "CDU",
+                "role": "CDU, ehemaliger Bundesminister",
+                "description": "CDU, ehemaliger Bundesminister",
+                "validation_status": "accept",
+                "validation_reason": "extended_person_name"
+            },
+            {
+                "name": "Beatrix von Storch",
+                "party": "AfD",
+                "role": "AfD, Bundestagsabgeordnete",
+                "description": "AfD, Bundestagsabgeordnete",
+                "validation_status": "accept",
+                "validation_reason": "extended_person_name"
+            },
+            {
+                "name": "Olaf Sundermeyer",
+                "party": null,
+                "role": "Investigativjournalist",
+                "description": "Investigativjournalist",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Marcel Reif",
+                "party": null,
+                "role": "Sportjournalist",
+                "description": "Sportjournalist",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Kerstin Palzer",
+                "party": null,
+                "role": "ARD-Hauptstadtstudio",
+                "description": "ARD-Hauptstadtstudio",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Ijoma Mangold",
+                "party": null,
+                "role": "Die Zeit",
+                "description": "Die Zeit",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "08.12.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 08.12.2026",
+        "description": "Ministerpräsidentenwahl in Sachsen-Anhalt: Darüber diskutieren die Bundestagsabgeordnete Beatrix von Storch (AfD) und der Investigativ-Journalist Olaf Sundermeyer. Richtungsstreit in der Union und innere Sicherheit: Im Studio: der ehemalige Kanzleramtschef und Bundesinnenminister Thomas de Maizière (CDU). Es kommentieren: der Sportjournalist Marcel Reif, die Korrespondentin im ARD-Hauptstadtstudio Kerstin Palzer und der Kulturkorrespondent der Zeit Ijoma Mangold."
+    },
+    {
+        "uid": "vgCDLkZL",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/982-sendung-vom-15-12-2026-1926466",
+        "guests": [],
+        "date": "15.12.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 15.12.2026",
+        "description": ""
+    },
+    {
+        "uid": "_st_HBaq",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/981-sendung-vom-09-12-2026-1921632",
+        "guests": [
+            {
+                "name": "Cem Özdemir",
+                "party": "Bündnis 90/Die Grünen",
+                "role": "Bündnis 90/​Die Grünen, Ministerpräsident Baden-Württemberg",
+                "description": "Bündnis 90/​Die Grünen, Ministerpräsident Baden-Württemberg",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Thorsten Frei",
+                "party": "CDU",
+                "role": "CDU, Unionsfraktionsvorsitzender im Bundestag",
+                "description": "CDU, Unionsfraktionsvorsitzender im Bundestag",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Sahra Wagenknecht",
+                "party": "BSW",
+                "role": "BSW, Parteigründerin",
+                "description": "BSW, Parteigründerin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Markus Preiß",
+                "party": null,
+                "role": "Leiter ARD-Hauptstadtstudio",
+                "description": "Leiter ARD-Hauptstadtstudio",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Andrea Maurer",
+                "party": null,
+                "role": "ZDF",
+                "description": "ZDF",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Sergej Lochthofen",
+                "party": null,
+                "role": "Journalist",
+                "description": "Journalist",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "09.12.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 09.12.2026",
+        "description": "Erster AfD-Ministerpräsident und die Folgen: Darüber diskutieren der Unionsfraktionsvorsitzende Thorsten Frei (CDU) und die BSW-Gründerin Sahra Wagenknecht. Politische Mitte unter Druck und der Kurs der Grünen: Im Studio: der baden-württembergische Ministerpräsident Cem Özdemir (Bündnis 90/​Die Grünen). Es kommentieren: der Leiter des ARD-Hauptstadtstudios Markus Preiß, die Korrespondentin im ZDF-Hauptstadtstudio Andrea Maurer und der Journalist Sergej Lochthofen."
     }
 ]
