@@ -3,11 +3,13 @@ name: Weekly Pipeline
 on:
   workflow_dispatch:
   schedule:
-    # GitHub Actions cron uses UTC. These two slots cover 04:00 Europe/Berlin
-    # across standard time and daylight saving time; the gate job below keeps
-    # only the exact 04:00 Berlin execution.
-    - cron: "0 2 * * 1"
-    - cron: "0 3 * * 1"
+    # GitHub Actions cron uses UTC. These two slots cover ~04:17 Europe/Berlin
+    # across standard time and daylight saving time. Scheduled runs often start
+    # hours late, so the gate below picks the slot by the cron expression that
+    # fired (github.event.schedule), not by the wall-clock time at start.
+    # Minute 17 instead of 0 avoids GitHub's top-of-the-hour congestion.
+    - cron: "17 2 * * 1"
+    - cron: "17 3 * * 1"
 
 permissions:
   contents: write
@@ -28,10 +30,17 @@ jobs:
         shell: bash
         run: |
           berlin_time="$(TZ=Europe/Berlin date '+%Y-%m-%d %H:%M %Z')"
-          berlin_day="$(TZ=Europe/Berlin date '+%u')"
-          berlin_hour="$(TZ=Europe/Berlin date '+%H')"
+          berlin_offset="$(TZ=Europe/Berlin date '+%z')"
+          slot="${{ github.event.schedule }}"
           echo "berlin_time=${berlin_time}" >> "$GITHUB_OUTPUT"
-          if [ "$berlin_day" = "1" ] && [ "$berlin_hour" = "04" ]; then
+          # Summer time (UTC+2) -> 02:17 UTC slot, winter time (UTC+1) -> 03:17 UTC slot.
+          if [ "$berlin_offset" = "+0200" ]; then
+            wanted="17 2 * * 1"
+          else
+            wanted="17 3 * * 1"
+          fi
+          echo "Triggered by slot '${slot}', Berlin offset ${berlin_offset}, wanted '${wanted}'"
+          if [ "$slot" = "$wanted" ]; then
             echo "should_run=true" >> "$GITHUB_OUTPUT"
           else
             echo "should_run=false" >> "$GITHUB_OUTPUT"
