@@ -156,6 +156,60 @@ def test_get_episode_urls_from_guide_preserves_order_while_deduping(monkeypatch)
     ]
 
 
+def test_get_episode_urls_from_guide_walks_season_subpages(monkeypatch):
+    pages = {
+        "https://www.fernsehserien.de/foo/episodenguide": """
+            <html><body>
+              <a href="/foo/episodenguide/3/123">2026/2027</a>
+              <a href="/foo/episodenguide/2/123">2025/2026</a>
+              <a href="/foo/episodenguide/1/123">2024/2025</a>
+              <a itemprop="episode" href="/foo/folgen/neu-3"></a>
+              <a itemprop="episode" href="/foo/folgen/alt-1"></a>
+            </body></html>
+        """,
+        "https://www.fernsehserien.de/foo/episodenguide/3/123": """
+            <html><body>
+              <a itemprop="url" href="/foo/folgen/neu-3">Sendung</a>
+              <a itemprop="url" href="/foo/folgen/neu-3#Cast-Crew">Cast</a>
+              <a class="episode-ueberschrift-weiter" href="/foo/episodenguide/3/123/2">weiter</a>
+            </body></html>
+        """,
+        "https://www.fernsehserien.de/foo/episodenguide/3/123/2": """
+            <html><body>
+              <a itemprop="url" href="/foo/folgen/neu-2">Sendung</a>
+            </body></html>
+        """,
+        "https://www.fernsehserien.de/foo/episodenguide/2/123": """
+            <html><body>
+              <a itemprop="url" href="/foo/folgen/alt-2">Sendung</a>
+              <a itemprop="url" href="/foo/folgen/alt-1">Sendung</a>
+            </body></html>
+        """,
+    }
+
+    class FakeSession:
+        def get(self, url, headers=None, timeout=None):
+            return SimpleNamespace(
+                content=pages[url].encode("utf-8"),
+                raise_for_status=lambda: None,
+            )
+
+    monkeypatch.setattr(scrape_talkshows, "_get_thread_session", lambda: FakeSession())
+
+    urls = scrape_talkshows.get_episode_urls_from_guide(
+        "https://www.fernsehserien.de/foo/episodenguide", season_limit=2
+    )
+
+    # Main-guide episodes first, then the two newest seasons (with
+    # pagination); the oldest season stays untouched.
+    assert urls == [
+        "https://www.fernsehserien.de/foo/folgen/neu-3",
+        "https://www.fernsehserien.de/foo/folgen/alt-1",
+        "https://www.fernsehserien.de/foo/folgen/neu-2",
+        "https://www.fernsehserien.de/foo/folgen/alt-2",
+    ]
+
+
 def test_get_episode_details_skips_rejected_guest_candidates(monkeypatch):
     bad_html = """
     <html>

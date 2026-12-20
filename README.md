@@ -4,6 +4,14 @@ Eine Datenplattform zur Analyse von Gästen, Themen und Netzwerken in deutschen 
 
 Ausgewertet werden: **Anne Will**, **Caren Miosga**, **Hart aber Fair**, **Markus Lanz**, **Maischberger** und **Maybrit Illner**.
 
+## 2026 in Zahlen (Stand 18. Dezember 2026)
+
+- **294 Folgen** mit **1.270 Gastauftritten** und **534 verschiedenen Gästen** (Caren Miosga, hart aber fair, Markus Lanz, maischberger, Maybrit Illner)
+- Häufigste Gäste: **Robin Alexander (18)**, Thorsten Frei (15), Armin Laschet (14)
+- 279 der 534 Gäste saßen nur ein einziges Mal am Tisch; gleichzeitig füllen 67 Gäste mit mindestens fünf Auftritten gut ein Drittel aller Plätze (487 von 1.270)
+
+Quelle: Gästelisten auf fernsehserien.de, wöchentlich gesammelt und dedupliziert nach Gast × Sendung × Datum.
+
 ---
 
 ## Was kann das Projekt?

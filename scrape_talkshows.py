@@ -72,6 +72,14 @@ CHECKPOINT_EVERY = 5
 # vollständige Gästeliste/Beschreibung. Bekannte Folgen der letzten N Tage
 # werden deshalb bei jedem Lauf erneut abgerufen und überschrieben.
 REFRESH_RECENT_DAYS = 14
+# Die Hauptseite eines Episodenguides listet vergangene Staffeln/Jahre nur
+# mit ihren ersten Folgen; vollständig stehen die Episoden auf den
+# Staffel-Unterseiten. Ohne diese Unterseiten gehen Folgen verloren, sobald
+# eine Staffel endet und die Pipeline eine Weile nicht läuft (so fehlten
+# Markus Lanz April–Juli 2026). Deshalb zusätzlich die neuesten N
+# Staffel-Unterseiten samt ihrer Folgeseiten durchlaufen.
+SEASON_GUIDE_LIMIT = 2
+SEASON_GUIDE_MAX_PAGES = 20
 VALIDATION_OVERRIDES_PATH = DATA_DIR / "guest_validation_overrides.json"
 VALIDATION_REVIEW_PATH = DATA_DIR / "guest_validation_review.xlsx"
 _thread_local = threading.local()
@@ -689,40 +697,104 @@ def subtract_date(dt_obj):
     return previous_day.strftime('%d.%m.%Y')
 
 
-def get_episode_urls_from_guide(guide_url):
-    """
-    Scrapes an episode guide page to find all individual episode URLs.
-
-    Args:
-        guide_url (str): The URL of the episode guide page.
-
-    Returns:
-        list: A list of unique URLs for individual episodes.
-    """
-    base_url = "https://www.fernsehserien.de"
-    episode_urls = []
+def _fetch_guide_soup(url):
+    """Fetch one episode-guide page and return its parsed soup (or None)."""
     try:
         session = _get_thread_session()
         response = session.get(
-            guide_url,
+            url,
             headers={"Referer": "https://www.fernsehserien.de/"},
             timeout=REQUEST_TIMEOUT,
         )
         response.raise_for_status()
-        soup = BeautifulSoup(response.content, 'html.parser')
-        
-        # The episode rows are <a> tags with itemprop="episode".
-        # We find all of them directly, as they can be in multiple list containers.
-        episode_rows = soup.find_all('a', itemprop='episode')
-        
-        for row in episode_rows:
-            relative_link = row.get('href')
-            if relative_link:
-                episode_urls.append(base_url + relative_link)
-                
+        return BeautifulSoup(response.content, 'html.parser')
     except requests.RequestException as e:
-        log_error(f"Error fetching guide URL {guide_url}: {e}")
-    
+        log_error(f"Error fetching guide URL {url}: {e}")
+        return None
+
+
+def _extract_episode_urls(soup):
+    """Episode URLs from a guide page, in page order, deduplicated.
+
+    The main guide marks episode rows with itemprop="episode"; season
+    subpages link episodes with itemprop="url" and a /folgen/ path.
+    """
+    base_url = "https://www.fernsehserien.de"
+    urls = []
+    for row in soup.find_all('a', href=True):
+        href = row['href']
+        if row.get('itemprop') == 'episode':
+            urls.append(base_url + href if href.startswith('/') else href)
+        elif row.get('itemprop') == 'url' and '/folgen/' in href and '#' not in href:
+            urls.append(base_url + href if href.startswith('/') else href)
+    return list(dict.fromkeys(urls))
+
+
+def _extract_season_guide_urls(soup, guide_url, limit=SEASON_GUIDE_LIMIT):
+    """Newest season/year subpage URLs linked from the main guide page.
+
+    Season links look like <guide_url>/<season>/<id> and are listed newest
+    first. Pagination links (<guide_url>/<season>/<id>/<page>) are handled
+    separately when walking a season.
+    """
+    guide_path = guide_url.rstrip('/')
+    if '://' in guide_path:
+        guide_path = '/' + guide_path.split('://', 1)[1].split('/', 1)[1]
+    pattern = re.compile(r'^' + re.escape(guide_path) + r'/\d+/\d+$')
+    season_urls = []
+    for row in soup.find_all('a', href=True):
+        href = row['href']
+        if pattern.match(href):
+            url = "https://www.fernsehserien.de" + href
+            if url not in season_urls:
+                season_urls.append(url)
+    return season_urls[:limit] if limit else season_urls
+
+
+def _season_page_episode_urls(season_url):
+    """Episode URLs of one season subpage, following its pagination."""
+    episode_urls = []
+    page_url = season_url
+    for _ in range(SEASON_GUIDE_MAX_PAGES):
+        soup = _fetch_guide_soup(page_url)
+        if soup is None:
+            break
+        episode_urls.extend(_extract_episode_urls(soup))
+        next_link = soup.find('a', class_='episode-ueberschrift-weiter', href=True)
+        if not next_link:
+            break
+        href = next_link['href']
+        # Only follow pagination inside the same season.
+        if not href.startswith(season_url.split('fernsehserien.de', 1)[-1] + '/'):
+            break
+        page_url = "https://www.fernsehserien.de" + href
+    return list(dict.fromkeys(episode_urls))
+
+
+def get_episode_urls_from_guide(guide_url, season_limit=SEASON_GUIDE_LIMIT):
+    """
+    Scrapes an episode guide page to find all individual episode URLs.
+
+    The main guide only lists the first episodes of past seasons, so the
+    newest `season_limit` season/year subpages (including their pagination)
+    are walked as well. That keeps episodes reachable after a season ends,
+    even if the pipeline did not run for a while.
+
+    Args:
+        guide_url (str): The URL of the episode guide page.
+        season_limit (int): How many of the newest season subpages to walk.
+
+    Returns:
+        list: A list of unique URLs for individual episodes.
+    """
+    soup = _fetch_guide_soup(guide_url)
+    if soup is None:
+        return []
+
+    episode_urls = _extract_episode_urls(soup)
+    for season_url in _extract_season_guide_urls(soup, guide_url, limit=season_limit):
+        episode_urls.extend(_season_page_episode_urls(season_url))
+
     return list(dict.fromkeys(episode_urls))
 
 
