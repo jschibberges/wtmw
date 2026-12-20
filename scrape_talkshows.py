@@ -77,8 +77,10 @@ REFRESH_RECENT_DAYS = 14
 # Staffel-Unterseiten. Ohne diese Unterseiten gehen Folgen verloren, sobald
 # eine Staffel endet und die Pipeline eine Weile nicht läuft (so fehlten
 # Markus Lanz April–Juli 2026). Deshalb zusätzlich die neuesten N
-# Staffel-Unterseiten samt ihrer Folgeseiten durchlaufen.
-SEASON_GUIDE_LIMIT = 2
+# Staffel-Unterseiten samt ihrer Folgeseiten durchlaufen. N=4 deckt rund
+# zwei Jahre ab, damit auch längere Pipeline-Pausen keine Lücken reißen
+# (so fehlten Markus Lanz Jan–Jul und maischberger Jan–Aug 2025).
+SEASON_GUIDE_LIMIT = 4
 SEASON_GUIDE_MAX_PAGES = 20
 VALIDATION_OVERRIDES_PATH = DATA_DIR / "guest_validation_overrides.json"
 VALIDATION_REVIEW_PATH = DATA_DIR / "guest_validation_review.xlsx"
