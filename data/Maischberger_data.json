@@ -33015,12 +33015,61 @@
     {
         "uid": "vgCDLkZL",
         "link": "https://www.fernsehserien.de/maischberger-ard/folgen/982-sendung-vom-15-12-2026-1926466",
-        "guests": [],
+        "guests": [
+            {
+                "name": "Andreas Bovenschulte",
+                "party": "SPD",
+                "role": "SPD, Bürgermeister Bremen",
+                "description": "SPD, Bürgermeister Bremen",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Philipp Amthor",
+                "party": "CDU",
+                "role": "CDU, Staatsminister für Bund-Länder-Zusammenarbeit",
+                "description": "CDU, Staatsminister für Bund-Länder-Zusammenarbeit",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Wolfgang Ischinger",
+                "party": null,
+                "role": "ehem. Diplomat und Außenpolitik-Experte",
+                "description": "ehem. Diplomat und Außenpolitik-Experte",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Hubertus Meyer-Burckhardt",
+                "party": null,
+                "role": "TV-Produzent",
+                "description": "TV-Produzent",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Susann Reichenbach",
+                "party": null,
+                "role": "MDR",
+                "description": "MDR",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Gregor Peter Schmitz",
+                "party": null,
+                "role": "Stern",
+                "description": "Stern",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
         "date": "15.12.2026",
         "show": "maischberger",
         "station": "Das Erste",
         "title": "Sendung vom 15.12.2026",
-        "description": ""
+        "description": "„ maischberger „ mit diesen Gästen und Themen: Andreas Bovenschulte (SPD, Bürgermeister Bremen) Philipp Amthor (CDU, Staatsminister für Bund-Länder-Zusammenarbeit) Wolfgang Ischinger (ehem. Diplomat und Außenpolitik-Experte) Hubertus Meyer-Burckhardt (TV-Produzent) Susann Reichenbach (MDR) Gregor Peter Schmitz (Stern) Reaktion auf die Siegmund-Wahl und Umgang mit der AfD Im Gespräch der Bremer Bürgermeister Andreas Bovenschulte (SPD) und der Staatsminister für Bund-Länder-Zusammenarbeit im Bundeskanzleramt Philipp Amthor (CDU). G20-Gipfel und Verhandlungen um Waffenruhe in der Ukraine Im Studio: der langjährige Chef der Münchner Sicherheitskonferenz und ehemalige deutsche Botschafter Wolfgang Ischinger. Es kommentieren: der TV-Produzent und Autor Hubertus Meyer-Burckhardt, die MDR-Journalistin und Moderatorin Susann Reichenbach und der Chefredakteur des Stern Gregor Peter Schmitz."
     },
     {
         "uid": "_st_HBaq",
@@ -33080,5 +33129,15 @@
         "station": "Das Erste",
         "title": "Sendung vom 09.12.2026",
         "description": "Erster AfD-Ministerpräsident und die Folgen: Darüber diskutieren der Unionsfraktionsvorsitzende Thorsten Frei (CDU) und die BSW-Gründerin Sahra Wagenknecht. Politische Mitte unter Druck und der Kurs der Grünen: Im Studio: der baden-württembergische Ministerpräsident Cem Özdemir (Bündnis 90/​Die Grünen). Es kommentieren: der Leiter des ARD-Hauptstadtstudios Markus Preiß, die Korrespondentin im ZDF-Hauptstadtstudio Andrea Maurer und der Journalist Sergej Lochthofen."
+    },
+    {
+        "uid": "_UJBkLLp",
+        "link": "https://www.fernsehserien.de/maischberger-ard/folgen/983-sendung-vom-16-12-2026-1926468",
+        "guests": [],
+        "date": "16.12.2026",
+        "show": "maischberger",
+        "station": "Das Erste",
+        "title": "Sendung vom 16.12.2026",
+        "description": "Debatte um Brandmauer und Verschiebung der Rentenreform: Darüber diskutieren der CDU-Landesvorsitzende in Sachsen-Anhalt Sepp Müller und der Linken-Bundestagsabgeordnete Dietmar Bartsch. Nach dem G20-Gipfel> Im Studio: die ehemalige Außenministerin Annalena Baerbock (B’90/​Grüne)."
     }
 ]
