@@ -27357,5 +27357,56 @@
         "station": "ZDF",
         "title": "maybrit illner spezial vom 21.09.2026",
         "description": "Gäste: Thorsten Frei (CDU, Vorsitzender der CDU/​CSU-Fraktion im Bundestag), Sigmar Gabriel (Vorsitzender „Atlantik-Brücke e.V.“, ehemaliger SPD-Parteivorsitzender und Außenminister), Christian Stecker (Politikwissenschaftler, Professor der TU Darmstadt), Eva Quadbeck (Chefredakteurin und Leiterin des Hauptstadtbüros „RedaktionsNetzwerk Deutschland“ (RND)), Manuela Schwesig (SPD, Ministerpräsidentin Mecklenburg-Vorpommern, geschaltet aus Schwerin) Wer will oder kann mit wem regieren? Was bedeuten die Wahlergebnisse für das Land und die Bundesregierung? Maybrit Illner diskutiert mit Politikern und Beobachtern."
+    },
+    {
+        "uid": "r9dwnzwy",
+        "link": "https://www.fernsehserien.de/maybrit-illner/folgen/1076-koalition-im-stillstand-schafft-die-regierung-einen-neustart-1924631",
+        "guests": [
+            {
+                "name": "Manuela Schwesig",
+                "party": "SPD",
+                "role": "SPD, designierte SPD-Vorsitzende, Ministerpräsidentin Mecklenburg-Vorpommern",
+                "description": "SPD, designierte SPD-Vorsitzende, Ministerpräsidentin Mecklenburg-Vorpommern",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Nina Warken",
+                "party": "CDU",
+                "role": "CDU, Chefin des Bundeskanzleramts",
+                "description": "CDU, Chefin des Bundeskanzleramts",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Margot Käßmann",
+                "party": null,
+                "role": "Theologin, Autorin",
+                "description": "Theologin, Autorin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Fabian Grischkat",
+                "party": null,
+                "role": "Moderator und Autor, „Newsfluencer“",
+                "description": "Moderator und Autor, „Newsfluencer“",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Gordon Repinski",
+                "party": null,
+                "role": "Journalist, u. a. „Politico Deutschland“ und „Welt“",
+                "description": "Journalist, u. a. „Politico Deutschland“ und „Welt“",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "17.12.2026",
+        "show": "Maybrit Illner",
+        "station": "ZDF",
+        "title": "Koalition im Stillstand – schafft die Regierung einen Neustart?",
+        "description": "Gäste: Manuela Schwesig (SPD, designierte SPD-Vorsitzende, Ministerpräsidentin Mecklenburg-Vorpommern), Nina Warken (CDU, Chefin des Bundeskanzleramts), Margot Käßmann (Theologin, Autorin), Fabian Grischkat (Moderator und Autor, „Newsfluencer“), Gordon Repinski (Journalist, u. a. „Politico Deutschland“ und „Welt“) Reformen versprochen, Entscheidungen wieder mal vertagt: Bei Rente, Steuern und Arbeitsmarkt schiebt Schwarz-Rot wichtige Projekte ins neue Jahr – ganz entgegen den Ansagen von Bundeskanzler Friedrich Merz. Und nun soll ausgerechnet Manuela Schwesig die SPD führen. Die „Frau gegen Blau“, die mit ihrem Wahlkampf vor allem der CDU schadete, so deren Vorwurf. Wird sich die Koalition im nächsten Jahr überhaupt noch auf große Reformen einigen können? Der Stillstand hat bereits gravierende Folgen: Die Mehrheit der Bürger traut der Regierung nicht mehr zu, ihre Vorhaben umzusetzen. Die Wirtschaft kommt nicht wirklich in Schwung, Insolvenzen steigen, der Arbeitsmarkt gerät unter Druck. Während Schwarz-Rot um den eigenen Kurs ringt, gewinnt die AfD an Zustimmung – in Sachsen-Anhalt und weit darüber hinaus. Wird die AfD zur Nutznießerin einer Regierung, die vor allem mit sich selbst beschäftigt ist? Wie lange kann sich Schwarz-Rot diese Hängepartie leisten? Und wer bestimmt 2027 die Themen auf der politischen Agenda?"
     }
 ]

@@ -19570,12 +19570,45 @@
     {
         "uid": "TfxfIqZP",
         "link": "https://www.fernsehserien.de/markus-lanz/folgen/2304-sendung-vom-15-12-2026-1926483",
-        "guests": [],
+        "guests": [
+            {
+                "name": "Elmar Theveßen",
+                "party": null,
+                "role": "Korrespondent",
+                "description": "Korrespondent",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Sahra Wagenknecht",
+                "party": "BSW",
+                "role": "BSW-Gründerin",
+                "description": "BSW-Gründerin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Tilman Kuban",
+                "party": "CDU",
+                "role": "CDU-Politiker",
+                "description": "CDU-Politiker",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Reinhard Bingener",
+                "party": null,
+                "role": "",
+                "description": "",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
         "date": "15.12.2026",
         "show": "Markus Lanz",
         "station": "ZDF",
         "title": "Sendung vom 15.12.2026",
-        "description": ""
+        "description": "Elmar Theveßen, Korrespondent Der Leiter des ZDF-Studios Washington ordnet die Ergebnisse des G20-Gipfels in Miami und ihre außenpolitische Bedeutung ein. Sahra Wagenknecht, BSW-Gründerin Sie erläutert, wie sie auf Trump, Putin und Merz blickt. Zudem äußert sie sich zum Verhältnis ihrer Partei zur AfD und zur landespolitischen Zusammenarbeit mit der Regierung in Sachsen-Anhalt. Tilman Kuban, CDU-Politiker Der frühere JU-Vorsitzende spricht über den Umgang der Union mit der AfD und den künftigen Kurs der CDU. Reinhard Bingener, Journalist Der „FAZ“-Redakteur analysiert die Rolle der CDU bei der Machtübernahme Ulrich Siegmunds in Sachsen-Anhalt. Und er geht der Frage nach, wie stabil die AfD-Landesregierung sein kann."
     },
     {
         "uid": "z6okIy5g",
@@ -19586,5 +19619,91 @@
         "station": "ZDF",
         "title": "Amerika ungeschminkt (2026): Was kommt nach Trump?",
         "description": "In der ZDF-Dokumentation „Markus Lanz – Amerika ungeschminkt: Was kommt nach Trump?“ reisen Markus Lanz und Anabel Münstermann durch die US-Südstaaten. Im Fokus steht die MAGA-Bewegung: „Make America Great Again“. Wofür steht sie heute, welche Ziele verfolgen ihre Anhänger und kann sie auch ohne Donald Trump bestehen? Lanz und Münstermann treffen Menschen, die Trump und MAGA weiterhin unterstützen, aber auch solche, die sich von der Bewegung abgewandt haben. Was bringt Menschen dazu, Trump trotz Enttäuschungen die Treue zu halten? Und warum kehren andere MAGA den Rücken? Die Dokumentation sucht nach den Motiven hinter einer politischen Loyalität, die sich nicht allein mit Wahlergebnissen oder Parteizugehörigkeit erklären lässt. Dabei richtet sich der Blick auch auf die Zeit nach Donald Trump. Was kommt nach Trump? Wer könnte sein politisches Erbe antreten? Wird MAGA auch ohne seine zentrale Figur eine bestimmende politische Kraft bleiben? Wird sich die Bewegung verändern, gemäßigter werden – oder könnten sich Teile der amerikanischen Rechten weiter radikalisieren? In Miami, Florida, begegnet Lanz einem Amerika des nahezu unvorstellbaren Reichtums – und einer besonderen politischen Realität. Er trifft kubanischstämmige Amerikaner, die überzeugte Trump-Anhänger sind. Warum unterstützen Menschen mit eigener oder familiärer Migrationsgeschichte Donald Trump und seine MAGA-Bewegung? Welche Rolle spielen ihre Erfahrungen mit Kuba, ihr Verständnis von Freiheit und ihre Erwartungen an die amerikanische Politik? Und was erhoffen sie sich von Trump und einem Amerika im Zeichen von „Make America Great Again“? Gleichzeitig zeigt Miami die enormen Gegensätze des Landes. Sichtbarer Luxus und großer Wohlstand treffen auf Menschen, die mit steigenden Lebenshaltungskosten und sozialer Unsicherheit kämpfen. Auch gesellschaftlich befindet sich Amerika im Wandel: Traditionelle Vorstellungen von Familie und Geschlechterrollen erleben in bestimmten Milieus eine Renaissance. Die Dokumentation fragt, was hinter der sogenannten Manosphere, der Rückkehr klassischer Rollenbilder und der Sehnsucht nach einer gesellschaftlichen Ordnung steckt, die an die 1950er-Jahre erinnert. Rund um New Orleans, Louisiana, zeigt sich ein anderes Amerika: Krabbenfischer kämpfen mit Inflation, steigenden Kosten und den Folgen der Globalisierung um ihre Existenz. Zugleich sind Leihmutterschaften zu einem Geschäftsmodell geworden, das für manche Familien eine wichtige finanzielle Lebensgrundlage darstellt. Die Begegnungen werfen eine zentrale Frage auf: Warum halten viele Menschen dennoch zu Trump – und welche Rolle spielen dabei wirtschaftliche Sorgen, gesellschaftliche Überzeugungen und der Wunsch nach Sicherheit für die eigene Familie? Dabei stellt die Dokumentation auch ein vertrautes Bild auf den Prüfstand: Ist Amerika tatsächlich so tief gespalten, wie es häufig dargestellt wird? Oder verdeckt die politische Polarisierung, dass viele Amerikaner – unabhängig von ihrer politischen Haltung – ähnliche Sorgen und Wünsche haben und zunächst um ihr Auskommen, ihre Familien und eine sichere Zukunft kämpfen? Die Midterm Elections werden schließlich zu einem wichtigen Gradmesser. Wie stabil ist Trumps Rückhalt? Wohin entwickelt sich die Republikanische Partei? Und geben die Wahlen bereits Hinweise darauf, wie ein Amerika nach Trump aussehen könnte? „Markus Lanz – Amerika ungeschminkt: Was kommt nach Trump?“ blickt hinter die vertrauten Bilder vom reichen, armen und politisch gespaltenen Amerika. Markus Lanz und Anabel Münstermann begegnen Menschen in sehr unterschiedlichen Lebenswelten und fragen, was ihre Sorgen, Hoffnungen und politischen Überzeugungen über den Zustand der USA erzählen – und welche Kräfte das Land nach Donald Trump prägen könnten."
+    },
+    {
+        "uid": "zTWNyayN",
+        "link": "https://www.fernsehserien.de/markus-lanz/folgen/2306-sendung-vom-17-12-2026-1926485",
+        "guests": [
+            {
+                "name": "Paul Ronzheimer",
+                "party": null,
+                "role": "Journalist",
+                "description": "Journalist",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Claudia Major",
+                "party": null,
+                "role": "Militärexpertin",
+                "description": "Militärexpertin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Johannes Varwick",
+                "party": null,
+                "role": "Politologe",
+                "description": "Politologe",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Moritz Gathmann",
+                "party": null,
+                "role": "Osteuropa-Experte",
+                "description": "Osteuropa-Experte",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "17.12.2026",
+        "show": "Markus Lanz",
+        "station": "ZDF",
+        "title": "Sendung vom 17.12.2026",
+        "description": "Paul Ronzheimer, Journalist Der Global Reporter (Axel Springer Verlag) ist gerade aus der Ukraine zurückgekehrt. Er spricht über die militärische Lage und über die Folgen der russischen Angriffe für die Bevölkerung. Claudia Major, Militärexpertin Die Expertin für internationale Sicherheits- und Verteidigungspolitik des German Marshall Funds äußert sich zur Verteidigungsfähigkeit der NATO und zu den strategischen Zielen Russlands. Johannes Varwick, Politologe Der Professor der Martin-Luther-Universität Halle-Wittenberg erläutert seine Kritik an der deutschen Ukraine-Politik und warnt vor einer weiteren Eskalation mit Russland. Moritz Gathmann, Osteuropa-Experte Der „Stern“-Reporter beleuchtet die Chancen auf eine Beendigung des Ukrainekrieges. Zudem blickt er auf die innenpolitische Entwicklung in der Ukraine unter Präsident Selenskyj."
+    },
+    {
+        "uid": "PdD_wQek",
+        "link": "https://www.fernsehserien.de/markus-lanz/folgen/2305-sendung-vom-16-12-2026-1926484",
+        "guests": [
+            {
+                "name": "Herfried Münkler",
+                "party": null,
+                "role": "Politologe",
+                "description": "Politologe",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Cathryn Cluever-Ashbrook",
+                "party": null,
+                "role": "USA-Expertin",
+                "description": "USA-Expertin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Hans-Werner Sinn",
+                "party": null,
+                "role": "Ökonom",
+                "description": "Ökonom",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Harald Welzer",
+                "party": null,
+                "role": "Soziologe",
+                "description": "Soziologe",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
+        "date": "16.12.2026",
+        "show": "Markus Lanz",
+        "station": "ZDF",
+        "title": "Sendung vom 16.12.2026",
+        "description": "Herfried Münkler, Politologe Er analysiert die Verschiebung der globalen Machtverhältnisse und die Interessen Amerikas, Chinas und Russlands. Zudem beschreibt er Europas Handlungsmöglichkeiten. Cathryn Clüver Ashbrook, USA-Expertin Die Politikwissenschaftlerin (Bertelsmann Stiftung) äußert sich zum Zustand der transatlantischen Beziehungen und beleuchtet die Auswirkungen der Entfremdung zwischen Europa und den USA. Hans-Werner Sinn, Ökonom Er warnt vor globalen Wirtschaftskriegen und skizziert die Herausforderungen für den Wirtschafts- und Industriestandort Deutschland. Harald Welzer, Soziologe Der Sozialpsychologe spricht über die wachsende soziale Ungleichheit und ihre weitreichenden Folgen für die Demokratie und das gesellschaftliche Miteinander."
     }
 ]

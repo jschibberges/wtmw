@@ -4,42 +4,32 @@
     "label": "Ukraine-Krieg & Russland",
     "keywords": [
       "ukrainisch",
-      "auswärtig",
       "russisch",
       "putin",
-      "bundeswehr",
+      "auswärtig",
       "bundesregierung",
-      "aktuell",
+      "kreml",
       "liefern",
+      "bundeswehr",
       "konflikt"
     ]
   },
   "1": {
-    "label": "Politische Runde (allgemein)",
+    "label": "Flüchtlingskrise & Migration",
     "keywords": [
-      "vorsitzender",
-      "münstermann",
-      "zdf",
-      "theveßen",
-      "klimaaktivistin"
+      "flüchtlingspolitik",
+      "flüchtling",
+      "bundesinnenminister",
+      "kanzlerin",
+      "abschiebung",
+      "asylbewerber",
+      "fordern",
+      "bürger",
+      "warnen",
+      "vorsitzend"
     ]
   },
   "2": {
-    "label": "Steuern, Vermögen & soziale Gerechtigkeit",
-    "keywords": [
-      "mütterrente",
-      "rentenpaket",
-      "einkommen",
-      "arbeitslosigkeit",
-      "fordern",
-      "bundesregierung",
-      "sozial",
-      "sozialstaat",
-      "bürgergeld",
-      "arbeitsmarkt"
-    ]
-  },
-  "3": {
     "label": "Corona-Pandemie",
     "keywords": [
       "impfpflicht",
@@ -47,11 +37,21 @@
       "impfstoff",
       "covid",
       "pandemie",
+      "corona",
       "aktuell",
       "zeitung",
-      "abonniert",
-      "corona",
-      "warnen"
+      "warnen",
+      "lockdown"
+    ]
+  },
+  "3": {
+    "label": "Politische Runde (allgemein)",
+    "keywords": [
+      "vorsitzender",
+      "hofreiter",
+      "klimaaktivistin",
+      "kiesewetter",
+      "theveßen"
     ]
   },
   "4": {
@@ -59,16 +59,30 @@
     "keywords": [
       "bundespolitisch",
       "bundesregierung",
-      "politisch",
-      "landtagswahl",
       "vorsitzender",
       "redaktionsnetzwerk",
-      "ampelkoalition",
+      "landtagswahl",
+      "politisch",
       "hinterfragen",
-      "politik"
+      "zustand"
     ]
   },
   "5": {
+    "label": "Steuern, Vermögen & soziale Gerechtigkeit",
+    "keywords": [
+      "mütterrente",
+      "rentenversicherung",
+      "rentenpaket",
+      "rentenkürzung",
+      "rentensystem",
+      "rente",
+      "rentenkasse",
+      "rentenniveau",
+      "fordern",
+      "bundesregierung"
+    ]
+  },
+  "6": {
     "label": "Bundestagswahl & Koalitionsbildung",
     "keywords": [
       "bundestagswahl",
@@ -81,20 +95,6 @@
       "kanzlerkandidat",
       "vorsitzend",
       "regierung"
-    ]
-  },
-  "6": {
-    "label": null,
-    "keywords": [
-      "erzählen",
-      "fordern",
-      "jugendliche",
-      "missbrauchen",
-      "berichten",
-      "missbrauch",
-      "bringen",
-      "erziehung",
-      "verraten"
     ]
   },
   "7": {
@@ -113,21 +113,6 @@
     ]
   },
   "8": {
-    "label": "Landtagswahlen & Regierungsbildung",
-    "keywords": [
-      "bundestagswahl",
-      "landtagswahl",
-      "volkspartei",
-      "regierung",
-      "bundesregierung",
-      "politisch",
-      "wählen",
-      "bundespräsident",
-      "rechtsextremismus",
-      "regieren"
-    ]
-  },
-  "9": {
     "label": "Energiekrise & Klimapolitik",
     "keywords": [
       "energiekrise",
@@ -142,82 +127,22 @@
       "regierung"
     ]
   },
-  "10": {
-    "label": "Flüchtlingskrise & Migration",
-    "keywords": [
-      "flüchtlingspolitik",
-      "flüchtlingsfrage",
-      "bundesinnenminister",
-      "zuwanderung",
-      "flüchtling",
-      "einwanderungsgesetz",
-      "bundesinnenministerin",
-      "asylbewerber",
-      "kanzlerin",
-      "abschiebung"
-    ]
-  },
-  "11": {
+  "9": {
     "label": "Außenpolitik & USA",
     "keywords": [
       "auswärtig",
-      "politikberater",
       "außenpolitisch",
+      "politikberater",
       "vizepräsident",
       "außenpolitik",
       "vorsitzend",
       "demokrat",
+      "politisch",
       "republikanisch",
-      "präsident",
-      "politisch"
+      "präsident"
     ]
   },
-  "12": {
-    "label": "Islamismus & Terrorismus",
-    "keywords": [
-      "islamist",
-      "terrorismus",
-      "islamistisch",
-      "islamismus",
-      "terroranschlag",
-      "radikalisierung",
-      "radikal",
-      "anschlag",
-      "dschihadist",
-      "muslimisch"
-    ]
-  },
-  "13": {
-    "label": "Ernährung & Gesundheit",
-    "keywords": [
-      "lebensmittel",
-      "kochen",
-      "diät",
-      "ernährung",
-      "gesund",
-      "küche",
-      "veganer",
-      "gesundheit",
-      "warnen",
-      "fleisch"
-    ]
-  },
-  "14": {
-    "label": "Eurokrise & Griechenland",
-    "keywords": [
-      "bundesfinanzminister",
-      "währungsfonds",
-      "griechisch",
-      "finanzminister",
-      "grexit",
-      "bundesregierung",
-      "finanzkrise",
-      "griechenland",
-      "eu",
-      "schuldenschnitt"
-    ]
-  },
-  "15": {
+  "10": {
     "label": "Nahostkonflikt",
     "keywords": [
       "israelisch",
@@ -232,52 +157,111 @@
       "arabisch"
     ]
   },
-  "16": {
+  "11": {
+    "label": "Ernährung & Gesundheit",
+    "keywords": [
+      "lebensmittel",
+      "kochen",
+      "diät",
+      "ernährung",
+      "gesund",
+      "küche",
+      "veganer",
+      "gesundheit",
+      "warnen",
+      "fleisch"
+    ]
+  },
+  "12": {
+    "label": "Landtagswahlen & Regierungsbildung",
+    "keywords": [
+      "landtagswahl",
+      "volkspartei",
+      "zusammenhalt",
+      "regierungsbildung",
+      "regierungsverantwortung",
+      "wählen",
+      "politisch",
+      "ergebnis",
+      "wagenknecht",
+      "politbeben"
+    ]
+  },
+  "13": {
+    "label": "Wahlkampf & Volksparteien",
+    "keywords": [
+      "bundestagswahl",
+      "bundespräsident",
+      "bundesversammlung",
+      "landtagswahl",
+      "volkspartei",
+      "regierung",
+      "wählen",
+      "regierungskoalition",
+      "merkel",
+      "wahl"
+    ]
+  },
+  "14": {
     "label": "Klimakrise & Nachhaltigkeit",
     "keywords": [
       "wohnungsbau",
+      "mietwohnung",
       "wohnung",
       "wohnungsmarkt",
       "sozialwohnung",
-      "immobilienverband",
       "wohnen",
-      "mietpreisbremse",
-      "wohnraum",
-      "mieterverein",
-      "bauunternehmer"
+      "mieterhöhung",
+      "immobilienverband",
+      "mieterbunde",
+      "vermieter"
     ]
   },
-  "17": {
+  "15": {
+    "label": "Reichtum, Schulden & Betrug",
+    "keywords": [
+      "vermögen",
+      "betrüger",
+      "millionär",
+      "verdienen",
+      "angeblich",
+      "privatinsolvenz",
+      "schuld",
+      "geldanlage",
+      "fühlen"
+    ]
+  },
+  "16": {
     "label": "Haushalt & Schuldenbremse",
     "keywords": [
       "bundesfinanzminister",
-      "bundesregierung",
       "schuldenbremse",
-      "klimaschutz",
-      "haushalt",
-      "wirtschaftlich",
+      "bundeslandwirtschaftsminister",
+      "bundesregierung",
+      "bundestagsfraktion",
+      "bundesministerium",
       "kindergrundsicherung",
-      "abonniert",
+      "haushalt",
+      "wirtschaftsminister",
+      "finanzminister"
+    ]
+  },
+  "17": {
+    "label": null,
+    "keywords": [
+      "koalitionsvertrag",
+      "sozialdemokrat",
+      "bundeshaushalt",
+      "bundesfinanzminister",
+      "sozialstaat",
       "regierung",
-      "aktuell"
+      "einkommen",
+      "sachverständigenrat",
+      "fraktion",
+      "steuer"
     ]
   },
   "18": {
-    "label": "Fußball & Sportkarrieren",
-    "keywords": [
-      "fußballprofi",
-      "weltmeister",
-      "fußball",
-      "fußballer",
-      "weltmeisterschaft",
-      "europameister",
-      "weltmeisterin",
-      "berichten",
-      "verein",
-      "spieler"
-    ]
-  },
-  "19": {
     "label": "Türkei & deutsch-türkische Beziehungen",
     "keywords": [
       "deutschtürke",
@@ -287,6 +271,21 @@
       "menschenrechtsausschuß",
       "kurdisch",
       "vorsitzend"
+    ]
+  },
+  "19": {
+    "label": "Fußball & Sportkarrieren",
+    "keywords": [
+      "fußballprofi",
+      "fußballtrainer",
+      "weltmeister",
+      "fußball",
+      "fußballer",
+      "fußballleidenschaft",
+      "weltmeisterschaft",
+      "europameister",
+      "weltmeisterin",
+      "berichten"
     ]
   },
   "20": {
@@ -304,6 +303,51 @@
     ]
   },
   "21": {
+    "label": "Eurokrise & Griechenland",
+    "keywords": [
+      "bundesfinanzminister",
+      "griechisch",
+      "finanzminister",
+      "europapolitisch",
+      "grexit",
+      "bundesregierung",
+      "schuldenstreit",
+      "griechenland",
+      "eu",
+      "schuldenschnitt"
+    ]
+  },
+  "22": {
+    "label": "Katholische Kirche & Missbrauchsskandal",
+    "keywords": [
+      "katholisch",
+      "katholik",
+      "missbrauchen",
+      "erzbistum",
+      "missbrauch",
+      "kirchlich",
+      "kindesmissbrauch",
+      "glauben",
+      "erschüttern",
+      "kritisieren"
+    ]
+  },
+  "23": {
+    "label": "Arbeitslosigkeit & Arbeitsmarkt",
+    "keywords": [
+      "bundesarbeitsministerin",
+      "arbeitslose",
+      "arbeitslosigkeit",
+      "arbeitslos",
+      "langzeitarbeitslose",
+      "arbeitsmarkt",
+      "arbeitsmarktpolitik",
+      "grundeinkommen",
+      "arbeitnehmer",
+      "sozial"
+    ]
+  },
+  "24": {
     "label": "Neuwahl & Regierungswechsel",
     "keywords": [
       "klimaschutz",
@@ -318,50 +362,80 @@
       "politisch"
     ]
   },
-  "22": {
-    "label": "Zuwanderung & Integration",
-    "keywords": [
-      "zuwanderung",
-      "einbürgern",
-      "überfremdung",
-      "bundesbankvorstand",
-      "integrationsunwillig",
-      "umfrage",
-      "integrieren",
-      "gehört",
-      "bereicherung",
-      "abschieben"
-    ]
-  },
-  "23": {
-    "label": "Maischberger Spezial",
-    "keywords": [
-      "themenwoche",
-      "einzelgespräche",
-      "kommentieren",
-      "gespräch",
-      "bundespräsident",
-      "woche",
-      "zuschauer",
-      "fragen"
-    ]
-  },
-  "24": {
+  "25": {
     "label": "Wirtschafts- und Industriepolitik",
     "keywords": [
-      "bundespolitisch",
-      "bundestagswahl",
+      "bundestagspräsidentin",
       "sicherheitspolitisch",
+      "bundestagswahl",
       "bundestagswahlkampf",
       "migrationspolitisch",
-      "wirtschaftspolitisch",
-      "industriepolitisch",
       "politisch",
+      "demokratie",
+      "kommunalpolitikerin",
       "handelspolitisch",
-      "wahlprogrammatik"
+      "wirtschaftspolitisch"
+    ]
+  },
+  "26": {
+    "label": null,
+    "keywords": [
+      "griechenwahl",
+      "griechenland",
+      "milliardenrettungspaket",
+      "grieche",
+      "sparen",
+      "euro",
+      "weltwährungsfond",
+      "sparforderung",
+      "regierung",
+      "schuldendrama"
     ]
   },
   "_unassigned": [
+    {
+      "label": "Islamismus & Terrorismus",
+      "keywords": [
+        "islamist",
+        "terrorismus",
+        "islamistisch",
+        "islamismus",
+        "terroranschlag",
+        "radikalisierung",
+        "radikal",
+        "anschlag",
+        "dschihadist",
+        "muslimisch"
+      ]
+    },
+    {
+      "label": "Zuwanderung & Integration",
+      "keywords": [
+        "zuwanderung",
+        "einbürgern",
+        "überfremdung",
+        "bundesbankvorstand",
+        "integrationsunwillig",
+        "umfrage",
+        "integrieren",
+        "gehört",
+        "bereicherung",
+        "abschieben"
+      ]
+    },
+    {
+      "label": "Maischberger Spezial",
+      "keywords": [
+        "themenwoche",
+        "einzelgespräche",
+        "kommentieren",
+        "gespräch",
+        "bundespräsident",
+        "woche",
+        "zuschauer",
+        "fragen"
+      ]
+    },
     {
       "label": "Rentenpolitik",
       "keywords": [
@@ -407,50 +481,6 @@
       ]
     },
     {
-      "label": "Reichtum, Schulden & Betrug",
-      "keywords": [
-        "millionär",
-        "vermögen",
-        "privatinsolvenz",
-        "betrüger",
-        "finanziell",
-        "betrügen",
-        "schuld",
-        "geldanlage",
-        "bundesligaprofi"
-      ]
-    },
-    {
-      "label": "Katholische Kirche & Missbrauchsskandal",
-      "keywords": [
-        "katholisch",
-        "glauben",
-        "kindesmissbrauch",
-        "urchristlich",
-        "glaubensgemeinschaft",
-        "missbrauchen",
-        "katholik",
-        "missbrauch",
-        "kirchlich",
-        "erschüttern"
-      ]
-    },
-    {
-      "label": "Arbeitslosigkeit & Arbeitsmarkt",
-      "keywords": [
-        "arbeitslose",
-        "arbeitslosigkeit",
-        "sozial",
-        "langzeitarbeitslose",
-        "arbeitslos",
-        "grundeinkommen",
-        "arbeitsmarktpolitik",
-        "arbeitsmarkt",
-        "fordern",
-        "arbeiten"
-      ]
-    },
-    {
       "label": "Strafrecht & Kriminalität",
       "keywords": [
         "haftstrafe",
@@ -462,21 +492,6 @@
         "verurteilen",
         "strafrecht",
         "rechtsexperte"
-      ]
-    },
-    {
-      "label": "Wahlkampf & Volksparteien",
-      "keywords": [
-        "bundestagswahl",
-        "landtagswahl",
-        "landtagswahlkampf",
-        "personenwahl",
-        "sozialdemokratisch",
-        "lagerwahlkampf",
-        "volkspartei",
-        "regierung",
-        "landesregierung",
-        "regierungskoalition"
       ]
     }
   ]

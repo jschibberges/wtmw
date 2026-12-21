@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
-  <meta lastmodifieddate="2026-12-15">
+  <meta lastmodifieddate="2026-12-21">
     <creator>NetworkX 3.7</creator>
   </meta>
   <graph defaultedgetype="undirected" mode="static" name="">
@@ -8,428 +8,464 @@
       <attribute id="0" title="num_guests" type="long" />
     </attributes>
     <nodes>
-      <node id="0 ukrainisch auswärtig russisch putin" label="0 ukrainisch auswärtig russisch putin">
+      <node id="0 ukrainisch russisch putin auswärtig" label="0 ukrainisch russisch putin auswärtig">
         <attvalues>
-          <attvalue for="0" value="627" />
+          <attvalue for="0" value="630" />
         </attvalues>
       </node>
-      <node id="1 vorsitzender münstermann zdf theveßen" label="1 vorsitzender münstermann zdf theveßen">
+      <node id="1 flüchtlingspolitik flüchtling bundesinnenminister kanzlerin" label="1 flüchtlingspolitik flüchtling bundesinnenminister kanzlerin">
         <attvalues>
-          <attvalue for="0" value="427" />
+          <attvalue for="0" value="626" />
         </attvalues>
       </node>
-      <node id="10 flüchtlingspolitik flüchtlingsfrage bundesinnenminister zuwanderung" label="10 flüchtlingspolitik flüchtlingsfrage bundesinnenminister zuwanderung">
-        <attvalues>
-          <attvalue for="0" value="281" />
-        </attvalues>
-      </node>
-      <node id="11 auswärtig politikberater außenpolitisch vizepräsident" label="11 auswärtig politikberater außenpolitisch vizepräsident">
-        <attvalues>
-          <attvalue for="0" value="261" />
-        </attvalues>
-      </node>
-      <node id="12 islamist terrorismus islamistisch islamismus" label="12 islamist terrorismus islamistisch islamismus">
-        <attvalues>
-          <attvalue for="0" value="193" />
-        </attvalues>
-      </node>
-      <node id="13 lebensmittel kochen diät ernährung" label="13 lebensmittel kochen diät ernährung">
+      <node id="10 israelisch terrororganisation netanjahu gaza" label="10 israelisch terrororganisation netanjahu gaza">
         <attvalues>
           <attvalue for="0" value="156" />
         </attvalues>
       </node>
-      <node id="14 bundesfinanzminister währungsfonds griechisch finanzminister" label="14 bundesfinanzminister währungsfonds griechisch finanzminister">
+      <node id="11 lebensmittel kochen diät ernährung" label="11 lebensmittel kochen diät ernährung">
         <attvalues>
-          <attvalue for="0" value="111" />
+          <attvalue for="0" value="153" />
         </attvalues>
       </node>
-      <node id="15 israelisch terrororganisation netanjahu gaza" label="15 israelisch terrororganisation netanjahu gaza">
+      <node id="12 landtagswahl volkspartei zusammenhalt regierungsbildung" label="12 landtagswahl volkspartei zusammenhalt regierungsbildung">
         <attvalues>
-          <attvalue for="0" value="156" />
+          <attvalue for="0" value="159" />
         </attvalues>
       </node>
-      <node id="16 wohnungsbau wohnung wohnungsmarkt sozialwohnung" label="16 wohnungsbau wohnung wohnungsmarkt sozialwohnung">
+      <node id="13 bundestagswahl bundespräsident bundesversammlung landtagswahl" label="13 bundestagswahl bundespräsident bundesversammlung landtagswahl">
         <attvalues>
-          <attvalue for="0" value="148" />
+          <attvalue for="0" value="128" />
         </attvalues>
       </node>
-      <node id="17 bundesfinanzminister bundesregierung schuldenbremse klimaschutz" label="17 bundesfinanzminister bundesregierung schuldenbremse klimaschutz">
+      <node id="14 wohnungsbau mietwohnung wohnung wohnungsmarkt" label="14 wohnungsbau mietwohnung wohnung wohnungsmarkt">
         <attvalues>
-          <attvalue for="0" value="97" />
+          <attvalue for="0" value="150" />
         </attvalues>
       </node>
-      <node id="18 fußballprofi weltmeister fußball fußballer" label="18 fußballprofi weltmeister fußball fußballer">
+      <node id="15 vermögen betrüger millionär verdienen" label="15 vermögen betrüger millionär verdienen">
         <attvalues>
-          <attvalue for="0" value="126" />
+          <attvalue for="0" value="96" />
         </attvalues>
       </node>
-      <node id="19 deutschtürke türkisch flüchtlingsabkommen auswärtig" label="19 deutschtürke türkisch flüchtlingsabkommen auswärtig">
+      <node id="16 bundesfinanzminister schuldenbremse bundeslandwirtschaftsminister bundesregierung" label="16 bundesfinanzminister schuldenbremse bundeslandwirtschaftsminister bundesregierung">
         <attvalues>
           <attvalue for="0" value="104" />
         </attvalues>
       </node>
-      <node id="2 mütterrente rentenpaket einkommen arbeitslosigkeit" label="2 mütterrente rentenpaket einkommen arbeitslosigkeit">
+      <node id="17 koalitionsvertrag sozialdemokrat bundeshaushalt bundesfinanzminister" label="17 koalitionsvertrag sozialdemokrat bundeshaushalt bundesfinanzminister">
         <attvalues>
-          <attvalue for="0" value="512" />
+          <attvalue for="0" value="92" />
+        </attvalues>
+      </node>
+      <node id="18 deutschtürke türkisch flüchtlingsabkommen auswärtig" label="18 deutschtürke türkisch flüchtlingsabkommen auswärtig">
+        <attvalues>
+          <attvalue for="0" value="104" />
+        </attvalues>
+      </node>
+      <node id="19 fußballprofi fußballtrainer weltmeister fußball" label="19 fußballprofi fußballtrainer weltmeister fußball">
+        <attvalues>
+          <attvalue for="0" value="108" />
+        </attvalues>
+      </node>
+      <node id="2 impfpflicht inzidenz impfstoff covid" label="2 impfpflicht inzidenz impfstoff covid">
+        <attvalues>
+          <attvalue for="0" value="527" />
         </attvalues>
       </node>
       <node id="20 brexit außenhandelsministerium europawahl premierministerin" label="20 brexit außenhandelsministerium europawahl premierministerin">
         <attvalues>
-          <attvalue for="0" value="111" />
+          <attvalue for="0" value="115" />
         </attvalues>
       </node>
-      <node id="21 klimaschutz neuwahl innenpolitisch euroskeptisch" label="21 klimaschutz neuwahl innenpolitisch euroskeptisch">
+      <node id="21 bundesfinanzminister griechisch finanzminister europapolitisch" label="21 bundesfinanzminister griechisch finanzminister europapolitisch">
         <attvalues>
-          <attvalue for="0" value="46" />
+          <attvalue for="0" value="68" />
         </attvalues>
       </node>
-      <node id="22 zuwanderung einbürgern überfremdung bundesbankvorstand" label="22 zuwanderung einbürgern überfremdung bundesbankvorstand">
+      <node id="22 katholisch katholik missbrauchen erzbistum" label="22 katholisch katholik missbrauchen erzbistum">
         <attvalues>
-          <attvalue for="0" value="61" />
+          <attvalue for="0" value="65" />
         </attvalues>
       </node>
-      <node id="23 themenwoche einzelgespräche kommentieren gespräch" label="23 themenwoche einzelgespräche kommentieren gespräch">
+      <node id="23 bundesarbeitsministerin arbeitslose arbeitslosigkeit arbeitslos" label="23 bundesarbeitsministerin arbeitslose arbeitslosigkeit arbeitslos">
         <attvalues>
-          <attvalue for="0" value="86" />
+          <attvalue for="0" value="91" />
         </attvalues>
       </node>
-      <node id="24 bundespolitisch bundestagswahl sicherheitspolitisch bundestagswahlkampf" label="24 bundespolitisch bundestagswahl sicherheitspolitisch bundestagswahlkampf">
+      <node id="24 klimaschutz neuwahl innenpolitisch euroskeptisch" label="24 klimaschutz neuwahl innenpolitisch euroskeptisch">
         <attvalues>
-          <attvalue for="0" value="54" />
+          <attvalue for="0" value="45" />
         </attvalues>
       </node>
-      <node id="3 impfpflicht inzidenz impfstoff covid" label="3 impfpflicht inzidenz impfstoff covid">
+      <node id="25 bundestagspräsidentin sicherheitspolitisch bundestagswahl bundestagswahlkampf" label="25 bundestagspräsidentin sicherheitspolitisch bundestagswahl bundestagswahlkampf">
+        <attvalues>
+          <attvalue for="0" value="56" />
+        </attvalues>
+      </node>
+      <node id="26 griechenwahl griechenland milliardenrettungspaket grieche" label="26 griechenwahl griechenland milliardenrettungspaket grieche">
+        <attvalues>
+          <attvalue for="0" value="48" />
+        </attvalues>
+      </node>
+      <node id="3 vorsitzender hofreiter klimaaktivistin kiesewetter" label="3 vorsitzender hofreiter klimaaktivistin kiesewetter">
+        <attvalues>
+          <attvalue for="0" value="427" />
+        </attvalues>
+      </node>
+      <node id="4 bundespolitisch bundesregierung vorsitzender redaktionsnetzwerk" label="4 bundespolitisch bundesregierung vorsitzender redaktionsnetzwerk">
         <attvalues>
           <attvalue for="0" value="458" />
         </attvalues>
       </node>
-      <node id="4 bundespolitisch bundesregierung politisch landtagswahl" label="4 bundespolitisch bundesregierung politisch landtagswahl">
+      <node id="5 mütterrente rentenversicherung rentenpaket rentenkürzung" label="5 mütterrente rentenversicherung rentenpaket rentenkürzung">
         <attvalues>
-          <attvalue for="0" value="457" />
+          <attvalue for="0" value="417" />
         </attvalues>
       </node>
-      <node id="5 bundestagswahl sozialdemokrat landtagswahl volkspartei" label="5 bundestagswahl sozialdemokrat landtagswahl volkspartei">
-        <attvalues>
-          <attvalue for="0" value="293" />
-        </attvalues>
-      </node>
-      <node id="6 erzählen fordern jugendliche missbrauchen" label="6 erzählen fordern jugendliche missbrauchen">
-        <attvalues>
-          <attvalue for="0" value="356" />
-        </attvalues>
-      </node>
-      <node id="7 demenzkrank demenz ärztlich erkrankung" label="7 demenzkrank demenz ärztlich erkrankung">
-        <attvalues>
-          <attvalue for="0" value="329" />
-        </attvalues>
-      </node>
-      <node id="8 bundestagswahl landtagswahl volkspartei regierung" label="8 bundestagswahl landtagswahl volkspartei regierung">
-        <attvalues>
-          <attvalue for="0" value="265" />
-        </attvalues>
-      </node>
-      <node id="9 energiekrise energiepreis energiewende klimaschutz" label="9 energiekrise energiepreis energiewende klimaschutz">
+      <node id="6 bundestagswahl sozialdemokrat landtagswahl volkspartei" label="6 bundestagswahl sozialdemokrat landtagswahl volkspartei">
         <attvalues>
           <attvalue for="0" value="291" />
         </attvalues>
       </node>
+      <node id="7 demenzkrank demenz ärztlich erkrankung" label="7 demenzkrank demenz ärztlich erkrankung">
+        <attvalues>
+          <attvalue for="0" value="324" />
+        </attvalues>
+      </node>
+      <node id="8 energiekrise energiepreis energiewende klimaschutz" label="8 energiekrise energiepreis energiewende klimaschutz">
+        <attvalues>
+          <attvalue for="0" value="282" />
+        </attvalues>
+      </node>
+      <node id="9 auswärtig außenpolitisch politikberater vizepräsident" label="9 auswärtig außenpolitisch politikberater vizepräsident">
+        <attvalues>
+          <attvalue for="0" value="253" />
+        </attvalues>
+      </node>
     </nodes>
     <edges>
-      <edge source="0 ukrainisch auswärtig russisch putin" target="1 vorsitzender münstermann zdf theveßen" id="0" weight="170" />
-      <edge source="0 ukrainisch auswärtig russisch putin" target="10 flüchtlingspolitik flüchtlingsfrage bundesinnenminister zuwanderung" id="1" weight="99" />
-      <edge source="0 ukrainisch auswärtig russisch putin" target="11 auswärtig politikberater außenpolitisch vizepräsident" id="2" weight="121" />
-      <edge source="0 ukrainisch auswärtig russisch putin" target="12 islamist terrorismus islamistisch islamismus" id="3" weight="56" />
-      <edge source="0 ukrainisch auswärtig russisch putin" target="13 lebensmittel kochen diät ernährung" id="4" weight="19" />
-      <edge source="0 ukrainisch auswärtig russisch putin" target="14 bundesfinanzminister währungsfonds griechisch finanzminister" id="5" weight="38" />
-      <edge source="0 ukrainisch auswärtig russisch putin" target="15 israelisch terrororganisation netanjahu gaza" id="6" weight="79" />
-      <edge source="0 ukrainisch auswärtig russisch putin" target="16 wohnungsbau wohnung wohnungsmarkt sozialwohnung" id="7" weight="47" />
-      <edge source="0 ukrainisch auswärtig russisch putin" target="17 bundesfinanzminister bundesregierung schuldenbremse klimaschutz" id="8" weight="49" />
-      <edge source="0 ukrainisch auswärtig russisch putin" target="18 fußballprofi weltmeister fußball fußballer" id="9" weight="15" />
-      <edge source="0 ukrainisch auswärtig russisch putin" target="19 deutschtürke türkisch flüchtlingsabkommen auswärtig" id="10" weight="48" />
-      <edge source="0 ukrainisch auswärtig russisch putin" target="2 mütterrente rentenpaket einkommen arbeitslosigkeit" id="11" weight="100" />
-      <edge source="0 ukrainisch auswärtig russisch putin" target="20 brexit außenhandelsministerium europawahl premierministerin" id="12" weight="44" />
-      <edge source="0 ukrainisch auswärtig russisch putin" target="21 klimaschutz neuwahl innenpolitisch euroskeptisch" id="13" weight="36" />
-      <edge source="0 ukrainisch auswärtig russisch putin" target="22 zuwanderung einbürgern überfremdung bundesbankvorstand" id="14" weight="15" />
-      <edge source="0 ukrainisch auswärtig russisch putin" target="23 themenwoche einzelgespräche kommentieren gespräch" id="15" weight="37" />
-      <edge source="0 ukrainisch auswärtig russisch putin" target="24 bundespolitisch bundestagswahl sicherheitspolitisch bundestagswahlkampf" id="16" weight="30" />
-      <edge source="0 ukrainisch auswärtig russisch putin" target="3 impfpflicht inzidenz impfstoff covid" id="17" weight="149" />
-      <edge source="0 ukrainisch auswärtig russisch putin" target="4 bundespolitisch bundesregierung politisch landtagswahl" id="18" weight="184" />
-      <edge source="0 ukrainisch auswärtig russisch putin" target="5 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="19" weight="129" />
-      <edge source="0 ukrainisch auswärtig russisch putin" target="6 erzählen fordern jugendliche missbrauchen" id="20" weight="32" />
-      <edge source="0 ukrainisch auswärtig russisch putin" target="7 demenzkrank demenz ärztlich erkrankung" id="21" weight="24" />
-      <edge source="0 ukrainisch auswärtig russisch putin" target="8 bundestagswahl landtagswahl volkspartei regierung" id="22" weight="113" />
-      <edge source="0 ukrainisch auswärtig russisch putin" target="9 energiekrise energiepreis energiewende klimaschutz" id="23" weight="104" />
-      <edge source="1 vorsitzender münstermann zdf theveßen" target="10 flüchtlingspolitik flüchtlingsfrage bundesinnenminister zuwanderung" id="24" weight="68" />
-      <edge source="1 vorsitzender münstermann zdf theveßen" target="11 auswärtig politikberater außenpolitisch vizepräsident" id="25" weight="73" />
-      <edge source="1 vorsitzender münstermann zdf theveßen" target="12 islamist terrorismus islamistisch islamismus" id="26" weight="41" />
-      <edge source="1 vorsitzender münstermann zdf theveßen" target="13 lebensmittel kochen diät ernährung" id="27" weight="15" />
-      <edge source="1 vorsitzender münstermann zdf theveßen" target="14 bundesfinanzminister währungsfonds griechisch finanzminister" id="28" weight="27" />
-      <edge source="1 vorsitzender münstermann zdf theveßen" target="15 israelisch terrororganisation netanjahu gaza" id="29" weight="59" />
-      <edge source="1 vorsitzender münstermann zdf theveßen" target="16 wohnungsbau wohnung wohnungsmarkt sozialwohnung" id="30" weight="37" />
-      <edge source="1 vorsitzender münstermann zdf theveßen" target="17 bundesfinanzminister bundesregierung schuldenbremse klimaschutz" id="31" weight="44" />
-      <edge source="1 vorsitzender münstermann zdf theveßen" target="18 fußballprofi weltmeister fußball fußballer" id="32" weight="13" />
-      <edge source="1 vorsitzender münstermann zdf theveßen" target="19 deutschtürke türkisch flüchtlingsabkommen auswärtig" id="33" weight="29" />
-      <edge source="1 vorsitzender münstermann zdf theveßen" target="2 mütterrente rentenpaket einkommen arbeitslosigkeit" id="34" weight="76" />
-      <edge source="1 vorsitzender münstermann zdf theveßen" target="20 brexit außenhandelsministerium europawahl premierministerin" id="35" weight="22" />
-      <edge source="1 vorsitzender münstermann zdf theveßen" target="21 klimaschutz neuwahl innenpolitisch euroskeptisch" id="36" weight="30" />
-      <edge source="1 vorsitzender münstermann zdf theveßen" target="22 zuwanderung einbürgern überfremdung bundesbankvorstand" id="37" weight="12" />
-      <edge source="1 vorsitzender münstermann zdf theveßen" target="23 themenwoche einzelgespräche kommentieren gespräch" id="38" weight="20" />
-      <edge source="1 vorsitzender münstermann zdf theveßen" target="24 bundespolitisch bundestagswahl sicherheitspolitisch bundestagswahlkampf" id="39" weight="40" />
-      <edge source="1 vorsitzender münstermann zdf theveßen" target="3 impfpflicht inzidenz impfstoff covid" id="40" weight="98" />
-      <edge source="1 vorsitzender münstermann zdf theveßen" target="4 bundespolitisch bundesregierung politisch landtagswahl" id="41" weight="153" />
-      <edge source="1 vorsitzender münstermann zdf theveßen" target="5 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="42" weight="92" />
-      <edge source="1 vorsitzender münstermann zdf theveßen" target="6 erzählen fordern jugendliche missbrauchen" id="43" weight="15" />
-      <edge source="1 vorsitzender münstermann zdf theveßen" target="7 demenzkrank demenz ärztlich erkrankung" id="44" weight="16" />
-      <edge source="1 vorsitzender münstermann zdf theveßen" target="8 bundestagswahl landtagswahl volkspartei regierung" id="45" weight="84" />
-      <edge source="1 vorsitzender münstermann zdf theveßen" target="9 energiekrise energiepreis energiewende klimaschutz" id="46" weight="80" />
-      <edge source="10 flüchtlingspolitik flüchtlingsfrage bundesinnenminister zuwanderung" target="11 auswärtig politikberater außenpolitisch vizepräsident" id="47" weight="64" />
-      <edge source="10 flüchtlingspolitik flüchtlingsfrage bundesinnenminister zuwanderung" target="12 islamist terrorismus islamistisch islamismus" id="48" weight="55" />
-      <edge source="10 flüchtlingspolitik flüchtlingsfrage bundesinnenminister zuwanderung" target="13 lebensmittel kochen diät ernährung" id="49" weight="10" />
-      <edge source="10 flüchtlingspolitik flüchtlingsfrage bundesinnenminister zuwanderung" target="14 bundesfinanzminister währungsfonds griechisch finanzminister" id="50" weight="42" />
-      <edge source="10 flüchtlingspolitik flüchtlingsfrage bundesinnenminister zuwanderung" target="15 israelisch terrororganisation netanjahu gaza" id="51" weight="36" />
-      <edge source="10 flüchtlingspolitik flüchtlingsfrage bundesinnenminister zuwanderung" target="16 wohnungsbau wohnung wohnungsmarkt sozialwohnung" id="52" weight="23" />
-      <edge source="10 flüchtlingspolitik flüchtlingsfrage bundesinnenminister zuwanderung" target="17 bundesfinanzminister bundesregierung schuldenbremse klimaschutz" id="53" weight="31" />
-      <edge source="10 flüchtlingspolitik flüchtlingsfrage bundesinnenminister zuwanderung" target="18 fußballprofi weltmeister fußball fußballer" id="54" weight="12" />
-      <edge source="10 flüchtlingspolitik flüchtlingsfrage bundesinnenminister zuwanderung" target="19 deutschtürke türkisch flüchtlingsabkommen auswärtig" id="55" weight="36" />
-      <edge source="10 flüchtlingspolitik flüchtlingsfrage bundesinnenminister zuwanderung" target="2 mütterrente rentenpaket einkommen arbeitslosigkeit" id="56" weight="64" />
-      <edge source="10 flüchtlingspolitik flüchtlingsfrage bundesinnenminister zuwanderung" target="20 brexit außenhandelsministerium europawahl premierministerin" id="57" weight="32" />
-      <edge source="10 flüchtlingspolitik flüchtlingsfrage bundesinnenminister zuwanderung" target="21 klimaschutz neuwahl innenpolitisch euroskeptisch" id="58" weight="15" />
-      <edge source="10 flüchtlingspolitik flüchtlingsfrage bundesinnenminister zuwanderung" target="22 zuwanderung einbürgern überfremdung bundesbankvorstand" id="59" weight="20" />
-      <edge source="10 flüchtlingspolitik flüchtlingsfrage bundesinnenminister zuwanderung" target="23 themenwoche einzelgespräche kommentieren gespräch" id="60" weight="21" />
-      <edge source="10 flüchtlingspolitik flüchtlingsfrage bundesinnenminister zuwanderung" target="24 bundespolitisch bundestagswahl sicherheitspolitisch bundestagswahlkampf" id="61" weight="11" />
-      <edge source="10 flüchtlingspolitik flüchtlingsfrage bundesinnenminister zuwanderung" target="3 impfpflicht inzidenz impfstoff covid" id="62" weight="74" />
-      <edge source="10 flüchtlingspolitik flüchtlingsfrage bundesinnenminister zuwanderung" target="4 bundespolitisch bundesregierung politisch landtagswahl" id="63" weight="70" />
-      <edge source="10 flüchtlingspolitik flüchtlingsfrage bundesinnenminister zuwanderung" target="5 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="64" weight="102" />
-      <edge source="10 flüchtlingspolitik flüchtlingsfrage bundesinnenminister zuwanderung" target="6 erzählen fordern jugendliche missbrauchen" id="65" weight="16" />
-      <edge source="10 flüchtlingspolitik flüchtlingsfrage bundesinnenminister zuwanderung" target="7 demenzkrank demenz ärztlich erkrankung" id="66" weight="16" />
-      <edge source="10 flüchtlingspolitik flüchtlingsfrage bundesinnenminister zuwanderung" target="8 bundestagswahl landtagswahl volkspartei regierung" id="67" weight="79" />
-      <edge source="10 flüchtlingspolitik flüchtlingsfrage bundesinnenminister zuwanderung" target="9 energiekrise energiepreis energiewende klimaschutz" id="68" weight="56" />
-      <edge source="11 auswärtig politikberater außenpolitisch vizepräsident" target="12 islamist terrorismus islamistisch islamismus" id="69" weight="35" />
-      <edge source="11 auswärtig politikberater außenpolitisch vizepräsident" target="13 lebensmittel kochen diät ernährung" id="70" weight="10" />
-      <edge source="11 auswärtig politikberater außenpolitisch vizepräsident" target="14 bundesfinanzminister währungsfonds griechisch finanzminister" id="71" weight="28" />
-      <edge source="11 auswärtig politikberater außenpolitisch vizepräsident" target="15 israelisch terrororganisation netanjahu gaza" id="72" weight="51" />
-      <edge source="11 auswärtig politikberater außenpolitisch vizepräsident" target="16 wohnungsbau wohnung wohnungsmarkt sozialwohnung" id="73" weight="18" />
-      <edge source="11 auswärtig politikberater außenpolitisch vizepräsident" target="17 bundesfinanzminister bundesregierung schuldenbremse klimaschutz" id="74" weight="28" />
-      <edge source="11 auswärtig politikberater außenpolitisch vizepräsident" target="18 fußballprofi weltmeister fußball fußballer" id="75" weight="9" />
-      <edge source="11 auswärtig politikberater außenpolitisch vizepräsident" target="19 deutschtürke türkisch flüchtlingsabkommen auswärtig" id="76" weight="28" />
-      <edge source="11 auswärtig politikberater außenpolitisch vizepräsident" target="2 mütterrente rentenpaket einkommen arbeitslosigkeit" id="77" weight="47" />
-      <edge source="11 auswärtig politikberater außenpolitisch vizepräsident" target="20 brexit außenhandelsministerium europawahl premierministerin" id="78" weight="32" />
-      <edge source="11 auswärtig politikberater außenpolitisch vizepräsident" target="21 klimaschutz neuwahl innenpolitisch euroskeptisch" id="79" weight="15" />
-      <edge source="11 auswärtig politikberater außenpolitisch vizepräsident" target="22 zuwanderung einbürgern überfremdung bundesbankvorstand" id="80" weight="9" />
-      <edge source="11 auswärtig politikberater außenpolitisch vizepräsident" target="23 themenwoche einzelgespräche kommentieren gespräch" id="81" weight="18" />
-      <edge source="11 auswärtig politikberater außenpolitisch vizepräsident" target="24 bundespolitisch bundestagswahl sicherheitspolitisch bundestagswahlkampf" id="82" weight="13" />
-      <edge source="11 auswärtig politikberater außenpolitisch vizepräsident" target="3 impfpflicht inzidenz impfstoff covid" id="83" weight="67" />
-      <edge source="11 auswärtig politikberater außenpolitisch vizepräsident" target="4 bundespolitisch bundesregierung politisch landtagswahl" id="84" weight="70" />
-      <edge source="11 auswärtig politikberater außenpolitisch vizepräsident" target="5 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="85" weight="78" />
-      <edge source="11 auswärtig politikberater außenpolitisch vizepräsident" target="6 erzählen fordern jugendliche missbrauchen" id="86" weight="13" />
-      <edge source="11 auswärtig politikberater außenpolitisch vizepräsident" target="7 demenzkrank demenz ärztlich erkrankung" id="87" weight="14" />
-      <edge source="11 auswärtig politikberater außenpolitisch vizepräsident" target="8 bundestagswahl landtagswahl volkspartei regierung" id="88" weight="57" />
-      <edge source="11 auswärtig politikberater außenpolitisch vizepräsident" target="9 energiekrise energiepreis energiewende klimaschutz" id="89" weight="47" />
-      <edge source="12 islamist terrorismus islamistisch islamismus" target="13 lebensmittel kochen diät ernährung" id="90" weight="5" />
-      <edge source="12 islamist terrorismus islamistisch islamismus" target="14 bundesfinanzminister währungsfonds griechisch finanzminister" id="91" weight="14" />
-      <edge source="12 islamist terrorismus islamistisch islamismus" target="15 israelisch terrororganisation netanjahu gaza" id="92" weight="23" />
-      <edge source="12 islamist terrorismus islamistisch islamismus" target="16 wohnungsbau wohnung wohnungsmarkt sozialwohnung" id="93" weight="8" />
-      <edge source="12 islamist terrorismus islamistisch islamismus" target="17 bundesfinanzminister bundesregierung schuldenbremse klimaschutz" id="94" weight="7" />
-      <edge source="12 islamist terrorismus islamistisch islamismus" target="18 fußballprofi weltmeister fußball fußballer" id="95" weight="11" />
-      <edge source="12 islamist terrorismus islamistisch islamismus" target="19 deutschtürke türkisch flüchtlingsabkommen auswärtig" id="96" weight="29" />
-      <edge source="12 islamist terrorismus islamistisch islamismus" target="2 mütterrente rentenpaket einkommen arbeitslosigkeit" id="97" weight="33" />
-      <edge source="12 islamist terrorismus islamistisch islamismus" target="20 brexit außenhandelsministerium europawahl premierministerin" id="98" weight="17" />
-      <edge source="12 islamist terrorismus islamistisch islamismus" target="21 klimaschutz neuwahl innenpolitisch euroskeptisch" id="99" weight="7" />
-      <edge source="12 islamist terrorismus islamistisch islamismus" target="22 zuwanderung einbürgern überfremdung bundesbankvorstand" id="100" weight="10" />
-      <edge source="12 islamist terrorismus islamistisch islamismus" target="23 themenwoche einzelgespräche kommentieren gespräch" id="101" weight="6" />
-      <edge source="12 islamist terrorismus islamistisch islamismus" target="24 bundespolitisch bundestagswahl sicherheitspolitisch bundestagswahlkampf" id="102" weight="2" />
-      <edge source="12 islamist terrorismus islamistisch islamismus" target="3 impfpflicht inzidenz impfstoff covid" id="103" weight="35" />
-      <edge source="12 islamist terrorismus islamistisch islamismus" target="4 bundespolitisch bundesregierung politisch landtagswahl" id="104" weight="37" />
-      <edge source="12 islamist terrorismus islamistisch islamismus" target="5 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="105" weight="42" />
-      <edge source="12 islamist terrorismus islamistisch islamismus" target="6 erzählen fordern jugendliche missbrauchen" id="106" weight="14" />
-      <edge source="12 islamist terrorismus islamistisch islamismus" target="7 demenzkrank demenz ärztlich erkrankung" id="107" weight="12" />
-      <edge source="12 islamist terrorismus islamistisch islamismus" target="8 bundestagswahl landtagswahl volkspartei regierung" id="108" weight="43" />
-      <edge source="12 islamist terrorismus islamistisch islamismus" target="9 energiekrise energiepreis energiewende klimaschutz" id="109" weight="19" />
-      <edge source="13 lebensmittel kochen diät ernährung" target="14 bundesfinanzminister währungsfonds griechisch finanzminister" id="110" weight="5" />
-      <edge source="13 lebensmittel kochen diät ernährung" target="15 israelisch terrororganisation netanjahu gaza" id="111" weight="6" />
-      <edge source="13 lebensmittel kochen diät ernährung" target="16 wohnungsbau wohnung wohnungsmarkt sozialwohnung" id="112" weight="12" />
-      <edge source="13 lebensmittel kochen diät ernährung" target="17 bundesfinanzminister bundesregierung schuldenbremse klimaschutz" id="113" weight="7" />
-      <edge source="13 lebensmittel kochen diät ernährung" target="18 fußballprofi weltmeister fußball fußballer" id="114" weight="2" />
-      <edge source="13 lebensmittel kochen diät ernährung" target="2 mütterrente rentenpaket einkommen arbeitslosigkeit" id="115" weight="24" />
-      <edge source="13 lebensmittel kochen diät ernährung" target="20 brexit außenhandelsministerium europawahl premierministerin" id="116" weight="4" />
-      <edge source="13 lebensmittel kochen diät ernährung" target="21 klimaschutz neuwahl innenpolitisch euroskeptisch" id="117" weight="2" />
-      <edge source="13 lebensmittel kochen diät ernährung" target="23 themenwoche einzelgespräche kommentieren gespräch" id="118" weight="3" />
-      <edge source="13 lebensmittel kochen diät ernährung" target="24 bundespolitisch bundestagswahl sicherheitspolitisch bundestagswahlkampf" id="119" weight="4" />
-      <edge source="13 lebensmittel kochen diät ernährung" target="3 impfpflicht inzidenz impfstoff covid" id="120" weight="21" />
-      <edge source="13 lebensmittel kochen diät ernährung" target="4 bundespolitisch bundesregierung politisch landtagswahl" id="121" weight="16" />
-      <edge source="13 lebensmittel kochen diät ernährung" target="5 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="122" weight="12" />
-      <edge source="13 lebensmittel kochen diät ernährung" target="6 erzählen fordern jugendliche missbrauchen" id="123" weight="13" />
-      <edge source="13 lebensmittel kochen diät ernährung" target="7 demenzkrank demenz ärztlich erkrankung" id="124" weight="15" />
-      <edge source="13 lebensmittel kochen diät ernährung" target="8 bundestagswahl landtagswahl volkspartei regierung" id="125" weight="16" />
-      <edge source="13 lebensmittel kochen diät ernährung" target="9 energiekrise energiepreis energiewende klimaschutz" id="126" weight="19" />
-      <edge source="14 bundesfinanzminister währungsfonds griechisch finanzminister" target="15 israelisch terrororganisation netanjahu gaza" id="127" weight="14" />
-      <edge source="14 bundesfinanzminister währungsfonds griechisch finanzminister" target="16 wohnungsbau wohnung wohnungsmarkt sozialwohnung" id="128" weight="12" />
-      <edge source="14 bundesfinanzminister währungsfonds griechisch finanzminister" target="17 bundesfinanzminister bundesregierung schuldenbremse klimaschutz" id="129" weight="12" />
-      <edge source="14 bundesfinanzminister währungsfonds griechisch finanzminister" target="19 deutschtürke türkisch flüchtlingsabkommen auswärtig" id="130" weight="15" />
-      <edge source="14 bundesfinanzminister währungsfonds griechisch finanzminister" target="2 mütterrente rentenpaket einkommen arbeitslosigkeit" id="131" weight="46" />
-      <edge source="14 bundesfinanzminister währungsfonds griechisch finanzminister" target="20 brexit außenhandelsministerium europawahl premierministerin" id="132" weight="24" />
-      <edge source="14 bundesfinanzminister währungsfonds griechisch finanzminister" target="21 klimaschutz neuwahl innenpolitisch euroskeptisch" id="133" weight="6" />
-      <edge source="14 bundesfinanzminister währungsfonds griechisch finanzminister" target="22 zuwanderung einbürgern überfremdung bundesbankvorstand" id="134" weight="7" />
-      <edge source="14 bundesfinanzminister währungsfonds griechisch finanzminister" target="23 themenwoche einzelgespräche kommentieren gespräch" id="135" weight="9" />
-      <edge source="14 bundesfinanzminister währungsfonds griechisch finanzminister" target="24 bundespolitisch bundestagswahl sicherheitspolitisch bundestagswahlkampf" id="136" weight="2" />
-      <edge source="14 bundesfinanzminister währungsfonds griechisch finanzminister" target="3 impfpflicht inzidenz impfstoff covid" id="137" weight="20" />
-      <edge source="14 bundesfinanzminister währungsfonds griechisch finanzminister" target="4 bundespolitisch bundesregierung politisch landtagswahl" id="138" weight="22" />
-      <edge source="14 bundesfinanzminister währungsfonds griechisch finanzminister" target="5 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="139" weight="41" />
-      <edge source="14 bundesfinanzminister währungsfonds griechisch finanzminister" target="6 erzählen fordern jugendliche missbrauchen" id="140" weight="8" />
-      <edge source="14 bundesfinanzminister währungsfonds griechisch finanzminister" target="7 demenzkrank demenz ärztlich erkrankung" id="141" weight="12" />
-      <edge source="14 bundesfinanzminister währungsfonds griechisch finanzminister" target="8 bundestagswahl landtagswahl volkspartei regierung" id="142" weight="29" />
-      <edge source="14 bundesfinanzminister währungsfonds griechisch finanzminister" target="9 energiekrise energiepreis energiewende klimaschutz" id="143" weight="21" />
-      <edge source="15 israelisch terrororganisation netanjahu gaza" target="16 wohnungsbau wohnung wohnungsmarkt sozialwohnung" id="144" weight="13" />
-      <edge source="15 israelisch terrororganisation netanjahu gaza" target="17 bundesfinanzminister bundesregierung schuldenbremse klimaschutz" id="145" weight="13" />
-      <edge source="15 israelisch terrororganisation netanjahu gaza" target="18 fußballprofi weltmeister fußball fußballer" id="146" weight="5" />
-      <edge source="15 israelisch terrororganisation netanjahu gaza" target="19 deutschtürke türkisch flüchtlingsabkommen auswärtig" id="147" weight="19" />
-      <edge source="15 israelisch terrororganisation netanjahu gaza" target="2 mütterrente rentenpaket einkommen arbeitslosigkeit" id="148" weight="25" />
-      <edge source="15 israelisch terrororganisation netanjahu gaza" target="20 brexit außenhandelsministerium europawahl premierministerin" id="149" weight="10" />
-      <edge source="15 israelisch terrororganisation netanjahu gaza" target="21 klimaschutz neuwahl innenpolitisch euroskeptisch" id="150" weight="11" />
-      <edge source="15 israelisch terrororganisation netanjahu gaza" target="22 zuwanderung einbürgern überfremdung bundesbankvorstand" id="151" weight="9" />
-      <edge source="15 israelisch terrororganisation netanjahu gaza" target="23 themenwoche einzelgespräche kommentieren gespräch" id="152" weight="11" />
-      <edge source="15 israelisch terrororganisation netanjahu gaza" target="24 bundespolitisch bundestagswahl sicherheitspolitisch bundestagswahlkampf" id="153" weight="13" />
-      <edge source="15 israelisch terrororganisation netanjahu gaza" target="3 impfpflicht inzidenz impfstoff covid" id="154" weight="34" />
-      <edge source="15 israelisch terrororganisation netanjahu gaza" target="4 bundespolitisch bundesregierung politisch landtagswahl" id="155" weight="59" />
-      <edge source="15 israelisch terrororganisation netanjahu gaza" target="5 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="156" weight="37" />
-      <edge source="15 israelisch terrororganisation netanjahu gaza" target="6 erzählen fordern jugendliche missbrauchen" id="157" weight="5" />
-      <edge source="15 israelisch terrororganisation netanjahu gaza" target="7 demenzkrank demenz ärztlich erkrankung" id="158" weight="10" />
-      <edge source="15 israelisch terrororganisation netanjahu gaza" target="8 bundestagswahl landtagswahl volkspartei regierung" id="159" weight="36" />
-      <edge source="15 israelisch terrororganisation netanjahu gaza" target="9 energiekrise energiepreis energiewende klimaschutz" id="160" weight="25" />
-      <edge source="16 wohnungsbau wohnung wohnungsmarkt sozialwohnung" target="17 bundesfinanzminister bundesregierung schuldenbremse klimaschutz" id="161" weight="16" />
-      <edge source="16 wohnungsbau wohnung wohnungsmarkt sozialwohnung" target="18 fußballprofi weltmeister fußball fußballer" id="162" weight="9" />
-      <edge source="16 wohnungsbau wohnung wohnungsmarkt sozialwohnung" target="19 deutschtürke türkisch flüchtlingsabkommen auswärtig" id="163" weight="8" />
-      <edge source="16 wohnungsbau wohnung wohnungsmarkt sozialwohnung" target="2 mütterrente rentenpaket einkommen arbeitslosigkeit" id="164" weight="41" />
-      <edge source="16 wohnungsbau wohnung wohnungsmarkt sozialwohnung" target="20 brexit außenhandelsministerium europawahl premierministerin" id="165" weight="11" />
-      <edge source="16 wohnungsbau wohnung wohnungsmarkt sozialwohnung" target="21 klimaschutz neuwahl innenpolitisch euroskeptisch" id="166" weight="7" />
-      <edge source="16 wohnungsbau wohnung wohnungsmarkt sozialwohnung" target="22 zuwanderung einbürgern überfremdung bundesbankvorstand" id="167" weight="4" />
-      <edge source="16 wohnungsbau wohnung wohnungsmarkt sozialwohnung" target="23 themenwoche einzelgespräche kommentieren gespräch" id="168" weight="11" />
-      <edge source="16 wohnungsbau wohnung wohnungsmarkt sozialwohnung" target="24 bundespolitisch bundestagswahl sicherheitspolitisch bundestagswahlkampf" id="169" weight="4" />
-      <edge source="16 wohnungsbau wohnung wohnungsmarkt sozialwohnung" target="3 impfpflicht inzidenz impfstoff covid" id="170" weight="39" />
-      <edge source="16 wohnungsbau wohnung wohnungsmarkt sozialwohnung" target="4 bundespolitisch bundesregierung politisch landtagswahl" id="171" weight="28" />
-      <edge source="16 wohnungsbau wohnung wohnungsmarkt sozialwohnung" target="5 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="172" weight="37" />
-      <edge source="16 wohnungsbau wohnung wohnungsmarkt sozialwohnung" target="6 erzählen fordern jugendliche missbrauchen" id="173" weight="7" />
-      <edge source="16 wohnungsbau wohnung wohnungsmarkt sozialwohnung" target="7 demenzkrank demenz ärztlich erkrankung" id="174" weight="10" />
-      <edge source="16 wohnungsbau wohnung wohnungsmarkt sozialwohnung" target="8 bundestagswahl landtagswahl volkspartei regierung" id="175" weight="27" />
-      <edge source="16 wohnungsbau wohnung wohnungsmarkt sozialwohnung" target="9 energiekrise energiepreis energiewende klimaschutz" id="176" weight="56" />
-      <edge source="17 bundesfinanzminister bundesregierung schuldenbremse klimaschutz" target="18 fußballprofi weltmeister fußball fußballer" id="177" weight="2" />
-      <edge source="17 bundesfinanzminister bundesregierung schuldenbremse klimaschutz" target="19 deutschtürke türkisch flüchtlingsabkommen auswärtig" id="178" weight="8" />
-      <edge source="17 bundesfinanzminister bundesregierung schuldenbremse klimaschutz" target="2 mütterrente rentenpaket einkommen arbeitslosigkeit" id="179" weight="42" />
-      <edge source="17 bundesfinanzminister bundesregierung schuldenbremse klimaschutz" target="20 brexit außenhandelsministerium europawahl premierministerin" id="180" weight="12" />
-      <edge source="17 bundesfinanzminister bundesregierung schuldenbremse klimaschutz" target="21 klimaschutz neuwahl innenpolitisch euroskeptisch" id="181" weight="16" />
-      <edge source="17 bundesfinanzminister bundesregierung schuldenbremse klimaschutz" target="22 zuwanderung einbürgern überfremdung bundesbankvorstand" id="182" weight="5" />
-      <edge source="17 bundesfinanzminister bundesregierung schuldenbremse klimaschutz" target="23 themenwoche einzelgespräche kommentieren gespräch" id="183" weight="13" />
-      <edge source="17 bundesfinanzminister bundesregierung schuldenbremse klimaschutz" target="24 bundespolitisch bundestagswahl sicherheitspolitisch bundestagswahlkampf" id="184" weight="10" />
-      <edge source="17 bundesfinanzminister bundesregierung schuldenbremse klimaschutz" target="3 impfpflicht inzidenz impfstoff covid" id="185" weight="42" />
-      <edge source="17 bundesfinanzminister bundesregierung schuldenbremse klimaschutz" target="4 bundespolitisch bundesregierung politisch landtagswahl" id="186" weight="45" />
-      <edge source="17 bundesfinanzminister bundesregierung schuldenbremse klimaschutz" target="5 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="187" weight="42" />
-      <edge source="17 bundesfinanzminister bundesregierung schuldenbremse klimaschutz" target="6 erzählen fordern jugendliche missbrauchen" id="188" weight="3" />
-      <edge source="17 bundesfinanzminister bundesregierung schuldenbremse klimaschutz" target="7 demenzkrank demenz ärztlich erkrankung" id="189" weight="8" />
-      <edge source="17 bundesfinanzminister bundesregierung schuldenbremse klimaschutz" target="8 bundestagswahl landtagswahl volkspartei regierung" id="190" weight="31" />
-      <edge source="17 bundesfinanzminister bundesregierung schuldenbremse klimaschutz" target="9 energiekrise energiepreis energiewende klimaschutz" id="191" weight="57" />
-      <edge source="18 fußballprofi weltmeister fußball fußballer" target="19 deutschtürke türkisch flüchtlingsabkommen auswärtig" id="192" weight="6" />
-      <edge source="18 fußballprofi weltmeister fußball fußballer" target="2 mütterrente rentenpaket einkommen arbeitslosigkeit" id="193" weight="13" />
-      <edge source="18 fußballprofi weltmeister fußball fußballer" target="20 brexit außenhandelsministerium europawahl premierministerin" id="194" weight="6" />
-      <edge source="18 fußballprofi weltmeister fußball fußballer" target="21 klimaschutz neuwahl innenpolitisch euroskeptisch" id="195" weight="3" />
-      <edge source="18 fußballprofi weltmeister fußball fußballer" target="23 themenwoche einzelgespräche kommentieren gespräch" id="196" weight="6" />
-      <edge source="18 fußballprofi weltmeister fußball fußballer" target="24 bundespolitisch bundestagswahl sicherheitspolitisch bundestagswahlkampf" id="197" weight="2" />
-      <edge source="18 fußballprofi weltmeister fußball fußballer" target="3 impfpflicht inzidenz impfstoff covid" id="198" weight="15" />
-      <edge source="18 fußballprofi weltmeister fußball fußballer" target="4 bundespolitisch bundesregierung politisch landtagswahl" id="199" weight="12" />
-      <edge source="18 fußballprofi weltmeister fußball fußballer" target="5 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="200" weight="8" />
-      <edge source="18 fußballprofi weltmeister fußball fußballer" target="6 erzählen fordern jugendliche missbrauchen" id="201" weight="8" />
-      <edge source="18 fußballprofi weltmeister fußball fußballer" target="7 demenzkrank demenz ärztlich erkrankung" id="202" weight="5" />
-      <edge source="18 fußballprofi weltmeister fußball fußballer" target="8 bundestagswahl landtagswahl volkspartei regierung" id="203" weight="20" />
-      <edge source="18 fußballprofi weltmeister fußball fußballer" target="9 energiekrise energiepreis energiewende klimaschutz" id="204" weight="8" />
-      <edge source="19 deutschtürke türkisch flüchtlingsabkommen auswärtig" target="2 mütterrente rentenpaket einkommen arbeitslosigkeit" id="205" weight="19" />
-      <edge source="19 deutschtürke türkisch flüchtlingsabkommen auswärtig" target="20 brexit außenhandelsministerium europawahl premierministerin" id="206" weight="21" />
-      <edge source="19 deutschtürke türkisch flüchtlingsabkommen auswärtig" target="21 klimaschutz neuwahl innenpolitisch euroskeptisch" id="207" weight="7" />
-      <edge source="19 deutschtürke türkisch flüchtlingsabkommen auswärtig" target="22 zuwanderung einbürgern überfremdung bundesbankvorstand" id="208" weight="4" />
-      <edge source="19 deutschtürke türkisch flüchtlingsabkommen auswärtig" target="23 themenwoche einzelgespräche kommentieren gespräch" id="209" weight="8" />
-      <edge source="19 deutschtürke türkisch flüchtlingsabkommen auswärtig" target="24 bundespolitisch bundestagswahl sicherheitspolitisch bundestagswahlkampf" id="210" weight="3" />
-      <edge source="19 deutschtürke türkisch flüchtlingsabkommen auswärtig" target="3 impfpflicht inzidenz impfstoff covid" id="211" weight="30" />
-      <edge source="19 deutschtürke türkisch flüchtlingsabkommen auswärtig" target="4 bundespolitisch bundesregierung politisch landtagswahl" id="212" weight="30" />
-      <edge source="19 deutschtürke türkisch flüchtlingsabkommen auswärtig" target="5 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="213" weight="32" />
-      <edge source="19 deutschtürke türkisch flüchtlingsabkommen auswärtig" target="6 erzählen fordern jugendliche missbrauchen" id="214" weight="4" />
-      <edge source="19 deutschtürke türkisch flüchtlingsabkommen auswärtig" target="7 demenzkrank demenz ärztlich erkrankung" id="215" weight="4" />
-      <edge source="19 deutschtürke türkisch flüchtlingsabkommen auswärtig" target="8 bundestagswahl landtagswahl volkspartei regierung" id="216" weight="22" />
-      <edge source="19 deutschtürke türkisch flüchtlingsabkommen auswärtig" target="9 energiekrise energiepreis energiewende klimaschutz" id="217" weight="18" />
-      <edge source="2 mütterrente rentenpaket einkommen arbeitslosigkeit" target="20 brexit außenhandelsministerium europawahl premierministerin" id="218" weight="24" />
-      <edge source="2 mütterrente rentenpaket einkommen arbeitslosigkeit" target="21 klimaschutz neuwahl innenpolitisch euroskeptisch" id="219" weight="22" />
-      <edge source="2 mütterrente rentenpaket einkommen arbeitslosigkeit" target="22 zuwanderung einbürgern überfremdung bundesbankvorstand" id="220" weight="16" />
-      <edge source="2 mütterrente rentenpaket einkommen arbeitslosigkeit" target="23 themenwoche einzelgespräche kommentieren gespräch" id="221" weight="22" />
-      <edge source="2 mütterrente rentenpaket einkommen arbeitslosigkeit" target="24 bundespolitisch bundestagswahl sicherheitspolitisch bundestagswahlkampf" id="222" weight="13" />
-      <edge source="2 mütterrente rentenpaket einkommen arbeitslosigkeit" target="3 impfpflicht inzidenz impfstoff covid" id="223" weight="75" />
-      <edge source="2 mütterrente rentenpaket einkommen arbeitslosigkeit" target="4 bundespolitisch bundesregierung politisch landtagswahl" id="224" weight="77" />
-      <edge source="2 mütterrente rentenpaket einkommen arbeitslosigkeit" target="5 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="225" weight="102" />
-      <edge source="2 mütterrente rentenpaket einkommen arbeitslosigkeit" target="6 erzählen fordern jugendliche missbrauchen" id="226" weight="32" />
-      <edge source="2 mütterrente rentenpaket einkommen arbeitslosigkeit" target="7 demenzkrank demenz ärztlich erkrankung" id="227" weight="34" />
-      <edge source="2 mütterrente rentenpaket einkommen arbeitslosigkeit" target="8 bundestagswahl landtagswahl volkspartei regierung" id="228" weight="75" />
-      <edge source="2 mütterrente rentenpaket einkommen arbeitslosigkeit" target="9 energiekrise energiepreis energiewende klimaschutz" id="229" weight="81" />
-      <edge source="20 brexit außenhandelsministerium europawahl premierministerin" target="21 klimaschutz neuwahl innenpolitisch euroskeptisch" id="230" weight="8" />
-      <edge source="20 brexit außenhandelsministerium europawahl premierministerin" target="22 zuwanderung einbürgern überfremdung bundesbankvorstand" id="231" weight="2" />
-      <edge source="20 brexit außenhandelsministerium europawahl premierministerin" target="23 themenwoche einzelgespräche kommentieren gespräch" id="232" weight="7" />
-      <edge source="20 brexit außenhandelsministerium europawahl premierministerin" target="24 bundespolitisch bundestagswahl sicherheitspolitisch bundestagswahlkampf" id="233" weight="2" />
-      <edge source="20 brexit außenhandelsministerium europawahl premierministerin" target="3 impfpflicht inzidenz impfstoff covid" id="234" weight="27" />
-      <edge source="20 brexit außenhandelsministerium europawahl premierministerin" target="4 bundespolitisch bundesregierung politisch landtagswahl" id="235" weight="27" />
-      <edge source="20 brexit außenhandelsministerium europawahl premierministerin" target="5 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="236" weight="31" />
-      <edge source="20 brexit außenhandelsministerium europawahl premierministerin" target="6 erzählen fordern jugendliche missbrauchen" id="237" weight="6" />
-      <edge source="20 brexit außenhandelsministerium europawahl premierministerin" target="7 demenzkrank demenz ärztlich erkrankung" id="238" weight="2" />
-      <edge source="20 brexit außenhandelsministerium europawahl premierministerin" target="8 bundestagswahl landtagswahl volkspartei regierung" id="239" weight="27" />
-      <edge source="20 brexit außenhandelsministerium europawahl premierministerin" target="9 energiekrise energiepreis energiewende klimaschutz" id="240" weight="19" />
-      <edge source="21 klimaschutz neuwahl innenpolitisch euroskeptisch" target="22 zuwanderung einbürgern überfremdung bundesbankvorstand" id="241" weight="4" />
-      <edge source="21 klimaschutz neuwahl innenpolitisch euroskeptisch" target="23 themenwoche einzelgespräche kommentieren gespräch" id="242" weight="5" />
-      <edge source="21 klimaschutz neuwahl innenpolitisch euroskeptisch" target="24 bundespolitisch bundestagswahl sicherheitspolitisch bundestagswahlkampf" id="243" weight="8" />
-      <edge source="21 klimaschutz neuwahl innenpolitisch euroskeptisch" target="3 impfpflicht inzidenz impfstoff covid" id="244" weight="16" />
-      <edge source="21 klimaschutz neuwahl innenpolitisch euroskeptisch" target="4 bundespolitisch bundesregierung politisch landtagswahl" id="245" weight="32" />
-      <edge source="21 klimaschutz neuwahl innenpolitisch euroskeptisch" target="5 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="246" weight="23" />
-      <edge source="21 klimaschutz neuwahl innenpolitisch euroskeptisch" target="7 demenzkrank demenz ärztlich erkrankung" id="247" weight="4" />
-      <edge source="21 klimaschutz neuwahl innenpolitisch euroskeptisch" target="8 bundestagswahl landtagswahl volkspartei regierung" id="248" weight="20" />
-      <edge source="21 klimaschutz neuwahl innenpolitisch euroskeptisch" target="9 energiekrise energiepreis energiewende klimaschutz" id="249" weight="21" />
-      <edge source="22 zuwanderung einbürgern überfremdung bundesbankvorstand" target="23 themenwoche einzelgespräche kommentieren gespräch" id="250" weight="4" />
-      <edge source="22 zuwanderung einbürgern überfremdung bundesbankvorstand" target="24 bundespolitisch bundestagswahl sicherheitspolitisch bundestagswahlkampf" id="251" weight="6" />
-      <edge source="22 zuwanderung einbürgern überfremdung bundesbankvorstand" target="3 impfpflicht inzidenz impfstoff covid" id="252" weight="12" />
-      <edge source="22 zuwanderung einbürgern überfremdung bundesbankvorstand" target="4 bundespolitisch bundesregierung politisch landtagswahl" id="253" weight="13" />
-      <edge source="22 zuwanderung einbürgern überfremdung bundesbankvorstand" target="5 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="254" weight="16" />
-      <edge source="22 zuwanderung einbürgern überfremdung bundesbankvorstand" target="6 erzählen fordern jugendliche missbrauchen" id="255" weight="4" />
-      <edge source="22 zuwanderung einbürgern überfremdung bundesbankvorstand" target="7 demenzkrank demenz ärztlich erkrankung" id="256" weight="5" />
-      <edge source="22 zuwanderung einbürgern überfremdung bundesbankvorstand" target="8 bundestagswahl landtagswahl volkspartei regierung" id="257" weight="13" />
-      <edge source="22 zuwanderung einbürgern überfremdung bundesbankvorstand" target="9 energiekrise energiepreis energiewende klimaschutz" id="258" weight="11" />
-      <edge source="23 themenwoche einzelgespräche kommentieren gespräch" target="24 bundespolitisch bundestagswahl sicherheitspolitisch bundestagswahlkampf" id="259" weight="4" />
-      <edge source="23 themenwoche einzelgespräche kommentieren gespräch" target="3 impfpflicht inzidenz impfstoff covid" id="260" weight="31" />
-      <edge source="23 themenwoche einzelgespräche kommentieren gespräch" target="4 bundespolitisch bundesregierung politisch landtagswahl" id="261" weight="25" />
-      <edge source="23 themenwoche einzelgespräche kommentieren gespräch" target="5 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="262" weight="27" />
-      <edge source="23 themenwoche einzelgespräche kommentieren gespräch" target="6 erzählen fordern jugendliche missbrauchen" id="263" weight="10" />
-      <edge source="23 themenwoche einzelgespräche kommentieren gespräch" target="7 demenzkrank demenz ärztlich erkrankung" id="264" weight="7" />
-      <edge source="23 themenwoche einzelgespräche kommentieren gespräch" target="8 bundestagswahl landtagswahl volkspartei regierung" id="265" weight="24" />
-      <edge source="23 themenwoche einzelgespräche kommentieren gespräch" target="9 energiekrise energiepreis energiewende klimaschutz" id="266" weight="19" />
-      <edge source="24 bundespolitisch bundestagswahl sicherheitspolitisch bundestagswahlkampf" target="3 impfpflicht inzidenz impfstoff covid" id="267" weight="18" />
-      <edge source="24 bundespolitisch bundestagswahl sicherheitspolitisch bundestagswahlkampf" target="4 bundespolitisch bundesregierung politisch landtagswahl" id="268" weight="34" />
-      <edge source="24 bundespolitisch bundestagswahl sicherheitspolitisch bundestagswahlkampf" target="5 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="269" weight="20" />
-      <edge source="24 bundespolitisch bundestagswahl sicherheitspolitisch bundestagswahlkampf" target="6 erzählen fordern jugendliche missbrauchen" id="270" weight="3" />
-      <edge source="24 bundespolitisch bundestagswahl sicherheitspolitisch bundestagswahlkampf" target="7 demenzkrank demenz ärztlich erkrankung" id="271" weight="4" />
-      <edge source="24 bundespolitisch bundestagswahl sicherheitspolitisch bundestagswahlkampf" target="8 bundestagswahl landtagswahl volkspartei regierung" id="272" weight="14" />
-      <edge source="24 bundespolitisch bundestagswahl sicherheitspolitisch bundestagswahlkampf" target="9 energiekrise energiepreis energiewende klimaschutz" id="273" weight="20" />
-      <edge source="3 impfpflicht inzidenz impfstoff covid" target="4 bundespolitisch bundesregierung politisch landtagswahl" id="274" weight="96" />
-      <edge source="3 impfpflicht inzidenz impfstoff covid" target="5 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="275" weight="103" />
-      <edge source="3 impfpflicht inzidenz impfstoff covid" target="6 erzählen fordern jugendliche missbrauchen" id="276" weight="32" />
-      <edge source="3 impfpflicht inzidenz impfstoff covid" target="7 demenzkrank demenz ärztlich erkrankung" id="277" weight="32" />
-      <edge source="3 impfpflicht inzidenz impfstoff covid" target="8 bundestagswahl landtagswahl volkspartei regierung" id="278" weight="67" />
-      <edge source="3 impfpflicht inzidenz impfstoff covid" target="9 energiekrise energiepreis energiewende klimaschutz" id="279" weight="93" />
-      <edge source="4 bundespolitisch bundesregierung politisch landtagswahl" target="5 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="280" weight="98" />
-      <edge source="4 bundespolitisch bundesregierung politisch landtagswahl" target="6 erzählen fordern jugendliche missbrauchen" id="281" weight="18" />
-      <edge source="4 bundespolitisch bundesregierung politisch landtagswahl" target="7 demenzkrank demenz ärztlich erkrankung" id="282" weight="14" />
-      <edge source="4 bundespolitisch bundesregierung politisch landtagswahl" target="8 bundestagswahl landtagswahl volkspartei regierung" id="283" weight="96" />
-      <edge source="4 bundespolitisch bundesregierung politisch landtagswahl" target="9 energiekrise energiepreis energiewende klimaschutz" id="284" weight="70" />
-      <edge source="5 bundestagswahl sozialdemokrat landtagswahl volkspartei" target="6 erzählen fordern jugendliche missbrauchen" id="285" weight="19" />
-      <edge source="5 bundestagswahl sozialdemokrat landtagswahl volkspartei" target="7 demenzkrank demenz ärztlich erkrankung" id="286" weight="18" />
-      <edge source="5 bundestagswahl sozialdemokrat landtagswahl volkspartei" target="8 bundestagswahl landtagswahl volkspartei regierung" id="287" weight="99" />
-      <edge source="5 bundestagswahl sozialdemokrat landtagswahl volkspartei" target="9 energiekrise energiepreis energiewende klimaschutz" id="288" weight="81" />
-      <edge source="6 erzählen fordern jugendliche missbrauchen" target="7 demenzkrank demenz ärztlich erkrankung" id="289" weight="25" />
-      <edge source="6 erzählen fordern jugendliche missbrauchen" target="8 bundestagswahl landtagswahl volkspartei regierung" id="290" weight="21" />
-      <edge source="6 erzählen fordern jugendliche missbrauchen" target="9 energiekrise energiepreis energiewende klimaschutz" id="291" weight="15" />
-      <edge source="7 demenzkrank demenz ärztlich erkrankung" target="8 bundestagswahl landtagswahl volkspartei regierung" id="292" weight="16" />
-      <edge source="7 demenzkrank demenz ärztlich erkrankung" target="9 energiekrise energiepreis energiewende klimaschutz" id="293" weight="16" />
-      <edge source="8 bundestagswahl landtagswahl volkspartei regierung" target="9 energiekrise energiepreis energiewende klimaschutz" id="294" weight="58" />
+      <edge source="0 ukrainisch russisch putin auswärtig" target="1 flüchtlingspolitik flüchtling bundesinnenminister kanzlerin" id="0" weight="145" />
+      <edge source="0 ukrainisch russisch putin auswärtig" target="10 israelisch terrororganisation netanjahu gaza" id="1" weight="79" />
+      <edge source="0 ukrainisch russisch putin auswärtig" target="11 lebensmittel kochen diät ernährung" id="2" weight="25" />
+      <edge source="0 ukrainisch russisch putin auswärtig" target="12 landtagswahl volkspartei zusammenhalt regierungsbildung" id="3" weight="62" />
+      <edge source="0 ukrainisch russisch putin auswärtig" target="13 bundestagswahl bundespräsident bundesversammlung landtagswahl" id="4" weight="69" />
+      <edge source="0 ukrainisch russisch putin auswärtig" target="14 wohnungsbau mietwohnung wohnung wohnungsmarkt" id="5" weight="49" />
+      <edge source="0 ukrainisch russisch putin auswärtig" target="15 vermögen betrüger millionär verdienen" id="6" weight="5" />
+      <edge source="0 ukrainisch russisch putin auswärtig" target="16 bundesfinanzminister schuldenbremse bundeslandwirtschaftsminister bundesregierung" id="7" weight="48" />
+      <edge source="0 ukrainisch russisch putin auswärtig" target="17 koalitionsvertrag sozialdemokrat bundeshaushalt bundesfinanzminister" id="8" weight="47" />
+      <edge source="0 ukrainisch russisch putin auswärtig" target="18 deutschtürke türkisch flüchtlingsabkommen auswärtig" id="9" weight="48" />
+      <edge source="0 ukrainisch russisch putin auswärtig" target="19 fußballprofi fußballtrainer weltmeister fußball" id="10" weight="15" />
+      <edge source="0 ukrainisch russisch putin auswärtig" target="2 impfpflicht inzidenz impfstoff covid" id="11" weight="164" />
+      <edge source="0 ukrainisch russisch putin auswärtig" target="20 brexit außenhandelsministerium europawahl premierministerin" id="12" weight="47" />
+      <edge source="0 ukrainisch russisch putin auswärtig" target="21 bundesfinanzminister griechisch finanzminister europapolitisch" id="13" weight="26" />
+      <edge source="0 ukrainisch russisch putin auswärtig" target="22 katholisch katholik missbrauchen erzbistum" id="14" weight="9" />
+      <edge source="0 ukrainisch russisch putin auswärtig" target="23 bundesarbeitsministerin arbeitslose arbeitslosigkeit arbeitslos" id="15" weight="22" />
+      <edge source="0 ukrainisch russisch putin auswärtig" target="24 klimaschutz neuwahl innenpolitisch euroskeptisch" id="16" weight="35" />
+      <edge source="0 ukrainisch russisch putin auswärtig" target="25 bundestagspräsidentin sicherheitspolitisch bundestagswahl bundestagswahlkampf" id="17" weight="32" />
+      <edge source="0 ukrainisch russisch putin auswärtig" target="26 griechenwahl griechenland milliardenrettungspaket grieche" id="18" weight="20" />
+      <edge source="0 ukrainisch russisch putin auswärtig" target="3 vorsitzender hofreiter klimaaktivistin kiesewetter" id="19" weight="172" />
+      <edge source="0 ukrainisch russisch putin auswärtig" target="4 bundespolitisch bundesregierung vorsitzender redaktionsnetzwerk" id="20" weight="185" />
+      <edge source="0 ukrainisch russisch putin auswärtig" target="5 mütterrente rentenversicherung rentenpaket rentenkürzung" id="21" weight="77" />
+      <edge source="0 ukrainisch russisch putin auswärtig" target="6 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="22" weight="130" />
+      <edge source="0 ukrainisch russisch putin auswärtig" target="7 demenzkrank demenz ärztlich erkrankung" id="23" weight="24" />
+      <edge source="0 ukrainisch russisch putin auswärtig" target="8 energiekrise energiepreis energiewende klimaschutz" id="24" weight="98" />
+      <edge source="0 ukrainisch russisch putin auswärtig" target="9 auswärtig außenpolitisch politikberater vizepräsident" id="25" weight="116" />
+      <edge source="1 flüchtlingspolitik flüchtling bundesinnenminister kanzlerin" target="10 israelisch terrororganisation netanjahu gaza" id="26" weight="56" />
+      <edge source="1 flüchtlingspolitik flüchtling bundesinnenminister kanzlerin" target="11 lebensmittel kochen diät ernährung" id="27" weight="11" />
+      <edge source="1 flüchtlingspolitik flüchtling bundesinnenminister kanzlerin" target="12 landtagswahl volkspartei zusammenhalt regierungsbildung" id="28" weight="67" />
+      <edge source="1 flüchtlingspolitik flüchtling bundesinnenminister kanzlerin" target="13 bundestagswahl bundespräsident bundesversammlung landtagswahl" id="29" weight="64" />
+      <edge source="1 flüchtlingspolitik flüchtling bundesinnenminister kanzlerin" target="14 wohnungsbau mietwohnung wohnung wohnungsmarkt" id="30" weight="30" />
+      <edge source="1 flüchtlingspolitik flüchtling bundesinnenminister kanzlerin" target="15 vermögen betrüger millionär verdienen" id="31" weight="4" />
+      <edge source="1 flüchtlingspolitik flüchtling bundesinnenminister kanzlerin" target="16 bundesfinanzminister schuldenbremse bundeslandwirtschaftsminister bundesregierung" id="32" weight="38" />
+      <edge source="1 flüchtlingspolitik flüchtling bundesinnenminister kanzlerin" target="17 koalitionsvertrag sozialdemokrat bundeshaushalt bundesfinanzminister" id="33" weight="34" />
+      <edge source="1 flüchtlingspolitik flüchtling bundesinnenminister kanzlerin" target="18 deutschtürke türkisch flüchtlingsabkommen auswärtig" id="34" weight="53" />
+      <edge source="1 flüchtlingspolitik flüchtling bundesinnenminister kanzlerin" target="19 fußballprofi fußballtrainer weltmeister fußball" id="35" weight="15" />
+      <edge source="1 flüchtlingspolitik flüchtling bundesinnenminister kanzlerin" target="2 impfpflicht inzidenz impfstoff covid" id="36" weight="114" />
+      <edge source="1 flüchtlingspolitik flüchtling bundesinnenminister kanzlerin" target="20 brexit außenhandelsministerium europawahl premierministerin" id="37" weight="45" />
+      <edge source="1 flüchtlingspolitik flüchtling bundesinnenminister kanzlerin" target="21 bundesfinanzminister griechisch finanzminister europapolitisch" id="38" weight="33" />
+      <edge source="1 flüchtlingspolitik flüchtling bundesinnenminister kanzlerin" target="22 katholisch katholik missbrauchen erzbistum" id="39" weight="10" />
+      <edge source="1 flüchtlingspolitik flüchtling bundesinnenminister kanzlerin" target="23 bundesarbeitsministerin arbeitslose arbeitslosigkeit arbeitslos" id="40" weight="25" />
+      <edge source="1 flüchtlingspolitik flüchtling bundesinnenminister kanzlerin" target="24 klimaschutz neuwahl innenpolitisch euroskeptisch" id="41" weight="18" />
+      <edge source="1 flüchtlingspolitik flüchtling bundesinnenminister kanzlerin" target="25 bundestagspräsidentin sicherheitspolitisch bundestagswahl bundestagswahlkampf" id="42" weight="15" />
+      <edge source="1 flüchtlingspolitik flüchtling bundesinnenminister kanzlerin" target="26 griechenwahl griechenland milliardenrettungspaket grieche" id="43" weight="20" />
+      <edge source="1 flüchtlingspolitik flüchtling bundesinnenminister kanzlerin" target="3 vorsitzender hofreiter klimaaktivistin kiesewetter" id="44" weight="102" />
+      <edge source="1 flüchtlingspolitik flüchtling bundesinnenminister kanzlerin" target="4 bundespolitisch bundesregierung vorsitzender redaktionsnetzwerk" id="45" weight="107" />
+      <edge source="1 flüchtlingspolitik flüchtling bundesinnenminister kanzlerin" target="5 mütterrente rentenversicherung rentenpaket rentenkürzung" id="46" weight="75" />
+      <edge source="1 flüchtlingspolitik flüchtling bundesinnenminister kanzlerin" target="6 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="47" weight="133" />
+      <edge source="1 flüchtlingspolitik flüchtling bundesinnenminister kanzlerin" target="7 demenzkrank demenz ärztlich erkrankung" id="48" weight="24" />
+      <edge source="1 flüchtlingspolitik flüchtling bundesinnenminister kanzlerin" target="8 energiekrise energiepreis energiewende klimaschutz" id="49" weight="67" />
+      <edge source="1 flüchtlingspolitik flüchtling bundesinnenminister kanzlerin" target="9 auswärtig außenpolitisch politikberater vizepräsident" id="50" weight="86" />
+      <edge source="10 israelisch terrororganisation netanjahu gaza" target="11 lebensmittel kochen diät ernährung" id="51" weight="6" />
+      <edge source="10 israelisch terrororganisation netanjahu gaza" target="12 landtagswahl volkspartei zusammenhalt regierungsbildung" id="52" weight="19" />
+      <edge source="10 israelisch terrororganisation netanjahu gaza" target="13 bundestagswahl bundespräsident bundesversammlung landtagswahl" id="53" weight="22" />
+      <edge source="10 israelisch terrororganisation netanjahu gaza" target="14 wohnungsbau mietwohnung wohnung wohnungsmarkt" id="54" weight="14" />
+      <edge source="10 israelisch terrororganisation netanjahu gaza" target="16 bundesfinanzminister schuldenbremse bundeslandwirtschaftsminister bundesregierung" id="55" weight="14" />
+      <edge source="10 israelisch terrororganisation netanjahu gaza" target="17 koalitionsvertrag sozialdemokrat bundeshaushalt bundesfinanzminister" id="56" weight="10" />
+      <edge source="10 israelisch terrororganisation netanjahu gaza" target="18 deutschtürke türkisch flüchtlingsabkommen auswärtig" id="57" weight="19" />
+      <edge source="10 israelisch terrororganisation netanjahu gaza" target="19 fußballprofi fußballtrainer weltmeister fußball" id="58" weight="4" />
+      <edge source="10 israelisch terrororganisation netanjahu gaza" target="2 impfpflicht inzidenz impfstoff covid" id="59" weight="39" />
+      <edge source="10 israelisch terrororganisation netanjahu gaza" target="20 brexit außenhandelsministerium europawahl premierministerin" id="60" weight="10" />
+      <edge source="10 israelisch terrororganisation netanjahu gaza" target="21 bundesfinanzminister griechisch finanzminister europapolitisch" id="61" weight="13" />
+      <edge source="10 israelisch terrororganisation netanjahu gaza" target="23 bundesarbeitsministerin arbeitslose arbeitslosigkeit arbeitslos" id="62" weight="11" />
+      <edge source="10 israelisch terrororganisation netanjahu gaza" target="24 klimaschutz neuwahl innenpolitisch euroskeptisch" id="63" weight="11" />
+      <edge source="10 israelisch terrororganisation netanjahu gaza" target="25 bundestagspräsidentin sicherheitspolitisch bundestagswahl bundestagswahlkampf" id="64" weight="14" />
+      <edge source="10 israelisch terrororganisation netanjahu gaza" target="26 griechenwahl griechenland milliardenrettungspaket grieche" id="65" weight="7" />
+      <edge source="10 israelisch terrororganisation netanjahu gaza" target="3 vorsitzender hofreiter klimaaktivistin kiesewetter" id="66" weight="59" />
+      <edge source="10 israelisch terrororganisation netanjahu gaza" target="4 bundespolitisch bundesregierung vorsitzender redaktionsnetzwerk" id="67" weight="59" />
+      <edge source="10 israelisch terrororganisation netanjahu gaza" target="5 mütterrente rentenversicherung rentenpaket rentenkürzung" id="68" weight="20" />
+      <edge source="10 israelisch terrororganisation netanjahu gaza" target="6 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="69" weight="35" />
+      <edge source="10 israelisch terrororganisation netanjahu gaza" target="7 demenzkrank demenz ärztlich erkrankung" id="70" weight="10" />
+      <edge source="10 israelisch terrororganisation netanjahu gaza" target="8 energiekrise energiepreis energiewende klimaschutz" id="71" weight="25" />
+      <edge source="10 israelisch terrororganisation netanjahu gaza" target="9 auswärtig außenpolitisch politikberater vizepräsident" id="72" weight="50" />
+      <edge source="11 lebensmittel kochen diät ernährung" target="12 landtagswahl volkspartei zusammenhalt regierungsbildung" id="73" weight="7" />
+      <edge source="11 lebensmittel kochen diät ernährung" target="13 bundestagswahl bundespräsident bundesversammlung landtagswahl" id="74" weight="12" />
+      <edge source="11 lebensmittel kochen diät ernährung" target="14 wohnungsbau mietwohnung wohnung wohnungsmarkt" id="75" weight="13" />
+      <edge source="11 lebensmittel kochen diät ernährung" target="15 vermögen betrüger millionär verdienen" id="76" weight="4" />
+      <edge source="11 lebensmittel kochen diät ernährung" target="16 bundesfinanzminister schuldenbremse bundeslandwirtschaftsminister bundesregierung" id="77" weight="6" />
+      <edge source="11 lebensmittel kochen diät ernährung" target="17 koalitionsvertrag sozialdemokrat bundeshaushalt bundesfinanzminister" id="78" weight="5" />
+      <edge source="11 lebensmittel kochen diät ernährung" target="19 fußballprofi fußballtrainer weltmeister fußball" id="79" weight="2" />
+      <edge source="11 lebensmittel kochen diät ernährung" target="2 impfpflicht inzidenz impfstoff covid" id="80" weight="28" />
+      <edge source="11 lebensmittel kochen diät ernährung" target="20 brexit außenhandelsministerium europawahl premierministerin" id="81" weight="5" />
+      <edge source="11 lebensmittel kochen diät ernährung" target="23 bundesarbeitsministerin arbeitslose arbeitslosigkeit arbeitslos" id="82" weight="2" />
+      <edge source="11 lebensmittel kochen diät ernährung" target="24 klimaschutz neuwahl innenpolitisch euroskeptisch" id="83" weight="4" />
+      <edge source="11 lebensmittel kochen diät ernährung" target="25 bundestagspräsidentin sicherheitspolitisch bundestagswahl bundestagswahlkampf" id="84" weight="5" />
+      <edge source="11 lebensmittel kochen diät ernährung" target="26 griechenwahl griechenland milliardenrettungspaket grieche" id="85" weight="3" />
+      <edge source="11 lebensmittel kochen diät ernährung" target="3 vorsitzender hofreiter klimaaktivistin kiesewetter" id="86" weight="18" />
+      <edge source="11 lebensmittel kochen diät ernährung" target="4 bundespolitisch bundesregierung vorsitzender redaktionsnetzwerk" id="87" weight="19" />
+      <edge source="11 lebensmittel kochen diät ernährung" target="5 mütterrente rentenversicherung rentenpaket rentenkürzung" id="88" weight="21" />
+      <edge source="11 lebensmittel kochen diät ernährung" target="6 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="89" weight="17" />
+      <edge source="11 lebensmittel kochen diät ernährung" target="7 demenzkrank demenz ärztlich erkrankung" id="90" weight="15" />
+      <edge source="11 lebensmittel kochen diät ernährung" target="8 energiekrise energiepreis energiewende klimaschutz" id="91" weight="19" />
+      <edge source="11 lebensmittel kochen diät ernährung" target="9 auswärtig außenpolitisch politikberater vizepräsident" id="92" weight="8" />
+      <edge source="12 landtagswahl volkspartei zusammenhalt regierungsbildung" target="13 bundestagswahl bundespräsident bundesversammlung landtagswahl" id="93" weight="36" />
+      <edge source="12 landtagswahl volkspartei zusammenhalt regierungsbildung" target="14 wohnungsbau mietwohnung wohnung wohnungsmarkt" id="94" weight="17" />
+      <edge source="12 landtagswahl volkspartei zusammenhalt regierungsbildung" target="15 vermögen betrüger millionär verdienen" id="95" weight="3" />
+      <edge source="12 landtagswahl volkspartei zusammenhalt regierungsbildung" target="16 bundesfinanzminister schuldenbremse bundeslandwirtschaftsminister bundesregierung" id="96" weight="16" />
+      <edge source="12 landtagswahl volkspartei zusammenhalt regierungsbildung" target="17 koalitionsvertrag sozialdemokrat bundeshaushalt bundesfinanzminister" id="97" weight="18" />
+      <edge source="12 landtagswahl volkspartei zusammenhalt regierungsbildung" target="18 deutschtürke türkisch flüchtlingsabkommen auswärtig" id="98" weight="11" />
+      <edge source="12 landtagswahl volkspartei zusammenhalt regierungsbildung" target="19 fußballprofi fußballtrainer weltmeister fußball" id="99" weight="13" />
+      <edge source="12 landtagswahl volkspartei zusammenhalt regierungsbildung" target="2 impfpflicht inzidenz impfstoff covid" id="100" weight="43" />
+      <edge source="12 landtagswahl volkspartei zusammenhalt regierungsbildung" target="20 brexit außenhandelsministerium europawahl premierministerin" id="101" weight="16" />
+      <edge source="12 landtagswahl volkspartei zusammenhalt regierungsbildung" target="21 bundesfinanzminister griechisch finanzminister europapolitisch" id="102" weight="12" />
+      <edge source="12 landtagswahl volkspartei zusammenhalt regierungsbildung" target="22 katholisch katholik missbrauchen erzbistum" id="103" weight="3" />
+      <edge source="12 landtagswahl volkspartei zusammenhalt regierungsbildung" target="23 bundesarbeitsministerin arbeitslose arbeitslosigkeit arbeitslos" id="104" weight="9" />
+      <edge source="12 landtagswahl volkspartei zusammenhalt regierungsbildung" target="24 klimaschutz neuwahl innenpolitisch euroskeptisch" id="105" weight="11" />
+      <edge source="12 landtagswahl volkspartei zusammenhalt regierungsbildung" target="25 bundestagspräsidentin sicherheitspolitisch bundestagswahl bundestagswahlkampf" id="106" weight="15" />
+      <edge source="12 landtagswahl volkspartei zusammenhalt regierungsbildung" target="26 griechenwahl griechenland milliardenrettungspaket grieche" id="107" weight="6" />
+      <edge source="12 landtagswahl volkspartei zusammenhalt regierungsbildung" target="3 vorsitzender hofreiter klimaaktivistin kiesewetter" id="108" weight="51" />
+      <edge source="12 landtagswahl volkspartei zusammenhalt regierungsbildung" target="4 bundespolitisch bundesregierung vorsitzender redaktionsnetzwerk" id="109" weight="60" />
+      <edge source="12 landtagswahl volkspartei zusammenhalt regierungsbildung" target="5 mütterrente rentenversicherung rentenpaket rentenkürzung" id="110" weight="28" />
+      <edge source="12 landtagswahl volkspartei zusammenhalt regierungsbildung" target="6 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="111" weight="54" />
+      <edge source="12 landtagswahl volkspartei zusammenhalt regierungsbildung" target="7 demenzkrank demenz ärztlich erkrankung" id="112" weight="12" />
+      <edge source="12 landtagswahl volkspartei zusammenhalt regierungsbildung" target="8 energiekrise energiepreis energiewende klimaschutz" id="113" weight="28" />
+      <edge source="12 landtagswahl volkspartei zusammenhalt regierungsbildung" target="9 auswärtig außenpolitisch politikberater vizepräsident" id="114" weight="31" />
+      <edge source="13 bundestagswahl bundespräsident bundesversammlung landtagswahl" target="14 wohnungsbau mietwohnung wohnung wohnungsmarkt" id="115" weight="21" />
+      <edge source="13 bundestagswahl bundespräsident bundesversammlung landtagswahl" target="16 bundesfinanzminister schuldenbremse bundeslandwirtschaftsminister bundesregierung" id="116" weight="27" />
+      <edge source="13 bundestagswahl bundespräsident bundesversammlung landtagswahl" target="17 koalitionsvertrag sozialdemokrat bundeshaushalt bundesfinanzminister" id="117" weight="25" />
+      <edge source="13 bundestagswahl bundespräsident bundesversammlung landtagswahl" target="18 deutschtürke türkisch flüchtlingsabkommen auswärtig" id="118" weight="16" />
+      <edge source="13 bundestagswahl bundespräsident bundesversammlung landtagswahl" target="19 fußballprofi fußballtrainer weltmeister fußball" id="119" weight="5" />
+      <edge source="13 bundestagswahl bundespräsident bundesversammlung landtagswahl" target="2 impfpflicht inzidenz impfstoff covid" id="120" weight="49" />
+      <edge source="13 bundestagswahl bundespräsident bundesversammlung landtagswahl" target="20 brexit außenhandelsministerium europawahl premierministerin" id="121" weight="21" />
+      <edge source="13 bundestagswahl bundespräsident bundesversammlung landtagswahl" target="21 bundesfinanzminister griechisch finanzminister europapolitisch" id="122" weight="13" />
+      <edge source="13 bundestagswahl bundespräsident bundesversammlung landtagswahl" target="22 katholisch katholik missbrauchen erzbistum" id="123" weight="6" />
+      <edge source="13 bundestagswahl bundespräsident bundesversammlung landtagswahl" target="23 bundesarbeitsministerin arbeitslose arbeitslosigkeit arbeitslos" id="124" weight="15" />
+      <edge source="13 bundestagswahl bundespräsident bundesversammlung landtagswahl" target="24 klimaschutz neuwahl innenpolitisch euroskeptisch" id="125" weight="15" />
+      <edge source="13 bundestagswahl bundespräsident bundesversammlung landtagswahl" target="25 bundestagspräsidentin sicherheitspolitisch bundestagswahl bundestagswahlkampf" id="126" weight="7" />
+      <edge source="13 bundestagswahl bundespräsident bundesversammlung landtagswahl" target="26 griechenwahl griechenland milliardenrettungspaket grieche" id="127" weight="9" />
+      <edge source="13 bundestagswahl bundespräsident bundesversammlung landtagswahl" target="3 vorsitzender hofreiter klimaaktivistin kiesewetter" id="128" weight="50" />
+      <edge source="13 bundestagswahl bundespräsident bundesversammlung landtagswahl" target="4 bundespolitisch bundesregierung vorsitzender redaktionsnetzwerk" id="129" weight="55" />
+      <edge source="13 bundestagswahl bundespräsident bundesversammlung landtagswahl" target="5 mütterrente rentenversicherung rentenpaket rentenkürzung" id="130" weight="42" />
+      <edge source="13 bundestagswahl bundespräsident bundesversammlung landtagswahl" target="6 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="131" weight="70" />
+      <edge source="13 bundestagswahl bundespräsident bundesversammlung landtagswahl" target="7 demenzkrank demenz ärztlich erkrankung" id="132" weight="8" />
+      <edge source="13 bundestagswahl bundespräsident bundesversammlung landtagswahl" target="8 energiekrise energiepreis energiewende klimaschutz" id="133" weight="40" />
+      <edge source="13 bundestagswahl bundespräsident bundesversammlung landtagswahl" target="9 auswärtig außenpolitisch politikberater vizepräsident" id="134" weight="37" />
+      <edge source="14 wohnungsbau mietwohnung wohnung wohnungsmarkt" target="16 bundesfinanzminister schuldenbremse bundeslandwirtschaftsminister bundesregierung" id="135" weight="20" />
+      <edge source="14 wohnungsbau mietwohnung wohnung wohnungsmarkt" target="17 koalitionsvertrag sozialdemokrat bundeshaushalt bundesfinanzminister" id="136" weight="13" />
+      <edge source="14 wohnungsbau mietwohnung wohnung wohnungsmarkt" target="18 deutschtürke türkisch flüchtlingsabkommen auswärtig" id="137" weight="8" />
+      <edge source="14 wohnungsbau mietwohnung wohnung wohnungsmarkt" target="19 fußballprofi fußballtrainer weltmeister fußball" id="138" weight="9" />
+      <edge source="14 wohnungsbau mietwohnung wohnung wohnungsmarkt" target="2 impfpflicht inzidenz impfstoff covid" id="139" weight="42" />
+      <edge source="14 wohnungsbau mietwohnung wohnung wohnungsmarkt" target="20 brexit außenhandelsministerium europawahl premierministerin" id="140" weight="12" />
+      <edge source="14 wohnungsbau mietwohnung wohnung wohnungsmarkt" target="21 bundesfinanzminister griechisch finanzminister europapolitisch" id="141" weight="9" />
+      <edge source="14 wohnungsbau mietwohnung wohnung wohnungsmarkt" target="23 bundesarbeitsministerin arbeitslose arbeitslosigkeit arbeitslos" id="142" weight="13" />
+      <edge source="14 wohnungsbau mietwohnung wohnung wohnungsmarkt" target="24 klimaschutz neuwahl innenpolitisch euroskeptisch" id="143" weight="8" />
+      <edge source="14 wohnungsbau mietwohnung wohnung wohnungsmarkt" target="25 bundestagspräsidentin sicherheitspolitisch bundestagswahl bundestagswahlkampf" id="144" weight="5" />
+      <edge source="14 wohnungsbau mietwohnung wohnung wohnungsmarkt" target="26 griechenwahl griechenland milliardenrettungspaket grieche" id="145" weight="7" />
+      <edge source="14 wohnungsbau mietwohnung wohnung wohnungsmarkt" target="3 vorsitzender hofreiter klimaaktivistin kiesewetter" id="146" weight="38" />
+      <edge source="14 wohnungsbau mietwohnung wohnung wohnungsmarkt" target="4 bundespolitisch bundesregierung vorsitzender redaktionsnetzwerk" id="147" weight="30" />
+      <edge source="14 wohnungsbau mietwohnung wohnung wohnungsmarkt" target="5 mütterrente rentenversicherung rentenpaket rentenkürzung" id="148" weight="35" />
+      <edge source="14 wohnungsbau mietwohnung wohnung wohnungsmarkt" target="6 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="149" weight="41" />
+      <edge source="14 wohnungsbau mietwohnung wohnung wohnungsmarkt" target="7 demenzkrank demenz ärztlich erkrankung" id="150" weight="10" />
+      <edge source="14 wohnungsbau mietwohnung wohnung wohnungsmarkt" target="8 energiekrise energiepreis energiewende klimaschutz" id="151" weight="55" />
+      <edge source="14 wohnungsbau mietwohnung wohnung wohnungsmarkt" target="9 auswärtig außenpolitisch politikberater vizepräsident" id="152" weight="17" />
+      <edge source="15 vermögen betrüger millionär verdienen" target="16 bundesfinanzminister schuldenbremse bundeslandwirtschaftsminister bundesregierung" id="153" weight="2" />
+      <edge source="15 vermögen betrüger millionär verdienen" target="19 fußballprofi fußballtrainer weltmeister fußball" id="154" weight="2" />
+      <edge source="15 vermögen betrüger millionär verdienen" target="2 impfpflicht inzidenz impfstoff covid" id="155" weight="6" />
+      <edge source="15 vermögen betrüger millionär verdienen" target="20 brexit außenhandelsministerium europawahl premierministerin" id="156" weight="2" />
+      <edge source="15 vermögen betrüger millionär verdienen" target="21 bundesfinanzminister griechisch finanzminister europapolitisch" id="157" weight="2" />
+      <edge source="15 vermögen betrüger millionär verdienen" target="26 griechenwahl griechenland milliardenrettungspaket grieche" id="158" weight="2" />
+      <edge source="15 vermögen betrüger millionär verdienen" target="4 bundespolitisch bundesregierung vorsitzender redaktionsnetzwerk" id="159" weight="2" />
+      <edge source="15 vermögen betrüger millionär verdienen" target="5 mütterrente rentenversicherung rentenpaket rentenkürzung" id="160" weight="7" />
+      <edge source="15 vermögen betrüger millionär verdienen" target="6 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="161" weight="3" />
+      <edge source="15 vermögen betrüger millionär verdienen" target="7 demenzkrank demenz ärztlich erkrankung" id="162" weight="9" />
+      <edge source="15 vermögen betrüger millionär verdienen" target="9 auswärtig außenpolitisch politikberater vizepräsident" id="163" weight="4" />
+      <edge source="16 bundesfinanzminister schuldenbremse bundeslandwirtschaftsminister bundesregierung" target="17 koalitionsvertrag sozialdemokrat bundeshaushalt bundesfinanzminister" id="164" weight="27" />
+      <edge source="16 bundesfinanzminister schuldenbremse bundeslandwirtschaftsminister bundesregierung" target="18 deutschtürke türkisch flüchtlingsabkommen auswärtig" id="165" weight="8" />
+      <edge source="16 bundesfinanzminister schuldenbremse bundeslandwirtschaftsminister bundesregierung" target="2 impfpflicht inzidenz impfstoff covid" id="166" weight="44" />
+      <edge source="16 bundesfinanzminister schuldenbremse bundeslandwirtschaftsminister bundesregierung" target="20 brexit außenhandelsministerium europawahl premierministerin" id="167" weight="11" />
+      <edge source="16 bundesfinanzminister schuldenbremse bundeslandwirtschaftsminister bundesregierung" target="21 bundesfinanzminister griechisch finanzminister europapolitisch" id="168" weight="8" />
+      <edge source="16 bundesfinanzminister schuldenbremse bundeslandwirtschaftsminister bundesregierung" target="23 bundesarbeitsministerin arbeitslose arbeitslosigkeit arbeitslos" id="169" weight="21" />
+      <edge source="16 bundesfinanzminister schuldenbremse bundeslandwirtschaftsminister bundesregierung" target="24 klimaschutz neuwahl innenpolitisch euroskeptisch" id="170" weight="15" />
+      <edge source="16 bundesfinanzminister schuldenbremse bundeslandwirtschaftsminister bundesregierung" target="25 bundestagspräsidentin sicherheitspolitisch bundestagswahl bundestagswahlkampf" id="171" weight="9" />
+      <edge source="16 bundesfinanzminister schuldenbremse bundeslandwirtschaftsminister bundesregierung" target="26 griechenwahl griechenland milliardenrettungspaket grieche" id="172" weight="8" />
+      <edge source="16 bundesfinanzminister schuldenbremse bundeslandwirtschaftsminister bundesregierung" target="3 vorsitzender hofreiter klimaaktivistin kiesewetter" id="173" weight="45" />
+      <edge source="16 bundesfinanzminister schuldenbremse bundeslandwirtschaftsminister bundesregierung" target="4 bundespolitisch bundesregierung vorsitzender redaktionsnetzwerk" id="174" weight="44" />
+      <edge source="16 bundesfinanzminister schuldenbremse bundeslandwirtschaftsminister bundesregierung" target="5 mütterrente rentenversicherung rentenpaket rentenkürzung" id="175" weight="38" />
+      <edge source="16 bundesfinanzminister schuldenbremse bundeslandwirtschaftsminister bundesregierung" target="6 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="176" weight="40" />
+      <edge source="16 bundesfinanzminister schuldenbremse bundeslandwirtschaftsminister bundesregierung" target="7 demenzkrank demenz ärztlich erkrankung" id="177" weight="9" />
+      <edge source="16 bundesfinanzminister schuldenbremse bundeslandwirtschaftsminister bundesregierung" target="8 energiekrise energiepreis energiewende klimaschutz" id="178" weight="52" />
+      <edge source="16 bundesfinanzminister schuldenbremse bundeslandwirtschaftsminister bundesregierung" target="9 auswärtig außenpolitisch politikberater vizepräsident" id="179" weight="26" />
+      <edge source="17 koalitionsvertrag sozialdemokrat bundeshaushalt bundesfinanzminister" target="18 deutschtürke türkisch flüchtlingsabkommen auswärtig" id="180" weight="6" />
+      <edge source="17 koalitionsvertrag sozialdemokrat bundeshaushalt bundesfinanzminister" target="19 fußballprofi fußballtrainer weltmeister fußball" id="181" weight="2" />
+      <edge source="17 koalitionsvertrag sozialdemokrat bundeshaushalt bundesfinanzminister" target="2 impfpflicht inzidenz impfstoff covid" id="182" weight="36" />
+      <edge source="17 koalitionsvertrag sozialdemokrat bundeshaushalt bundesfinanzminister" target="20 brexit außenhandelsministerium europawahl premierministerin" id="183" weight="8" />
+      <edge source="17 koalitionsvertrag sozialdemokrat bundeshaushalt bundesfinanzminister" target="21 bundesfinanzminister griechisch finanzminister europapolitisch" id="184" weight="13" />
+      <edge source="17 koalitionsvertrag sozialdemokrat bundeshaushalt bundesfinanzminister" target="23 bundesarbeitsministerin arbeitslose arbeitslosigkeit arbeitslos" id="185" weight="20" />
+      <edge source="17 koalitionsvertrag sozialdemokrat bundeshaushalt bundesfinanzminister" target="24 klimaschutz neuwahl innenpolitisch euroskeptisch" id="186" weight="14" />
+      <edge source="17 koalitionsvertrag sozialdemokrat bundeshaushalt bundesfinanzminister" target="25 bundestagspräsidentin sicherheitspolitisch bundestagswahl bundestagswahlkampf" id="187" weight="9" />
+      <edge source="17 koalitionsvertrag sozialdemokrat bundeshaushalt bundesfinanzminister" target="26 griechenwahl griechenland milliardenrettungspaket grieche" id="188" weight="7" />
+      <edge source="17 koalitionsvertrag sozialdemokrat bundeshaushalt bundesfinanzminister" target="3 vorsitzender hofreiter klimaaktivistin kiesewetter" id="189" weight="33" />
+      <edge source="17 koalitionsvertrag sozialdemokrat bundeshaushalt bundesfinanzminister" target="4 bundespolitisch bundesregierung vorsitzender redaktionsnetzwerk" id="190" weight="38" />
+      <edge source="17 koalitionsvertrag sozialdemokrat bundeshaushalt bundesfinanzminister" target="5 mütterrente rentenversicherung rentenpaket rentenkürzung" id="191" weight="45" />
+      <edge source="17 koalitionsvertrag sozialdemokrat bundeshaushalt bundesfinanzminister" target="6 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="192" weight="46" />
+      <edge source="17 koalitionsvertrag sozialdemokrat bundeshaushalt bundesfinanzminister" target="7 demenzkrank demenz ärztlich erkrankung" id="193" weight="8" />
+      <edge source="17 koalitionsvertrag sozialdemokrat bundeshaushalt bundesfinanzminister" target="8 energiekrise energiepreis energiewende klimaschutz" id="194" weight="33" />
+      <edge source="17 koalitionsvertrag sozialdemokrat bundeshaushalt bundesfinanzminister" target="9 auswärtig außenpolitisch politikberater vizepräsident" id="195" weight="17" />
+      <edge source="18 deutschtürke türkisch flüchtlingsabkommen auswärtig" target="19 fußballprofi fußballtrainer weltmeister fußball" id="196" weight="5" />
+      <edge source="18 deutschtürke türkisch flüchtlingsabkommen auswärtig" target="2 impfpflicht inzidenz impfstoff covid" id="197" weight="31" />
+      <edge source="18 deutschtürke türkisch flüchtlingsabkommen auswärtig" target="20 brexit außenhandelsministerium europawahl premierministerin" id="198" weight="21" />
+      <edge source="18 deutschtürke türkisch flüchtlingsabkommen auswärtig" target="21 bundesfinanzminister griechisch finanzminister europapolitisch" id="199" weight="10" />
+      <edge source="18 deutschtürke türkisch flüchtlingsabkommen auswärtig" target="22 katholisch katholik missbrauchen erzbistum" id="200" weight="2" />
+      <edge source="18 deutschtürke türkisch flüchtlingsabkommen auswärtig" target="23 bundesarbeitsministerin arbeitslose arbeitslosigkeit arbeitslos" id="201" weight="7" />
+      <edge source="18 deutschtürke türkisch flüchtlingsabkommen auswärtig" target="24 klimaschutz neuwahl innenpolitisch euroskeptisch" id="202" weight="6" />
+      <edge source="18 deutschtürke türkisch flüchtlingsabkommen auswärtig" target="25 bundestagspräsidentin sicherheitspolitisch bundestagswahl bundestagswahlkampf" id="203" weight="3" />
+      <edge source="18 deutschtürke türkisch flüchtlingsabkommen auswärtig" target="26 griechenwahl griechenland milliardenrettungspaket grieche" id="204" weight="7" />
+      <edge source="18 deutschtürke türkisch flüchtlingsabkommen auswärtig" target="3 vorsitzender hofreiter klimaaktivistin kiesewetter" id="205" weight="29" />
+      <edge source="18 deutschtürke türkisch flüchtlingsabkommen auswärtig" target="4 bundespolitisch bundesregierung vorsitzender redaktionsnetzwerk" id="206" weight="30" />
+      <edge source="18 deutschtürke türkisch flüchtlingsabkommen auswärtig" target="5 mütterrente rentenversicherung rentenpaket rentenkürzung" id="207" weight="18" />
+      <edge source="18 deutschtürke türkisch flüchtlingsabkommen auswärtig" target="6 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="208" weight="32" />
+      <edge source="18 deutschtürke türkisch flüchtlingsabkommen auswärtig" target="7 demenzkrank demenz ärztlich erkrankung" id="209" weight="4" />
+      <edge source="18 deutschtürke türkisch flüchtlingsabkommen auswärtig" target="8 energiekrise energiepreis energiewende klimaschutz" id="210" weight="18" />
+      <edge source="18 deutschtürke türkisch flüchtlingsabkommen auswärtig" target="9 auswärtig außenpolitisch politikberater vizepräsident" id="211" weight="27" />
+      <edge source="19 fußballprofi fußballtrainer weltmeister fußball" target="2 impfpflicht inzidenz impfstoff covid" id="212" weight="15" />
+      <edge source="19 fußballprofi fußballtrainer weltmeister fußball" target="20 brexit außenhandelsministerium europawahl premierministerin" id="213" weight="6" />
+      <edge source="19 fußballprofi fußballtrainer weltmeister fußball" target="23 bundesarbeitsministerin arbeitslose arbeitslosigkeit arbeitslos" id="214" weight="2" />
+      <edge source="19 fußballprofi fußballtrainer weltmeister fußball" target="24 klimaschutz neuwahl innenpolitisch euroskeptisch" id="215" weight="3" />
+      <edge source="19 fußballprofi fußballtrainer weltmeister fußball" target="25 bundestagspräsidentin sicherheitspolitisch bundestagswahl bundestagswahlkampf" id="216" weight="2" />
+      <edge source="19 fußballprofi fußballtrainer weltmeister fußball" target="3 vorsitzender hofreiter klimaaktivistin kiesewetter" id="217" weight="11" />
+      <edge source="19 fußballprofi fußballtrainer weltmeister fußball" target="4 bundespolitisch bundesregierung vorsitzender redaktionsnetzwerk" id="218" weight="10" />
+      <edge source="19 fußballprofi fußballtrainer weltmeister fußball" target="5 mütterrente rentenversicherung rentenpaket rentenkürzung" id="219" weight="9" />
+      <edge source="19 fußballprofi fußballtrainer weltmeister fußball" target="6 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="220" weight="7" />
+      <edge source="19 fußballprofi fußballtrainer weltmeister fußball" target="7 demenzkrank demenz ärztlich erkrankung" id="221" weight="5" />
+      <edge source="19 fußballprofi fußballtrainer weltmeister fußball" target="8 energiekrise energiepreis energiewende klimaschutz" id="222" weight="7" />
+      <edge source="19 fußballprofi fußballtrainer weltmeister fußball" target="9 auswärtig außenpolitisch politikberater vizepräsident" id="223" weight="8" />
+      <edge source="2 impfpflicht inzidenz impfstoff covid" target="20 brexit außenhandelsministerium europawahl premierministerin" id="224" weight="31" />
+      <edge source="2 impfpflicht inzidenz impfstoff covid" target="21 bundesfinanzminister griechisch finanzminister europapolitisch" id="225" weight="16" />
+      <edge source="2 impfpflicht inzidenz impfstoff covid" target="22 katholisch katholik missbrauchen erzbistum" id="226" weight="7" />
+      <edge source="2 impfpflicht inzidenz impfstoff covid" target="23 bundesarbeitsministerin arbeitslose arbeitslosigkeit arbeitslos" id="227" weight="26" />
+      <edge source="2 impfpflicht inzidenz impfstoff covid" target="24 klimaschutz neuwahl innenpolitisch euroskeptisch" id="228" weight="18" />
+      <edge source="2 impfpflicht inzidenz impfstoff covid" target="25 bundestagspräsidentin sicherheitspolitisch bundestagswahl bundestagswahlkampf" id="229" weight="18" />
+      <edge source="2 impfpflicht inzidenz impfstoff covid" target="26 griechenwahl griechenland milliardenrettungspaket grieche" id="230" weight="9" />
+      <edge source="2 impfpflicht inzidenz impfstoff covid" target="3 vorsitzender hofreiter klimaaktivistin kiesewetter" id="231" weight="102" />
+      <edge source="2 impfpflicht inzidenz impfstoff covid" target="4 bundespolitisch bundesregierung vorsitzender redaktionsnetzwerk" id="232" weight="107" />
+      <edge source="2 impfpflicht inzidenz impfstoff covid" target="5 mütterrente rentenversicherung rentenpaket rentenkürzung" id="233" weight="65" />
+      <edge source="2 impfpflicht inzidenz impfstoff covid" target="6 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="234" weight="112" />
+      <edge source="2 impfpflicht inzidenz impfstoff covid" target="7 demenzkrank demenz ärztlich erkrankung" id="235" weight="36" />
+      <edge source="2 impfpflicht inzidenz impfstoff covid" target="8 energiekrise energiepreis energiewende klimaschutz" id="236" weight="96" />
+      <edge source="2 impfpflicht inzidenz impfstoff covid" target="9 auswärtig außenpolitisch politikberater vizepräsident" id="237" weight="69" />
+      <edge source="20 brexit außenhandelsministerium europawahl premierministerin" target="21 bundesfinanzminister griechisch finanzminister europapolitisch" id="238" weight="15" />
+      <edge source="20 brexit außenhandelsministerium europawahl premierministerin" target="23 bundesarbeitsministerin arbeitslose arbeitslosigkeit arbeitslos" id="239" weight="6" />
+      <edge source="20 brexit außenhandelsministerium europawahl premierministerin" target="24 klimaschutz neuwahl innenpolitisch euroskeptisch" id="240" weight="8" />
+      <edge source="20 brexit außenhandelsministerium europawahl premierministerin" target="25 bundestagspräsidentin sicherheitspolitisch bundestagswahl bundestagswahlkampf" id="241" weight="2" />
+      <edge source="20 brexit außenhandelsministerium europawahl premierministerin" target="26 griechenwahl griechenland milliardenrettungspaket grieche" id="242" weight="14" />
+      <edge source="20 brexit außenhandelsministerium europawahl premierministerin" target="3 vorsitzender hofreiter klimaaktivistin kiesewetter" id="243" weight="23" />
+      <edge source="20 brexit außenhandelsministerium europawahl premierministerin" target="4 bundespolitisch bundesregierung vorsitzender redaktionsnetzwerk" id="244" weight="28" />
+      <edge source="20 brexit außenhandelsministerium europawahl premierministerin" target="5 mütterrente rentenversicherung rentenpaket rentenkürzung" id="245" weight="22" />
+      <edge source="20 brexit außenhandelsministerium europawahl premierministerin" target="6 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="246" weight="34" />
+      <edge source="20 brexit außenhandelsministerium europawahl premierministerin" target="7 demenzkrank demenz ärztlich erkrankung" id="247" weight="2" />
+      <edge source="20 brexit außenhandelsministerium europawahl premierministerin" target="8 energiekrise energiepreis energiewende klimaschutz" id="248" weight="19" />
+      <edge source="20 brexit außenhandelsministerium europawahl premierministerin" target="9 auswärtig außenpolitisch politikberater vizepräsident" id="249" weight="31" />
+      <edge source="21 bundesfinanzminister griechisch finanzminister europapolitisch" target="23 bundesarbeitsministerin arbeitslose arbeitslosigkeit arbeitslos" id="250" weight="11" />
+      <edge source="21 bundesfinanzminister griechisch finanzminister europapolitisch" target="24 klimaschutz neuwahl innenpolitisch euroskeptisch" id="251" weight="5" />
+      <edge source="21 bundesfinanzminister griechisch finanzminister europapolitisch" target="25 bundestagspräsidentin sicherheitspolitisch bundestagswahl bundestagswahlkampf" id="252" weight="2" />
+      <edge source="21 bundesfinanzminister griechisch finanzminister europapolitisch" target="26 griechenwahl griechenland milliardenrettungspaket grieche" id="253" weight="16" />
+      <edge source="21 bundesfinanzminister griechisch finanzminister europapolitisch" target="3 vorsitzender hofreiter klimaaktivistin kiesewetter" id="254" weight="18" />
+      <edge source="21 bundesfinanzminister griechisch finanzminister europapolitisch" target="4 bundespolitisch bundesregierung vorsitzender redaktionsnetzwerk" id="255" weight="18" />
+      <edge source="21 bundesfinanzminister griechisch finanzminister europapolitisch" target="5 mütterrente rentenversicherung rentenpaket rentenkürzung" id="256" weight="24" />
+      <edge source="21 bundesfinanzminister griechisch finanzminister europapolitisch" target="6 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="257" weight="29" />
+      <edge source="21 bundesfinanzminister griechisch finanzminister europapolitisch" target="7 demenzkrank demenz ärztlich erkrankung" id="258" weight="5" />
+      <edge source="21 bundesfinanzminister griechisch finanzminister europapolitisch" target="8 energiekrise energiepreis energiewende klimaschutz" id="259" weight="15" />
+      <edge source="21 bundesfinanzminister griechisch finanzminister europapolitisch" target="9 auswärtig außenpolitisch politikberater vizepräsident" id="260" weight="18" />
+      <edge source="22 katholisch katholik missbrauchen erzbistum" target="3 vorsitzender hofreiter klimaaktivistin kiesewetter" id="261" weight="4" />
+      <edge source="22 katholisch katholik missbrauchen erzbistum" target="4 bundespolitisch bundesregierung vorsitzender redaktionsnetzwerk" id="262" weight="5" />
+      <edge source="22 katholisch katholik missbrauchen erzbistum" target="5 mütterrente rentenversicherung rentenpaket rentenkürzung" id="263" weight="5" />
+      <edge source="22 katholisch katholik missbrauchen erzbistum" target="6 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="264" weight="5" />
+      <edge source="22 katholisch katholik missbrauchen erzbistum" target="7 demenzkrank demenz ärztlich erkrankung" id="265" weight="5" />
+      <edge source="22 katholisch katholik missbrauchen erzbistum" target="8 energiekrise energiepreis energiewende klimaschutz" id="266" weight="3" />
+      <edge source="22 katholisch katholik missbrauchen erzbistum" target="9 auswärtig außenpolitisch politikberater vizepräsident" id="267" weight="2" />
+      <edge source="23 bundesarbeitsministerin arbeitslose arbeitslosigkeit arbeitslos" target="24 klimaschutz neuwahl innenpolitisch euroskeptisch" id="268" weight="8" />
+      <edge source="23 bundesarbeitsministerin arbeitslose arbeitslosigkeit arbeitslos" target="25 bundestagspräsidentin sicherheitspolitisch bundestagswahl bundestagswahlkampf" id="269" weight="3" />
+      <edge source="23 bundesarbeitsministerin arbeitslose arbeitslosigkeit arbeitslos" target="26 griechenwahl griechenland milliardenrettungspaket grieche" id="270" weight="4" />
+      <edge source="23 bundesarbeitsministerin arbeitslose arbeitslosigkeit arbeitslos" target="3 vorsitzender hofreiter klimaaktivistin kiesewetter" id="271" weight="23" />
+      <edge source="23 bundesarbeitsministerin arbeitslose arbeitslosigkeit arbeitslos" target="4 bundespolitisch bundesregierung vorsitzender redaktionsnetzwerk" id="272" weight="16" />
+      <edge source="23 bundesarbeitsministerin arbeitslose arbeitslosigkeit arbeitslos" target="5 mütterrente rentenversicherung rentenpaket rentenkürzung" id="273" weight="35" />
+      <edge source="23 bundesarbeitsministerin arbeitslose arbeitslosigkeit arbeitslos" target="6 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="274" weight="27" />
+      <edge source="23 bundesarbeitsministerin arbeitslose arbeitslosigkeit arbeitslos" target="7 demenzkrank demenz ärztlich erkrankung" id="275" weight="5" />
+      <edge source="23 bundesarbeitsministerin arbeitslose arbeitslosigkeit arbeitslos" target="8 energiekrise energiepreis energiewende klimaschutz" id="276" weight="22" />
+      <edge source="23 bundesarbeitsministerin arbeitslose arbeitslosigkeit arbeitslos" target="9 auswärtig außenpolitisch politikberater vizepräsident" id="277" weight="17" />
+      <edge source="24 klimaschutz neuwahl innenpolitisch euroskeptisch" target="25 bundestagspräsidentin sicherheitspolitisch bundestagswahl bundestagswahlkampf" id="278" weight="8" />
+      <edge source="24 klimaschutz neuwahl innenpolitisch euroskeptisch" target="3 vorsitzender hofreiter klimaaktivistin kiesewetter" id="279" weight="29" />
+      <edge source="24 klimaschutz neuwahl innenpolitisch euroskeptisch" target="4 bundespolitisch bundesregierung vorsitzender redaktionsnetzwerk" id="280" weight="32" />
+      <edge source="24 klimaschutz neuwahl innenpolitisch euroskeptisch" target="5 mütterrente rentenversicherung rentenpaket rentenkürzung" id="281" weight="13" />
+      <edge source="24 klimaschutz neuwahl innenpolitisch euroskeptisch" target="6 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="282" weight="22" />
+      <edge source="24 klimaschutz neuwahl innenpolitisch euroskeptisch" target="7 demenzkrank demenz ärztlich erkrankung" id="283" weight="4" />
+      <edge source="24 klimaschutz neuwahl innenpolitisch euroskeptisch" target="8 energiekrise energiepreis energiewende klimaschutz" id="284" weight="20" />
+      <edge source="24 klimaschutz neuwahl innenpolitisch euroskeptisch" target="9 auswärtig außenpolitisch politikberater vizepräsident" id="285" weight="14" />
+      <edge source="25 bundestagspräsidentin sicherheitspolitisch bundestagswahl bundestagswahlkampf" target="3 vorsitzender hofreiter klimaaktivistin kiesewetter" id="286" weight="40" />
+      <edge source="25 bundestagspräsidentin sicherheitspolitisch bundestagswahl bundestagswahlkampf" target="4 bundespolitisch bundesregierung vorsitzender redaktionsnetzwerk" id="287" weight="34" />
+      <edge source="25 bundestagspräsidentin sicherheitspolitisch bundestagswahl bundestagswahlkampf" target="5 mütterrente rentenversicherung rentenpaket rentenkürzung" id="288" weight="10" />
+      <edge source="25 bundestagspräsidentin sicherheitspolitisch bundestagswahl bundestagswahlkampf" target="6 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="289" weight="22" />
+      <edge source="25 bundestagspräsidentin sicherheitspolitisch bundestagswahl bundestagswahlkampf" target="7 demenzkrank demenz ärztlich erkrankung" id="290" weight="5" />
+      <edge source="25 bundestagspräsidentin sicherheitspolitisch bundestagswahl bundestagswahlkampf" target="8 energiekrise energiepreis energiewende klimaschutz" id="291" weight="20" />
+      <edge source="25 bundestagspräsidentin sicherheitspolitisch bundestagswahl bundestagswahlkampf" target="9 auswärtig außenpolitisch politikberater vizepräsident" id="292" weight="13" />
+      <edge source="26 griechenwahl griechenland milliardenrettungspaket grieche" target="3 vorsitzender hofreiter klimaaktivistin kiesewetter" id="293" weight="12" />
+      <edge source="26 griechenwahl griechenland milliardenrettungspaket grieche" target="4 bundespolitisch bundesregierung vorsitzender redaktionsnetzwerk" id="294" weight="8" />
+      <edge source="26 griechenwahl griechenland milliardenrettungspaket grieche" target="5 mütterrente rentenversicherung rentenpaket rentenkürzung" id="295" weight="25" />
+      <edge source="26 griechenwahl griechenland milliardenrettungspaket grieche" target="6 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="296" weight="18" />
+      <edge source="26 griechenwahl griechenland milliardenrettungspaket grieche" target="7 demenzkrank demenz ärztlich erkrankung" id="297" weight="9" />
+      <edge source="26 griechenwahl griechenland milliardenrettungspaket grieche" target="8 energiekrise energiepreis energiewende klimaschutz" id="298" weight="10" />
+      <edge source="26 griechenwahl griechenland milliardenrettungspaket grieche" target="9 auswärtig außenpolitisch politikberater vizepräsident" id="299" weight="13" />
+      <edge source="3 vorsitzender hofreiter klimaaktivistin kiesewetter" target="4 bundespolitisch bundesregierung vorsitzender redaktionsnetzwerk" id="300" weight="154" />
+      <edge source="3 vorsitzender hofreiter klimaaktivistin kiesewetter" target="5 mütterrente rentenversicherung rentenpaket rentenkürzung" id="301" weight="58" />
+      <edge source="3 vorsitzender hofreiter klimaaktivistin kiesewetter" target="6 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="302" weight="90" />
+      <edge source="3 vorsitzender hofreiter klimaaktivistin kiesewetter" target="7 demenzkrank demenz ärztlich erkrankung" id="303" weight="16" />
+      <edge source="3 vorsitzender hofreiter klimaaktivistin kiesewetter" target="8 energiekrise energiepreis energiewende klimaschutz" id="304" weight="78" />
+      <edge source="3 vorsitzender hofreiter klimaaktivistin kiesewetter" target="9 auswärtig außenpolitisch politikberater vizepräsident" id="305" weight="70" />
+      <edge source="4 bundespolitisch bundesregierung vorsitzender redaktionsnetzwerk" target="5 mütterrente rentenversicherung rentenpaket rentenkürzung" id="306" weight="55" />
+      <edge source="4 bundespolitisch bundesregierung vorsitzender redaktionsnetzwerk" target="6 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="307" weight="99" />
+      <edge source="4 bundespolitisch bundesregierung vorsitzender redaktionsnetzwerk" target="7 demenzkrank demenz ärztlich erkrankung" id="308" weight="14" />
+      <edge source="4 bundespolitisch bundesregierung vorsitzender redaktionsnetzwerk" target="8 energiekrise energiepreis energiewende klimaschutz" id="309" weight="68" />
+      <edge source="4 bundespolitisch bundesregierung vorsitzender redaktionsnetzwerk" target="9 auswärtig außenpolitisch politikberater vizepräsident" id="310" weight="68" />
+      <edge source="5 mütterrente rentenversicherung rentenpaket rentenkürzung" target="6 bundestagswahl sozialdemokrat landtagswahl volkspartei" id="311" weight="85" />
+      <edge source="5 mütterrente rentenversicherung rentenpaket rentenkürzung" target="7 demenzkrank demenz ärztlich erkrankung" id="312" weight="32" />
+      <edge source="5 mütterrente rentenversicherung rentenpaket rentenkürzung" target="8 energiekrise energiepreis energiewende klimaschutz" id="313" weight="61" />
+      <edge source="5 mütterrente rentenversicherung rentenpaket rentenkürzung" target="9 auswärtig außenpolitisch politikberater vizepräsident" id="314" weight="39" />
+      <edge source="6 bundestagswahl sozialdemokrat landtagswahl volkspartei" target="7 demenzkrank demenz ärztlich erkrankung" id="315" weight="20" />
+      <edge source="6 bundestagswahl sozialdemokrat landtagswahl volkspartei" target="8 energiekrise energiepreis energiewende klimaschutz" id="316" weight="80" />
+      <edge source="6 bundestagswahl sozialdemokrat landtagswahl volkspartei" target="9 auswärtig außenpolitisch politikberater vizepräsident" id="317" weight="76" />
+      <edge source="7 demenzkrank demenz ärztlich erkrankung" target="8 energiekrise energiepreis energiewende klimaschutz" id="318" weight="15" />
+      <edge source="7 demenzkrank demenz ärztlich erkrankung" target="9 auswärtig außenpolitisch politikberater vizepräsident" id="319" weight="13" />
+      <edge source="8 energiekrise energiepreis energiewende klimaschutz" target="9 auswärtig außenpolitisch politikberater vizepräsident" id="320" weight="43" />
     </edges>
   </graph>
 </gexf>
