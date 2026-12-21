@@ -19570,7 +19570,40 @@
     {
         "uid": "TfxfIqZP",
         "link": "https://www.fernsehserien.de/markus-lanz/folgen/2304-sendung-vom-15-12-2026-1926483",
-        "guests": [],
+        "guests": [
+            {
+                "name": "Elmar Theveßen",
+                "party": null,
+                "role": "Korrespondent",
+                "description": "Korrespondent",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Sahra Wagenknecht",
+                "party": "BSW",
+                "role": "BSW-Gründerin",
+                "description": "BSW-Gründerin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Tilman Kuban",
+                "party": "CDU",
+                "role": "CDU-Politiker",
+                "description": "CDU-Politiker",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Reinhard Bingener",
+                "party": null,
+                "role": "",
+                "description": "",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
         "date": "15.12.2026",
         "show": "Markus Lanz",
         "station": "ZDF",
@@ -19590,17 +19623,83 @@
     {
         "uid": "zTWNyayN",
         "link": "https://www.fernsehserien.de/markus-lanz/folgen/2306-sendung-vom-17-12-2026-1926485",
-        "guests": [],
+        "guests": [
+            {
+                "name": "Paul Ronzheimer",
+                "party": null,
+                "role": "Journalist",
+                "description": "Journalist",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Claudia Major",
+                "party": null,
+                "role": "Militärexpertin",
+                "description": "Militärexpertin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Johannes Varwick",
+                "party": null,
+                "role": "Politologe",
+                "description": "Politologe",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Moritz Gathmann",
+                "party": null,
+                "role": "Osteuropa-Experte",
+                "description": "Osteuropa-Experte",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
         "date": "17.12.2026",
         "show": "Markus Lanz",
         "station": "ZDF",
         "title": "Sendung vom 17.12.2026",
-        "description": ""
+        "description": "Paul Ronzheimer, Journalist Der Global Reporter (Axel Springer Verlag) ist gerade aus der Ukraine zurückgekehrt. Er spricht über die militärische Lage und über die Folgen der russischen Angriffe für die Bevölkerung. Claudia Major, Militärexpertin Die Expertin für internationale Sicherheits- und Verteidigungspolitik des German Marshall Funds äußert sich zur Verteidigungsfähigkeit der NATO und zu den strategischen Zielen Russlands. Johannes Varwick, Politologe Der Professor der Martin-Luther-Universität Halle-Wittenberg erläutert seine Kritik an der deutschen Ukraine-Politik und warnt vor einer weiteren Eskalation mit Russland. Moritz Gathmann, Osteuropa-Experte Der „Stern“-Reporter beleuchtet die Chancen auf eine Beendigung des Ukrainekrieges. Zudem blickt er auf die innenpolitische Entwicklung in der Ukraine unter Präsident Selenskyj."
     },
     {
         "uid": "PdD_wQek",
         "link": "https://www.fernsehserien.de/markus-lanz/folgen/2305-sendung-vom-16-12-2026-1926484",
-        "guests": [],
+        "guests": [
+            {
+                "name": "Herfried Münkler",
+                "party": null,
+                "role": "Politologe",
+                "description": "Politologe",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Cathryn Cluever-Ashbrook",
+                "party": null,
+                "role": "USA-Expertin",
+                "description": "USA-Expertin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Hans-Werner Sinn",
+                "party": null,
+                "role": "Ökonom",
+                "description": "Ökonom",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Harald Welzer",
+                "party": null,
+                "role": "Soziologe",
+                "description": "Soziologe",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
         "date": "16.12.2026",
         "show": "Markus Lanz",
         "station": "ZDF",
