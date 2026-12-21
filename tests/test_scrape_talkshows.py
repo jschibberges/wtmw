@@ -210,6 +210,53 @@ def test_get_episode_urls_from_guide_walks_season_subpages(monkeypatch):
     ]
 
 
+def test_season_guide_urls_sorted_descending_and_specials_excluded(monkeypatch):
+    # The real guide lists the newest seasons first, then repeats all
+    # season links ascending from the oldest, plus /0/<id> for "Specials".
+    pages = {
+        "https://www.fernsehserien.de/foo/episodenguide": """
+            <html><body>
+              <a href="/foo/episodenguide/19/123">2026/2027</a>
+              <a href="/foo/episodenguide/18/123">2025/2026</a>
+              <a href="/foo/episodenguide/1/123">2008</a>
+              <a href="/foo/episodenguide/2/123">2009</a>
+              <a href="/foo/episodenguide/0/36138">Specials</a>
+            </body></html>
+        """,
+        "https://www.fernsehserien.de/foo/episodenguide/19/123": """
+            <html><body>
+              <a itemprop="url" href="/foo/folgen/neu">Sendung</a>
+              <a class="episode-ueberschrift-weiter" href="/foo/episodenguide/18/123/2">weiter</a>
+            </body></html>
+        """,
+        "https://www.fernsehserien.de/foo/episodenguide/18/123": """
+            <html><body>
+              <a itemprop="url" href="/foo/folgen/alt">Sendung</a>
+            </body></html>
+        """,
+    }
+
+    class FakeSession:
+        def get(self, url, headers=None, timeout=None):
+            return SimpleNamespace(
+                content=pages[url].encode("utf-8"),
+                raise_for_status=lambda: None,
+            )
+
+    monkeypatch.setattr(scrape_talkshows, "_get_thread_session", lambda: FakeSession())
+
+    urls = scrape_talkshows.get_episode_urls_from_guide(
+        "https://www.fernsehserien.de/foo/episodenguide", season_limit=2
+    )
+
+    # Newest two seasons by number (not page order), Specials excluded,
+    # and the "weiter" link leaving season 19 is not followed.
+    assert urls == [
+        "https://www.fernsehserien.de/foo/folgen/neu",
+        "https://www.fernsehserien.de/foo/folgen/alt",
+    ]
+
+
 def test_get_episode_details_skips_rejected_guest_candidates(monkeypatch):
     bad_html = """
     <html>

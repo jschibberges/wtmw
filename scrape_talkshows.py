@@ -747,9 +747,15 @@ def _extract_season_guide_urls(soup, guide_url, limit=SEASON_GUIDE_LIMIT):
     for row in soup.find_all('a', href=True):
         href = row['href']
         if pattern.match(href):
+            # Season 0 is "Specials", not a regular season.
+            if int(href.rstrip('/').split('/')[-2]) == 0:
+                continue
             url = "https://www.fernsehserien.de" + href
             if url not in season_urls:
                 season_urls.append(url)
+    # Do not rely on page order: the guide lists the newest seasons first
+    # and then repeats all season links ascending from the oldest one.
+    season_urls.sort(key=lambda u: int(u.split('/')[-2]), reverse=True)
     return season_urls[:limit] if limit else season_urls
 
 
