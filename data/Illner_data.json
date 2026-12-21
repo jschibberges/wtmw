@@ -27361,7 +27361,48 @@
     {
         "uid": "r9dwnzwy",
         "link": "https://www.fernsehserien.de/maybrit-illner/folgen/1076-koalition-im-stillstand-schafft-die-regierung-einen-neustart-1924631",
-        "guests": [],
+        "guests": [
+            {
+                "name": "Manuela Schwesig",
+                "party": "SPD",
+                "role": "SPD, designierte SPD-Vorsitzende, Ministerpräsidentin Mecklenburg-Vorpommern",
+                "description": "SPD, designierte SPD-Vorsitzende, Ministerpräsidentin Mecklenburg-Vorpommern",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Nina Warken",
+                "party": "CDU",
+                "role": "CDU, Chefin des Bundeskanzleramts",
+                "description": "CDU, Chefin des Bundeskanzleramts",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Margot Käßmann",
+                "party": null,
+                "role": "Theologin, Autorin",
+                "description": "Theologin, Autorin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Fabian Grischkat",
+                "party": null,
+                "role": "Moderator und Autor, „Newsfluencer“",
+                "description": "Moderator und Autor, „Newsfluencer“",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Gordon Repinski",
+                "party": null,
+                "role": "Journalist, u. a. „Politico Deutschland“ und „Welt“",
+                "description": "Journalist, u. a. „Politico Deutschland“ und „Welt“",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
         "date": "17.12.2026",
         "show": "Maybrit Illner",
         "station": "ZDF",
