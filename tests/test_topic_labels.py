@@ -116,7 +116,10 @@ def test_real_labels_survive_simulated_retraining():
 
     for old_id, new_id in zip(old_ids, new_ids):
         assert remapped[new_id]["label"] == topics[old_id]["label"]
-    assert report["unassigned"] == []
+    # Labels ohne aktuelles Topic bleiben geparkt, statt ein fremdes zu besetzen.
+    parked = [entry["label"] for entry in curated.get(tl.UNASSIGNED_KEY, [])]
+    assert report["unassigned"] == parked
+    assert [entry["label"] for entry in remapped.get(tl.UNASSIGNED_KEY, [])] == parked
 
 
 def _assign(**topics):
@@ -244,5 +247,8 @@ def test_real_labels_survive_simulated_retraining_with_new_keywords():
     for old_id, new_id in id_map.items():
         if old_id != -1:
             assert remapped[str(new_id)]["label"] == curated[str(old_id)]["label"]
-    assert report["unassigned"] == []
+    # Geparkte Labels haben keine Folgen-Historie und bleiben geparkt.
+    parked = [entry["label"] for entry in curated.get(tl.UNASSIGNED_KEY, [])]
+    assert report["unassigned"] == parked
+    assert [entry["label"] for entry in remapped.get(tl.UNASSIGNED_KEY, [])] == parked
     assert {m[3] for m in report["matched"]} == {"Folgen"}
