@@ -33133,7 +33133,56 @@
     {
         "uid": "_UJBkLLp",
         "link": "https://www.fernsehserien.de/maischberger-ard/folgen/983-sendung-vom-16-12-2026-1926468",
-        "guests": [],
+        "guests": [
+            {
+                "name": "Sepp Müller",
+                "party": "CDU",
+                "role": "CDU, Landeschef Sachsen-Anhalt",
+                "description": "CDU, Landeschef Sachsen-Anhalt",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Dietmar Bartsch",
+                "party": "DIE LINKE",
+                "role": "Die Linke, Bundestagsabgeordneter",
+                "description": "Die Linke, Bundestagsabgeordneter",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Annalena Baerbock",
+                "party": "Bündnis 90/Die Grünen",
+                "role": "Bündnis 90/​Die Grünen, ehem. Außenministerin",
+                "description": "Bündnis 90/​Die Grünen, ehem. Außenministerin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Katrin Bauerfeind",
+                "party": null,
+                "role": "Moderatorin und Journalistin",
+                "description": "Moderatorin und Journalistin",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            },
+            {
+                "name": "Alexander Prinz",
+                "party": null,
+                "role": "YouTuber",
+                "description": "YouTuber",
+                "validation_status": "accept",
+                "validation_reason": "extended_person_name"
+            },
+            {
+                "name": "Nikolaus Blome",
+                "party": null,
+                "role": "RTL/​ntv",
+                "description": "RTL/​ntv",
+                "validation_status": "accept",
+                "validation_reason": "person_like_multi_token"
+            }
+        ],
         "date": "16.12.2026",
         "show": "maischberger",
         "station": "Das Erste",
